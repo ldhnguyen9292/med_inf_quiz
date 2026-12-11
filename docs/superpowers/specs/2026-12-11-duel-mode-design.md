@@ -1,6 +1,6 @@
 # Duel mode (Đấu 1v1) — design
 
-Date: 2026-12-11 · Status: approved in chat by Nguyen ("okie continue")
+Date: 2026-12-11 · Status: implemented (see docs/superpowers/plans/2026-12-11-duel-mode.md)
 
 ## Intent
 A fun way for Nguyen and a classmate to revise for the Medical Informatics final

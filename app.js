@@ -4,6 +4,9 @@
   const LEC = Object.fromEntries(BANK.lectures.map(l => [l.slug, l]));
   const TYPE_LABEL = { mcq: "Multiple choice", fill: "Fill in the blank", short: "Short answer" };
   const STORE_KEY = "mi-quiz-v1";
+  // Online duel lives on the Node server. When this page is opened as a local file,
+  // link to the deployed site instead (set after deploying to Render), or hide the link.
+  const DUEL_URL = "";
   const $ = id => document.getElementById(id);
 
   // ---------- storage ----------
@@ -15,6 +18,11 @@
   }
   const store = Object.assign({ stats: {}, history: [], theme: null }, load());
   // stats[id] = { seen, correct, lastWrong }
+
+  if (location.protocol === "file:") {
+    if (DUEL_URL) $("duelLink").href = DUEL_URL.replace(/\/$/, "") + "/duel.html";
+    else $("duelLink").classList.add("hidden");
+  }
 
   if (store.theme) document.documentElement.dataset.theme = store.theme;
   $("themeBtn").onclick = () => {

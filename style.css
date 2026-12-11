@@ -46,6 +46,8 @@ a { color: var(--primary); }
 .topbar { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
 .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 52px; }
 .brand { font-weight: 700; text-decoration: none; color: var(--text); }
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.duel-link { font-weight: 700; text-decoration: none; color: var(--primary-ink); background: var(--primary); padding: 6px 12px; border-radius: 8px; font-size: 14px; }
 .icon-btn { background: none; border: 1px solid var(--border); color: var(--text); border-radius: 8px; width: 34px; height: 34px; cursor: pointer; font-size: 16px; }
 
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin: 16px 0; }
