@@ -1,0 +1,673 @@
+[
+ {
+  "type": "mcq",
+  "q": "According to the lecture, DNA sequencing (定序) is defined as:",
+  "options": [
+   "Measuring the total amount of DNA extracted from a tissue sample",
+   "Counting the number of chromosomes present in a cell",
+   "Identifying which proteins bind to a stretch of DNA",
+   "Finding the order of nucleotides in a fragment of DNA"
+  ],
+  "answer": 3,
+  "explanation": "Slide 3: 'DNA Sequencing is finding the order of nucleotides in a fragment of DNA' (cytosine, guanine, adenine, or thymine).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Roughly how many base pairs make up one copy of the human genome, per the slides?",
+  "options": [
+   "~3 million base pairs",
+   "~300 million base pairs",
+   "~3 billion base pairs",
+   "~30 billion base pairs"
+  ],
+  "answer": 2,
+  "explanation": "Slide 3: 'One copy of the human genome consists of ~3 billion base pairs of DNA' (23 pairs of chromosomes).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "The slide 'Cancer is a disease of the genome' summarises tumour development with which message?",
+  "options": [
+   "It takes several mutations to make a cell malignant",
+   "A single mutation in any cell makes it malignant",
+   "Malignancy arises only from inherited germline variants",
+   "Tumour cells develop without any change to the genome"
+  ],
+  "answer": 0,
+  "explanation": "Slide 4: a normal cell accumulates mutations over successive divisions until a tumour forms - 'It Takes Several Mutations to Make a Cell Malignant'.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the Nature feature 'When disease strikes from nowhere', when healthy parents have a child with a genetic disorder, the cause is sometimes:",
+  "options": [
+   "A recessive allele that both parents are known to carry",
+   "An infection acquired by the mother during pregnancy",
+   "A chromosome lost from the father's sperm after birth",
+   "A new (de novo) mutation not carried by either parent"
+  ],
+  "answer": 3,
+  "explanation": "Slide 5: 'When healthy parents have a child with a genetic disorder, the cause is sometimes a new mutation'; such children can sometimes be diagnosed through genome sequencing and analysis."
+ },
+ {
+  "type": "mcq",
+  "q": "Why does the 'Fast sequencing saves newborns' example on slide 5 stress speed?",
+  "options": [
+   "Fast sequencing is required by law for every newborn in intensive care",
+   "Slow sequencing introduces more mutations into the newborn's DNA sample",
+   "A conventional test could take over a month, too late for the baby",
+   "Newborn DNA degrades within a day, so it must be sequenced immediately"
+  ],
+  "answer": 2,
+  "explanation": "Slide 5: ill newborns' genomes can be sequenced in under 24 hours; 'for a conventional genomic test, the diagnosis could have taken more than a month - by which time he would probably have died.'"
+ },
+ {
+  "type": "mcq",
+  "q": "Which sequencing method is classified as 1st generation sequencing in the lecture?",
+  "options": [
+   "Sanger sequencing",
+   "Illumina/Solexa",
+   "Ion Torrent",
+   "Oxford Nanopore"
+  ],
+  "answer": 0,
+  "explanation": "Slide 6/11: 1st generation = Sanger sequencing (1977 - present); Illumina and Ion Torrent are 2nd generation; Oxford Nanopore is 3rd generation."
+ },
+ {
+  "type": "mcq",
+  "q": "Which pair of platforms belongs to 3rd generation sequencing according to the slides?",
+  "options": [
+   "Roche 454 and Illumina/Solexa",
+   "Pacific Biosciences (PacBio) and Oxford Nanopore",
+   "Thermo Fisher SOLiD and Thermo Fisher Ion Torrent",
+   "Sanger ABI and Illumina HiSeq"
+  ],
+  "answer": 1,
+  "explanation": "Slide 6/11: 3rd generation sequencing (2012 - present) = Pacific Biosciences (PacBio) and Oxford Nanopore (2014).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which platform-year pairing matches the sequencing technology timeline in the slides?",
+  "options": [
+   "Roche 454 - 2012",
+   "Illumina/Solexa - 2007",
+   "Oxford Nanopore MinION - 2007",
+   "Ion Torrent - 2014"
+  ],
+  "answer": 1,
+  "explanation": "Slide 6/11: Roche 454 (2005), Illumina/Solexa (2007), Thermo Fisher SOLiD & Ion Torrent (2010), Oxford Nanopore (2014)."
+ },
+ {
+  "type": "mcq",
+  "q": "Frederick Sanger and colleagues introduced the Sanger (chain-termination) DNA sequencing method in:",
+  "options": [
+   "1977",
+   "1953",
+   "1990",
+   "2005"
+  ],
+  "answer": 0,
+  "explanation": "Slides 6 and 9: Sanger sequencing (chain termination) dates from 1977. Slide 7 prints 1975, but the method was published in 1977 (Sanger himself was born in 1918). Don't confuse with 1953 (DNA double helix) or 1990 (start of the Human Genome Project)."
+ },
+ {
+  "type": "mcq",
+  "q": "Which statement correctly gives the base-pair rule shown on the 'How is DNA synthesized?' slide?",
+  "options": [
+   "Adenine pairs with guanine; thymine pairs with cytosine",
+   "Adenine pairs with cytosine; guanine pairs with thymine",
+   "Adenine pairs with uracil; guanine pairs with thymine",
+   "Adenine pairs with thymine; guanine pairs with cytosine"
+  ],
+  "answer": 3,
+  "explanation": "Slide 8: Base-Pair Rule - Adenine <==> Thymine, Guanine <==> Cytosine."
+ },
+ {
+  "type": "mcq",
+  "q": "Sanger sequencing (1977) is based on which principle?",
+  "options": [
+   "Bridge amplification",
+   "Chain termination",
+   "Ionic current sensing",
+   "Cyclic reversible termination"
+  ],
+  "answer": 1,
+  "explanation": "Slide 9: 'Sanger sequencing (1977) chain termination' - each reaction proceeds until a replication-terminating nucleotide is added.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is NOT one of the reaction components shown for Sanger sequencing?",
+  "options": [
+   "A DNA primer",
+   "Terminator bases",
+   "A protein nanopore",
+   "DNA polymerase"
+  ],
+  "answer": 2,
+  "explanation": "Slide 9 shows DNA primer, terminator bases, free DNA bases (A, C, G, T) and DNA polymerase. A protein nanopore belongs to Oxford Nanopore (slide 39)."
+ },
+ {
+  "type": "mcq",
+  "q": "In the classic Sanger method on slide 9, how are the terminated DNA fragments separated so the sequence can be read?",
+  "options": [
+   "By electrophoresis in separate lanes of a gel",
+   "By passing them through a protein nanopore",
+   "By imaging clusters on a flowcell after each cycle",
+   "By recording light pulses in zero-mode waveguides"
+  ],
+  "answer": 0,
+  "explanation": "Slide 9: DNA is split into four aliquots (each with polymerase, four dNTPs and a terminator); the mixtures are loaded into separate lanes of a gel and electrophoresis separates the fragments."
+ },
+ {
+  "type": "mcq",
+  "q": "The Human Genome Project ran during which period?",
+  "options": [
+   "1977-1990",
+   "1990-2003",
+   "2000-2010",
+   "2005-2015"
+  ],
+  "answer": 1,
+  "explanation": "Slide 10: Human Genome Project 1990-2003 (first draft 1990-2000; finished draft 2000-2003)."
+ },
+ {
+  "type": "mcq",
+  "q": "According to slide 10, roughly how much did the Human Genome Project's first draft (1990-2000) cost?",
+  "options": [
+   "~US$150 million",
+   "~US$30 million",
+   "~US$3 billion",
+   "~US$300 million"
+  ],
+  "answer": 3,
+  "explanation": "Slide 10: First draft 1990-2000 ~$300 million; finished draft 2000-2003 ~$150 million; total ~140億台幣."
+ },
+ {
+  "type": "mcq",
+  "q": "What do the NHGRI 'cost per raw megabase' and 'cost per human genome' charts (2001-2019) show?",
+  "options": [
+   "Sanger sequencing became cheaper than NGS after about 2015",
+   "Sequencing costs followed Moore's Law closely throughout 2001 to 2019",
+   "After NGS arrived (~2008), costs fell far faster than Moore's Law",
+   "Costs stayed flat until 2015 and then rose with 3rd generation"
+  ],
+  "answer": 2,
+  "explanation": "Slides 13-14: Sanger-era costs tracked roughly with Moore's Law, then from ~2007-2008 the NGS curve dropped steeply, far below the Moore's Law line.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Slide 15 compares sequencing a human genome during the Human Genome Project with 'Today'. Which comparison is correct?",
+  "options": [
+   "~13 years then versus ~1-3 hours today",
+   "~1-3 years then versus ~6-8 days today",
+   "~6-8 months then versus ~1-3 days today",
+   "~6-8 years then versus ~1-3 days today"
+  ],
+  "answer": 3,
+  "explanation": "Slide 15: Human Genome Project (1st sequence) ~6-8 years; Today ~1-3 days.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "The 1000 Genomes Project, described as 'A Deep Catalog of Human Genetic Variation', ultimately covered:",
+  "options": [
+   "1,000 humans from 10 populations",
+   "20,343 donors from 50 tumour types",
+   "2,535 humans from 26 populations",
+   "11,000 patients from 33 tumour types"
+  ],
+  "answer": 2,
+  "explanation": "Slide 16: 1000 Genomes Project (Nature 2010) - 2535 Humans, 26 Populations."
+ },
+ {
+  "type": "mcq",
+  "q": "Obama's Precision Medicine Initiative (announced January 2015) sought how much funding, per the Nature news item on slide 17?",
+  "options": [
+   "US$215 million",
+   "US$300 million",
+   "US$150 million",
+   "US$2.5 billion"
+  ],
+  "answer": 0,
+  "explanation": "Slide 17: 'Obama to seek $215 million for precision-medicine plan' (30 January 2015)."
+ },
+ {
+  "type": "mcq",
+  "q": "Under the Precision Medicine Initiative (slide 17), what was the NIH's National Cancer Institute tasked with?",
+  "options": [
+   "Studying cancer markers in individual genomes for targeted treatment",
+   "Building databases to support precision-medicine research and regulation",
+   "Revamping the regulatory review process for personalised therapies",
+   "Reviewing advanced genetic-sequencing technologies before approval"
+  ],
+  "answer": 0,
+  "explanation": "Slide 17: NCI - cancer-related markers in individuals' genomes, which could lead to more-targeted treatments. The other three are listed as FDA tasks."
+ },
+ {
+  "type": "mcq",
+  "q": "At the individual-patient level (slide 18), cancer genome projects aim to identify all genome variants of a cancer. Which variant classes are listed?",
+  "options": [
+   "Somatic + germline: point mutations, indels, CNVs, rearrangements",
+   "Germline only: point mutations, indels and copy number changes",
+   "Somatic only: point mutations and transcript expression changes",
+   "Somatic only: DNA methylation changes and histone modification changes"
+  ],
+  "answer": 0,
+  "explanation": "Slide 18: 'Identify all genome variants associated with an individual cancer (somatic and germline) including point mutations, insertions and deletions, copy number changes, structural rearrangements.'"
+ },
+ {
+  "type": "mcq",
+  "q": "Which description matches The Cancer Genome Atlas (TCGA) as shown on slide 19?",
+  "options": [
+   "Started 2005; 33 tumour types, ~11,000 patients, 2.5 PB of data",
+   "Started 2008; more than 50 tumour types, 20,343 donors, 25 PB",
+   "Started 2010; 26 populations, 2,535 people, 7 data types",
+   "Started 1990; 23 chromosomes, 3 billion bp, 20 institutions"
+  ],
+  "answer": 0,
+  "explanation": "Slide 19: NCI's TCGA (2005) - 2.5 petabytes of data, 33 different tumour types (10 rare), 11,000 patients, 7 data types, 20 collaborating institutions.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "The International Cancer Genome Consortium (ICGC), shown on slide 19, was launched in which year and at what scale?",
+  "options": [
+   "2005; 11,000 patients, 33 tumour types",
+   "2008; 20,343 donors, >50 tumour types",
+   "2010; 2,535 humans, 26 populations",
+   "2015; 215 donors, 10 rare cancers"
+  ],
+  "answer": 1,
+  "explanation": "Slide 19: ICGC (2008) - international network of cancer genome projects; 20,343 donors, >50 tumour types."
+ },
+ {
+  "type": "mcq",
+  "q": "Shotgun sequencing is best described as:",
+  "options": [
+   "Sequencing one chromosome at a time from one end to the other end",
+   "Reading a single long molecule continuously through a protein pore",
+   "Randomly breaking DNA into pieces, then reassembling by overlaps",
+   "Capturing only the exons and then sequencing them at very high depth"
+  ],
+  "answer": 2,
+  "explanation": "Slide 20: Shotgun sequencing - 'Randomly breaking up DNA sequences into small pieces; Reassembling the sequence by looking for regions of overlap.'",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Slide 21 compares short read alignment to 'a jigsaw puzzle where they give you the cover on the box'. In sequencing terms, the box cover is:",
+  "options": [
+   "The flowcell that holds the DNA library clusters",
+   "A reference genome that reads are aligned against",
+   "The adapter sequence attached to both ends of each fragment",
+   "The quality string stored in each FASTQ record"
+  ],
+  "answer": 1,
+  "explanation": "Slide 21 (Short Read Alignment): reads are puzzle pieces; the 'cover on the box' is the known picture - i.e., the reference sequence used to place short reads, unlike de novo assembly by overlaps (slide 20)."
+ },
+ {
+  "type": "mcq",
+  "q": "What are the three main stages of an NGS experiment (slide 22)?",
+  "options": [
+   "DNA extraction -> gel electrophoresis -> base calling",
+   "Sequencing -> library preparation -> data analysis",
+   "Bridge amplification -> alignment -> library preparation",
+   "Library preparation -> sequencing -> data analysis"
+  ],
+  "answer": 3,
+  "explanation": "Slide 22: NGS experiment setup - DNA sample -> Library Preparation -> NGS instrument (Sequencing) -> Data (Data Analysis).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which sequence of steps matches library preparation as shown on the GATK slide?",
+  "options": [
+   "Attach adapters -> extract nucleic acids -> shear dsDNA into fragments",
+   "Shear dsDNA into fragments -> amplify clusters -> extract nucleic acids",
+   "Extract nucleic acids -> attach barcodes to flowcell -> image clusters",
+   "Extract nucleic acids -> shear dsDNA into fragments -> attach adapters"
+  ],
+  "answer": 3,
+  "explanation": "Slide 24: 1) Extract nucleic acids from blood, tissue, saliva, etc. 2) Shear dsDNA into fragments 3) Attach adapters to fragments -> Library.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "During library preparation, what must be done if the starting material is RNA?",
+  "options": [
+   "Sequence it directly without change",
+   "Make cDNA from it by RT-PCR",
+   "Shear it into 300 bp RNA fragments",
+   "Attach P5/P7 adapters to the RNA"
+  ],
+  "answer": 1,
+  "explanation": "Slide 24: 'If RNA: make cDNA' (RNA -> DNA via RT-PCR) before purifying fragments."
+ },
+ {
+  "type": "mcq",
+  "q": "On an Illumina flowcell, how can multiple samples share a single lane?",
+  "options": [
+   "Each sample is loaded at a different time",
+   "Each sample uses a different dye colour",
+   "Each sample is indexed with a DNA barcode",
+   "Each sample is given its own nanopore"
+  ],
+  "answer": 2,
+  "explanation": "Slide 25: 'HTS machine processes a flowcell containing lanes; Each lane may contain multiple samples (indexed with a DNA barcode).'",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to the GATK 'Sequencing the library' slide, a Read group (RG) specifies:",
+  "options": [
+   "A combination of chromosome and position",
+   "A combination of sample and flowcell",
+   "The set of reads sharing one adapter type",
+   "The quality scores of one sequencing cycle"
+  ],
+  "answer": 1,
+  "explanation": "Slide 25: 'Read group (RG) specifies a combination of sample and flowcell.'"
+ },
+ {
+  "type": "mcq",
+  "q": "What happens during Illumina bridge amplification?",
+  "options": [
+   "Each DNA molecule is amplified on a bead inside an oil droplet",
+   "The polymerase is fixed at the bottom of a zero-mode waveguide",
+   "Fragments are separated by size in lanes of an agarose gel",
+   "Library molecules on the flowcell are amplified into clusters"
+  ],
+  "answer": 3,
+  "explanation": "Slides 25-26: Bridge amplification - 'DNA libraries deposited on flowcell -> amplified to form clusters'; solid-phase amplification, one DNA molecule per cluster.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Per the Metzker (2010) figure on slide 26, Illumina solid-phase bridge amplification produces roughly how many molecular clusters?",
+  "options": [
+   "10-20 thousand",
+   "1-2 million",
+   "100-200 billion",
+   "100-200 million"
+  ],
+  "answer": 3,
+  "explanation": "Slide 26: solid-phase amplification, one DNA molecule per cluster -> cluster growth -> '100-200 million molecular clusters'."
+ },
+ {
+  "type": "mcq",
+  "q": "Which order correctly describes one cycle of Illumina sequencing by cyclic reversible termination?",
+  "options": [
+   "Cleave dye and terminator -> add four dye-labelled nucleotides -> image",
+   "Add one unlabelled nucleotide -> measure light pulse -> remove polymerase",
+   "Add four dye-labelled nucleotides -> wash, image -> cleave dye and terminator",
+   "Image the flowcell first -> add four dye-labelled nucleotides -> wash and repeat"
+  ],
+  "answer": 2,
+  "explanation": "Slide 27: incorporate all four nucleotides, each labelled with a different dye -> wash, four-colour imaging -> cleave dye and terminating groups, wash -> repeat cycles.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "How does Illumina determine the full read sequence (base calling), per slide 28?",
+  "options": [
+   "Each cycle's image shows which of A/C/G/T was incorporated",
+   "The ionic current shift in each pore identifies a k-mer",
+   "The length of each gel band reveals the terminal base",
+   "The duration of each light pulse in a well reveals the base type"
+  ],
+  "answer": 0,
+  "explanation": "Slide 28: 'Determine the full sequence by base calling - each PCR cycle: image tells you if A/C/G/T was incorporated in that cycle'; done by Illumina software on the instrument, for fragments up to 150 nucleotides."
+ },
+ {
+  "type": "mcq",
+  "q": "Which is listed as a DISADVANTAGE (con) of Illumina sequencing on slide 30?",
+  "options": [
+   "Throughput is very low compared with first-generation Sanger",
+   "Price per base pair is the highest of all platforms",
+   "Sequence quality decreases towards the end of the read",
+   "Reads are too long to align to a reference genome"
+  ],
+  "answer": 2,
+  "explanation": "Slide 30: Illumina pros - very high throughput, best price/bp; con - sequence quality decreases towards the end; read length 2 x 150/250 bp.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What read length does slide 30 give for Illumina sequencing?",
+  "options": [
+   "600-1,000 bp",
+   "2 x 150/250 bp",
+   "10-100 kb",
+   "1.5 x 10^4 bp (average)"
+  ],
+  "answer": 1,
+  "explanation": "Slide 30: Illumina read length 2* 150/250 bp. 600-1000 bp = Sanger; 10-100 kb = Nanopore long reads; 1.5x10^4 avg = PacBio RSII."
+ },
+ {
+  "type": "mcq",
+  "q": "In the slide 31 comparison, how many reads per run does the Sanger ABI 3730xl produce, and at what cost per million bases?",
+  "options": [
+   "10^9 reads; US$0.03 per million bases",
+   "8.2 x 10^7 reads; US$0.1 per million bases",
+   "1 x 10^6 reads; US$8.57 per million bases",
+   "96 reads; US$500 per million bases"
+  ],
+  "answer": 3,
+  "explanation": "Slide 31: Sanger ABI 3730xl - 96 reads per run, 0.5-3 h, US$500 per million bases. The others are Illumina, Ion Torrent and 454."
+ },
+ {
+  "type": "mcq",
+  "q": "In PacBio Single Molecule Real Time (SMRT) sequencing, what are the ZMW wells?",
+  "options": [
+   "The hairpin adapters on each template",
+   "The pores that sense ionic current",
+   "The sites where sequencing takes place",
+   "The lanes that hold barcoded samples"
+  ],
+  "answer": 2,
+  "explanation": "Slide 33: 'ZMW wells - sites where sequencing takes place'; all four dNTPs are labelled; a modified polymerase incorporates them while a camera records the emitted light.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What is the purpose of the PacBio SMRTbell template?",
+  "options": [
+   "A leader sequence guides DNA into a motor protein",
+   "Two hairpin adapters allow continuous circular sequencing",
+   "Barcodes let multiple samples share one flowcell lane",
+   "Terminator bases stop the polymerase after each incorporated base"
+  ],
+  "answer": 1,
+  "explanation": "Slides 33-34: 'SMRTbell template - two hairpin adapters allow continuous circular sequencing'; adaptors are ligated to the amplicon before sequencing."
+ },
+ {
+  "type": "mcq",
+  "q": "How is each base detected in PacBio SMRT sequencing?",
+  "options": [
+   "A change in ionic current is measured as the DNA moves through a nanopore",
+   "A camera records the colour of light as each labelled base is added",
+   "A gel band is read after the chain is terminated by a labelled base",
+   "Four-colour images of clusters are captured after each wash cycle"
+  ],
+  "answer": 1,
+  "explanation": "Slide 33: modified polymerase - 'as a nucleotide is incorporated, a camera records the emitted light'; PacBio output - each colour change from the ZMWs corresponds to one base (e.g., 'C' pulse, 'A' pulse)."
+ },
+ {
+  "type": "mcq",
+  "q": "In the PacBio SMRT workflow (slide 34), what is the final output of the primary analysis of a circular template?",
+  "options": [
+   "A FASTQ file of 2 x 150 bp paired reads",
+   "A squiggle of ionic current over time",
+   "A coverage plot across the genome",
+   "A circular consensus sequence (CCS)"
+  ],
+  "answer": 3,
+  "explanation": "Slide 34: 1) generate amplicon 2) ligate SMRTbell adaptors 3) sequence 4) data analysis: raw long read -> processed long read -> single-molecule fragments -> circular consensus sequence (ccs)."
+ },
+ {
+  "type": "mcq",
+  "q": "For the PacBio Sequel System run shown on slide 37 (30 kb size-selected human library), which statement is correct?",
+  "options": [
+   "Half of the data were in reads >20 kb",
+   "Half of the data were in reads >60 kb",
+   "The longest read reached about 4 Mb in length",
+   "Each SMRT Cell produced ~10^9 reads"
+  ],
+  "answer": 0,
+  "explanation": "Slide 37: read lengths >20 kb; data per SMRT Cell 5-8 Gb; half of data in reads >20 kb; top 5% >35 kb; maximum >60 kb; each SMRT Cell 1M ~365,000 reads. 4 Mb is the Nanopore record (slide 39)."
+ },
+ {
+  "type": "mcq",
+  "q": "Oxford Nanopore sequencing identifies bases by detecting:",
+  "options": [
+   "Light emitted when a labelled base is added in a zero-mode waveguide",
+   "Fluorescent dyes imaged on amplified clusters after each wash cycle",
+   "Ionic current change as the molecule passes through a protein pore",
+   "Fragment sizes separated by electrophoresis after chain termination"
+  ],
+  "answer": 2,
+  "explanation": "Slide 39 (red text): 'ionic current change when the molecule passes through a protein nanopore'.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which read-length figures does slide 39 give for Oxford Nanopore?",
+  "options": [
+   "10-100 kb long reads; 100-300 kb ultra-long; longest 4 Mb",
+   "1-10 kb long reads; 10-30 kb ultra-long; longest 60 kb",
+   "600-1,000 bp long reads; 2 x 250 bp ultra-long; longest 1 Mb",
+   "20-35 kb long reads; 35-60 kb ultra-long; longest 400 kb"
+  ],
+  "answer": 0,
+  "explanation": "Slide 39: 10-100 kb for long reads sequencing; 100-300 kb for ultra-long reads sequencing; the longest read so far is 4 Mb.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the Oxford Nanopore diagram on slide 39, each current shift in the 'squiggle' output corresponds to:",
+  "options": [
+   "One labelled nucleotide added by the immobilised polymerase",
+   "One cluster imaged on the flowcell surface",
+   "A particular k-mer translocating through the pore",
+   "One chain-terminated fragment on the gel"
+  ],
+  "answer": 2,
+  "explanation": "Slide 39: 'ONT output (squiggles) - each current shift as DNA translocates through the pore corresponds to a particular k-mer.'"
+ },
+ {
+  "type": "mcq",
+  "q": "In the four-platform comparison table (slide 40), which platform has the highest error rate?",
+  "options": [
+   "Oxford Nanopore (2-13%)",
+   "PacBio RSII (0.1-1%)",
+   "Illumina HiSeq 2500 (0.1%)",
+   "Sanger ABI (10^-3 %)"
+  ],
+  "answer": 0,
+  "explanation": "Slide 40: error rate (%) - Sanger 10^-3; Illumina 0.1; PacBio RSII 0.1-1; Oxford Nanopore 2-13.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "A lab needs to sequence many samples as cheaply as possible per base and only needs short reads. Based on slide 40, which platform fits best?",
+  "options": [
+   "Sanger ABI",
+   "Illumina HiSeq 2500",
+   "PacBio RSII",
+   "Oxford Nanopore"
+  ],
+  "answer": 1,
+  "explanation": "Slide 40: cost per million bases - Sanger $500, Illumina $0.03, PacBio $0.4-0.8, Nanopore $6.44-17.9; Illumina also has ~10^9 reads per run (and slide 30: best price/bp)."
+ },
+ {
+  "type": "mcq",
+  "q": "According to slide 40, which platform gives the longest average read length?",
+  "options": [
+   "PacBio RSII (1.5 x 10^4)",
+   "Sanger ABI (600-1,000)",
+   "Illumina HiSeq 2500 (2 x 125-250)",
+   "Oxford Nanopore (2.5 x 10^4)"
+  ],
+  "answer": 3,
+  "explanation": "Slide 40: read length - Sanger 600-1000; Illumina 2x125-250; PacBio RSII 1.5x10^4 (avg); Oxford Nanopore 2.5x10^4 (avg)."
+ },
+ {
+  "type": "mcq",
+  "q": "Which recommended sequencing depth matches each sequencing type on the 'Types of DNA Sequencing' slide?",
+  "options": [
+   "WGS >500X; whole exome >50-100X; targeted >30X",
+   "WGS >30X; whole exome >50-100X; targeted >500X",
+   "WGS >30X; whole exome >500X; targeted >50-100X",
+   "WGS >100X; whole exome >30X; targeted >1,000X or more"
+  ],
+  "answer": 1,
+  "explanation": "Slide 41: Whole genome sequencing depth >30X; whole exome sequencing >50X~100X; targeted sequencing >500X.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to slide 41, the whole exome represents about what fraction of the genome?",
+  "options": [
+   "About 20%",
+   "About 2%",
+   "About 50%",
+   "About 0.02%"
+  ],
+  "answer": 1,
+  "explanation": "Slide 41: '2% of the genome' is shown under whole exome sequencing (sequencing region: whole exome; variants in coding regions).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "A clinic wants to check known variants in a small customised gene panel at very high depth and at the lowest cost. Which approach from slide 41 fits best?",
+  "options": [
+   "Targeted sequencing",
+   "Whole genome sequencing",
+   "Whole exome sequencing",
+   "Shotgun de novo assembly"
+  ],
+  "answer": 0,
+  "explanation": "Slide 41: targeted sequencing - specific regions (could be customized), depth >500X, identifies SNPs/INDELs in specific regions, 'Most Cost effective'."
+ },
+ {
+  "type": "mcq",
+  "q": "On the 'NGS applications' map (slide 42), ChIP-seq and DNA methylation belong to which level?",
+  "options": [
+   "Epigenetic level",
+   "DNA level",
+   "RNA level",
+   "Protein level"
+  ],
+  "answer": 0,
+  "explanation": "Slide 42: NGS applications - DNA level (whole genome, exome seq, genotyping, target region seq); RNA level (small RNA seq, non-coding RNA seq, transcriptome seq); Epigenetic level (DNA methylation, ChIP seq).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which order correctly shows the information flow of sequencing data on slide 43?",
+  "options": [
+   "FASTQ -> image analysis -> coverage -> SAM/BAM",
+   "SAM/BAM -> FASTQ -> image analysis -> coverage",
+   "Image analysis -> SAM/BAM -> FASTQ -> coverage",
+   "Image analysis -> FASTQ -> SAM/BAM -> coverage"
+  ],
+  "answer": 3,
+  "explanation": "Slide 43: Information flow of sequencing data - sequencer image analysis -> fastq -> SAM/BAM -> coverage.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the slide 43 data flow, which file type holds reads already placed at reference positions (e.g., 'chr10 3000101 ... 51M')?",
+  "options": [
+   "FASTQ",
+   "Coverage track",
+   "SAM/BAM",
+   "Raw image file"
+  ],
+  "answer": 2,
+  "explanation": "Slide 43: the SAM/BAM example lists each read with chromosome (chr10), position and alignment fields, after FASTQ and before coverage."
+ }
+]

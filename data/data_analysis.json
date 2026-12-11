@@ -1,0 +1,683 @@
+[
+ {
+  "type": "mcq",
+  "q": "According to the 'Vision: The Core of Precision Medicine' slide, which four data inputs converge on the individual patient?",
+  "options": [
+   "Genotype, deep clinical phenotypes, behavior/environment, multi-omics",
+   "Family history, imaging archives, pharmacy sales, wearable devices",
+   "Genotype, insurance claims, hospital billing codes, multi-omics",
+   "Deep clinical phenotypes, cost data, survey panels, proteomics only"
+  ],
+  "answer": 0,
+  "explanation": "Slide 3: Genotype (基因型), Deep Clinical Phenotypes (深度臨床表型), Behavior/Environment (行為/環境) and Multi-Omics (多體學) feed into the individual; precision medicine integrates an individual's data for more accurate, tailored healthcare.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "How does the lecture distinguish precision medicine from personalized medicine?",
+  "options": [
+   "They are synonyms; the slide uses both terms for the same population approach",
+   "Personalized targets subgroups with similar biology; precision plans for one individual",
+   "Precision targets subgroups with similar biology; personalized plans for one individual",
+   "Precision relies only on lifestyle data; personalized relies only on genomic sequencing"
+  ],
+  "answer": 2,
+  "explanation": "Slide 4: Precision medicine focus = identifying subgroups with similar biological features for tailored treatments (targeted therapy based on group characteristics); personalized medicine focus = designing a comprehensive treatment strategy for a single individual.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In TMU's precision medicine framework (北醫精準醫療面向), hospital HIS data/TMUCRD and NHI data/NHIRD supply which dimension?",
+  "options": [
+   "Microbiome and metagenomics",
+   "Behavior / environment data",
+   "Deep clinical phenotypes",
+   "Genotype and multi-omics data"
+  ],
+  "answer": 2,
+  "explanation": "Slide 5: Deep Clinical Phenotypes come from affiliated-hospital HIS data/TMUCRD and NHI data/NHIRD, handled by the Clinical Research Center; genotype comes from wet lab/NGS core; behavior/environment from project enrolment and public data."
+ },
+ {
+  "type": "mcq",
+  "q": "The All of Us slides criticise past genomic research. Nearly what share of participants in major genome-wide association studies were of European ancestry?",
+  "options": [
+   "About 90%",
+   "About 50%",
+   "About 30%",
+   "About 77%"
+  ],
+  "answer": 0,
+  "explanation": "Slide 7 ('The Limits of Our Past Knowledge'): nearly 90% of participants in major GWAS were of European ancestry, limiting applicability of findings to all populations."
+ },
+ {
+  "type": "mcq",
+  "q": "When was the U.S. Precision Medicine Initiative launched, of which All of Us is the central component?",
+  "options": [
+   "2003",
+   "2024",
+   "2013",
+   "2015"
+  ],
+  "answer": 3,
+  "explanation": "Slide 8 / Slide 15: The U.S. Precision Medicine Initiative was launched in 2015; All of Us is its core element.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which organization runs the All of Us Research Program, according to the slides?",
+  "options": [
+   "U.S. Food and Drug Administration (FDA)",
+   "U.S. Centers for Disease Control and Prevention (CDC)",
+   "World Health Organization (WHO)",
+   "U.S. National Institutes of Health (NIH)"
+  ],
+  "answer": 3,
+  "explanation": "Slide 9: All of Us is a national longitudinal research initiative by the U.S. National Institutes of Health (NIH)."
+ },
+ {
+  "type": "mcq",
+  "q": "Which pair of figures for All of Us enrolment is given on the slides?",
+  "options": [
+   "Over 250,000,000 enrolled; target 300,000,000+",
+   "Over 810,000 enrolled; target 1,000,000+",
+   "Over 245,000 enrolled; target 500,000+",
+   "Over 4,000,000 enrolled; target 10,000,000+"
+  ],
+  "answer": 1,
+  "explanation": "Slide 9: Over 810,000 participants enrolled; target 1,000,000+ participants (one million or more from across the U.S.)."
+ },
+ {
+  "type": "mcq",
+  "q": "What percentage of All of Us participants come from groups historically underrepresented in biomedical research?",
+  "options": [
+   "50%",
+   "90%",
+   "77%",
+   "25%"
+  ],
+  "answer": 2,
+  "explanation": "Slide 10: 77% of participants are from groups historically underrepresented in biomedical research; approximately 50% are from underrepresented racial and ethnic groups.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to the 'Comparative Advantage' section, what is the main shortcoming of the 1000 Genomes Project relative to All of Us?",
+  "options": [
+   "No genomic sequence data at all for its participants",
+   "Cohort concentrated mainly within the UK population",
+   "Less extensive corresponding health and lifestyle data",
+   "Recruitment limited to people of European ancestry"
+  ],
+  "answer": 2,
+  "explanation": "Slide 10: vs. 1000 Genomes Project - diverse, but focused primarily on genomic diversity with less extensive health and lifestyle data. (The UK-population concentration is the UK Biobank critique.)"
+ },
+ {
+  "type": "mcq",
+  "q": "In the 2024 analysis of ~245,000 All of Us whole genomes, roughly how many newly discovered variants were in coding regions?",
+  "options": [
+   "More than 1 billion",
+   "About 3.9 million",
+   "About 275 million",
+   "About 3,724"
+  ],
+  "answer": 1,
+  "explanation": "Slide 11: >1 billion variants identified; >275 million previously unreported; ~3.9 million of the new variants were in coding regions; EHR linkage tied 3,724 variants to 117 diseases."
+ },
+ {
+  "type": "mcq",
+  "q": "Which data type is NOT listed among the All of Us 'multi-dimensional view of human health'?",
+  "options": [
+   "Insurance reimbursement claims",
+   "Physical measurements such as blood pressure",
+   "Survey responses on lifestyle and history",
+   "Wearable device records (e.g., Fitbit)"
+  ],
+  "answer": 0,
+  "explanation": "Slide 12: Survey responses, physical measurements, genomic data (WGS and genotyping arrays), EHR (diagnoses, prescriptions, labs) and wearable device records. Claims data are not listed."
+ },
+ {
+  "type": "mcq",
+  "q": "In the All of Us Researcher Hub, which component is the secure, cloud-based environment for individual-level data analysis?",
+  "options": [
+   "Data Snapshots",
+   "Research Project Directory",
+   "Data Browser",
+   "Researcher Workbench"
+  ],
+  "answer": 3,
+  "explanation": "Slide 13: Registered Access = Researcher Workbench, the secure, cloud-based platform for individual-level analysis and collaboration. Data Browser/Snapshots are public exploration; Project Directory is public transparency.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which All of Us access tier requires additional approval and holds granular individual-level data such as genomics?",
+  "options": [
+   "Registered Tier",
+   "Open Research Tier",
+   "Controlled Tier",
+   "Public Tier"
+  ],
+  "answer": 2,
+  "explanation": "Slide 14: Controlled Tier - requires additional approval; more granular individual-level data (e.g., genomics) with higher re-identification risk.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What characterises the All of Us Registered Tier?",
+  "options": [
+   "Only available to staff of the U.S. NIH itself",
+   "No login required; only aggregate data and summary statistics shown",
+   "Registration + training; de-identified individual-level data",
+   "Extra approval; granular genomic data, higher risk"
+  ],
+  "answer": 2,
+  "explanation": "Slide 14: Registered Tier requires user registration and training; contains de-identified, individual-level data with a low risk of re-identification."
+ },
+ {
+  "type": "mcq",
+  "q": "How is the All of Us Public Tier accessed, and what does it contain?",
+  "options": [
+   "Through the Researcher Workbench; individual-level EHR records",
+   "Via Jupyter notebooks in the TRE; raw genome files",
+   "Data Snapshots & Data Browser; de-identified statistics",
+   "Via written request to NIH; identifiable survey data"
+  ],
+  "answer": 2,
+  "explanation": "Slide 16 (and Slide 14): Public tier contains only statistical data, de-identified, open access through Data Snapshots & Data Browser; no login required."
+ },
+ {
+  "type": "mcq",
+  "q": "When did TMU become Taiwan's first gateway to All of Us?",
+  "options": [
+   "May 2024",
+   "December 2022",
+   "March 2018",
+   "October 2015"
+  ],
+  "answer": 0,
+  "explanation": "Slide 15: 'A Pioneering Moment: TMU is Taiwan's First Gateway to All of Us' - May 2024 (timeline from 2015 Precision Medicine Initiative launch)."
+ },
+ {
+  "type": "mcq",
+  "q": "A student types 'lung cancer' into the All of Us Data Browser and wants to see which related diseases have the most cases. What should she do next?",
+  "options": [
+   "Click the 'Conditions' category to view charts",
+   "Write SQL in a Jupyter notebook in the TRE",
+   "Request Controlled Tier approval from NIH",
+   "Open the Cohort Builder and add exclusion groups"
+  ],
+  "answer": 0,
+  "explanation": "Slides 17-19: Keyword search for a specific disease; clicking 'Conditions' displays charts of diseases related to lung cancer and their case counts."
+ },
+ {
+  "type": "mcq",
+  "q": "In the All of Us Researcher Workbench, how is online analysis performed?",
+  "options": [
+   "By downloading individual records to a personal laptop for SAS",
+   "Through the Trusted Research Environment (TRE) with Jupyter notebooks",
+   "Inside the offline Data Clean Room on the Shuang-Ho campus",
+   "Only through pre-made charts in the public Data Browser"
+  ],
+  "answer": 1,
+  "explanation": "Slide 21: 'Online analysis through Trusted Research Environment (TRE)' - screenshot shows Jupyter notebooks in the Workbench. Slide 20 shows the Cohort Builder (include/exclude participant groups)."
+ },
+ {
+  "type": "mcq",
+  "q": "Which is NOT one of the Stage 2 'Data Passport' steps in the TMU researcher onboarding for All of Us?",
+  "options": [
+   "Register on the All of Us Research Hub",
+   "Complete Responsible Conduct of Research training",
+   "Sign the Data User Code of Conduct",
+   "Obtain IRB approval through TMU-JIRB"
+  ],
+  "answer": 3,
+  "explanation": "Slide 22: Stage 2 (Individual Authorization) = Register, Verify Identity, Complete the All of Us Responsible Conduct of Research training, Agree to Terms (sign the Data User Code of Conduct). IRB/TMU-JIRB belongs to the TMUCRD process."
+ },
+ {
+  "type": "mcq",
+  "q": "Which of these is NOT on the slide listing datasets the TMU Office of Data Science can provide (數據處可提供之相關資料)?",
+  "options": [
+   "NHANES",
+   "Taiwan Biobank",
+   "MIMIC-IV",
+   "SEER registry"
+  ],
+  "answer": 3,
+  "explanation": "Slide 25: TMUCRD, NHIRDB, Taiwan Biobank, TPMI, NAHSIT, Cancer Registry, TriNetX, OHDSI, All of US, TCGA, UK Biobank, NHANES, Meta-analysis, MIMIC-III, MIMIC-IV, MOVER, GBD. SEER is not listed."
+ },
+ {
+  "type": "mcq",
+  "q": "Why, according to the slides, does the rise of real-world evidence (RWE) demand deeper data such as TMUCRD?",
+  "options": [
+   "Clinical trials are no longer accepted by regulators",
+   "EHR data are too small to answer most questions",
+   "Genomic data alone can now replace clinical records",
+   "Claims databases often lack the clinical depth needed"
+  ],
+  "answer": 3,
+  "explanation": "Slide 27: Traditional data sources like claims databases often lack the clinical depth needed; TMU integrates rich, longitudinal EHRs from three affiliated hospitals to generate high-impact RWE.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which set of figures correctly describes TMUCRD?",
+  "options": [
+   "810K+ patients, 245K+ genomes, 20+ years, 117K+ cancer patients",
+   "1M+ patients, 4M+ hospitalizations, 10+ years, 27K+ cancer patients",
+   "4M+ patients, 1M+ hospitalizations, 16+ years, 72K+ cancer patients",
+   "250M+ patients, 170+ organizations, 30+ countries, 12 Taiwan hospitals"
+  ],
+  "answer": 2,
+  "explanation": "Slide 28: TMUCRD - 4M+ patients, 1M+ hospitalizations, 16+ years of longitudinal data (up to 2023), 72K+ cancer patients (up to 2021).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "TMUCRD is linked with which two external registries, and which certification covers its privacy management?",
+  "options": [
+   "Cancer Registry and Death Registry; ISO 29100",
+   "Birth Registry and Taiwan Biobank; ISO/IEC 27001",
+   "NHIRD and Taiwan Biobank; HIPAA",
+   "Death Registry and Biobank; ISO 9001"
+  ],
+  "answer": 0,
+  "explanation": "Slide 28: Links to the Taiwan Cancer Registry and National Death Registry; ISO 29100 certified - privacy information management meets international standards for protecting PII."
+ },
+ {
+  "type": "mcq",
+  "q": "Which TMUCRD data category covers services not paid by national insurance, such as long-term health check-ups?",
+  "options": [
+   "Vital signs & more",
+   "Structured reports",
+   "Unstructured text",
+   "Self-pay items"
+  ],
+  "answer": 3,
+  "explanation": "Slide 29: Self-Pay Items - access to data not covered by national insurance, like long-term health check-ups."
+ },
+ {
+  "type": "mcq",
+  "q": "TMUCRD has been converted to which common data model, and what institutional status does TMU hold?",
+  "options": [
+   "CDISC SDTM; Asia's first All of Us data partner",
+   "HL7 FHIR; Taiwan's only TriNetX founding member",
+   "openEHR; Taiwan's sole UK Biobank access hub",
+   "OMOP CDM; Taiwan's exclusive official OHDSI member"
+  ],
+  "answer": 3,
+  "explanation": "Slide 30: TMUCRD is converted to the Observational Medical Outcomes Partnership (OMOP) Common Data Model; TMU is Taiwan's exclusive official member of the OHDSI initiative.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "A researcher wants an instant check of how many TMU patients have a specific diagnosis before writing a proposal. Which tool fits best?",
+  "options": [
+   "TMUCRD Catalog (data dictionary tool)",
+   "TMUCRD Disease-BI (dBI) dashboard",
+   "Confidentiality Agreement (APP05)",
+   "Report to go (Data Clean Room)"
+  ],
+  "answer": 1,
+  "explanation": "Slide 31: TMUCRD Disease-BI (dBI) is a self-service dashboard for instant cohort sizing (patient counts for diagnoses, procedures, medications). The Catalog is the data dictionary; PICOTS (APP01) is for complex custom queries.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "For a complex custom query, the PICOTS consultation (APP01) returns a preliminary sample count for the IRB in about how long?",
+  "options": [
+   "About 1 month",
+   "3-6 months",
+   "Within 1-2 working days",
+   "7-10 working days"
+  ],
+  "answer": 3,
+  "explanation": "Slide 31 & Slide 41: Submit your criteria and the team provides a preliminary sample count for the IRB (近一年三院樣本數) in 7-10 working days."
+ },
+ {
+  "type": "mcq",
+  "q": "A team plans an NLP project on pathology, radiology and discharge-summary text in TMUCRD. Which access model must they use?",
+  "options": [
+   "Report to go (Data Clean Room)",
+   "Linked my data (own data linkage)",
+   "Data to go (de-identified dataset)",
+   "Public Data Browser"
+  ],
+  "answer": 0,
+  "explanation": "Slide 32: Report to go (Data Clean Room) is the ONLY model for analyzing unstructured text (Pathology, Radiology, Discharge Summaries) - ideal for NLP projects.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What is the key restriction of the TMUCRD 'Data to go' access model?",
+  "options": [
+   "Only aggregated results may ever be taken out of TMU",
+   "Not for datasets with free-text or highly sensitive columns",
+   "Available only to registered All of Us researchers",
+   "Requires linking your own data with TMUCRD first"
+  ],
+  "answer": 1,
+  "explanation": "Slide 32: Data to go - receive a de-identified, restricted dataset to analyze in your own environment; best for structured data; key restriction: cannot be used for datasets containing free-text or highly sensitive columns (e.g., pathology reports)."
+ },
+ {
+  "type": "mcq",
+  "q": "A researcher has collected her own questionnaire data and wants to combine it with TMUCRD records. Which access model fits?",
+  "options": [
+   "Disease-BI (dBI)",
+   "Linked my data",
+   "Report to go",
+   "Data to go"
+  ],
+  "answer": 1,
+  "explanation": "Slide 32: Linked my data - securely link your own collected data with TMUCRD data within the Data Clean Room; best for integrating external datasets."
+ },
+ {
+  "type": "mcq",
+  "q": "Which statement about the TMU Data Clean Room is FALSE?",
+  "options": [
+   "Individual-level records may be exported after a review",
+   "Phones, laptops and USB drives are not allowed inside",
+   "The network is fully enclosed with no internet access",
+   "It is located at the Shuang-Ho campus with access control"
+  ],
+  "answer": 0,
+  "explanation": "Slide 33: Physical security at Shuang-Ho campus; no personal electronic devices; offline; workstations with SAS, R, Python, MATLAB, Office; only aggregated statistical results and reports can be exported after review to prevent re-identification."
+ },
+ {
+  "type": "mcq",
+  "q": "What is the correct order of the roadmap to access TMUCRD data?",
+  "options": [
+   "Campus review -> consult & explore -> submit full application -> access data",
+   "Consult & explore -> submit application -> campus review -> access data",
+   "Submit application -> consult & explore -> access data -> campus review",
+   "Consult & explore -> campus review -> access data -> submit application"
+  ],
+  "answer": 1,
+  "explanation": "Slide 34: 1 Consult & Explore (dBI, Catalog, PICOTS APP01) -> 2 Submit Application (APP02 + protocol to TMU-JIRB) -> 3 Campus Review (after IRB approval) -> 4 Access Your Data. Campus review to data access typically takes about 1 month.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the TMU-eJIRB system, which action is the trigger for the TMUCRD campus review?",
+  "options": [
+   "Signing the Confidentiality Agreement form",
+   "Entering the PICOTS criteria on APP01",
+   "Selecting 'Use of TMU Research Database'",
+   "Listing OPD_BASIC and LABRESULT datasets"
+  ],
+  "answer": 2,
+  "explanation": "Slide 35: 'Check the Right Box' - in TMU-eJIRB you MUST select 'Use of TMU Research Database'; this is the trigger for campus review."
+ },
+ {
+  "type": "mcq",
+  "q": "Which TMUCRD form must all personnel (PI, contacts, analysts) sign before data access?",
+  "options": [
+   "IRB project title form",
+   "Confidentiality Agreement (APP05)",
+   "PICOTS consultation request (APP01)",
+   "Main application (APP02)"
+  ],
+  "answer": 1,
+  "explanation": "Slide 35: 'Sign the Pledge' - all personnel must sign the Confidentiality Agreement (APP05). APP01 = PICOTS consultation; APP02 = main application whose research theme must match the IRB project title."
+ },
+ {
+  "type": "mcq",
+  "q": "On the TMU Disease-BI slide, retrospective real-world evidence (回朔性真實世界證據) is said to be closely related to what?",
+  "options": [
+   "Health technology assessment (relative efficacy, cost-effectiveness)",
+   "Genome sequencing and variant discovery",
+   "Traditional prospective randomized controlled clinical trials",
+   "Pharmacovigilance reporting to the FDA"
+  ],
+  "answer": 0,
+  "explanation": "Slide 37: dBI = Query Sandbox for quick screening & pre-view; prospective RWE relates to traditional clinical trials; retrospective RWE relates to health technology assessment (相對療效、成本效益)."
+ },
+ {
+  "type": "mcq",
+  "q": "Which is NOT one of the five query tables in TMU dBI?",
+  "options": [
+   "Surgery",
+   "Lab",
+   "Cancer Registry",
+   "Imaging"
+  ],
+  "answer": 3,
+  "explanation": "Slide 39: Five query tables - 1) Dx, 2) Surgery, 3) Drug, 4) Lab, 5) Cancer Registry.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What are the stated design principles (設計原則) of TMU dBI?",
+  "options": [
+   "Findable, accessible, reusable (可查、可取、可用)",
+   "Secure, offline, aggregated (安全、離線、彙總)",
+   "Global, federated, tokenized (全球、聯邦、代碼化)",
+   "Simple, fast, sample size (簡單、快速、樣本數)"
+  ],
+  "answer": 3,
+  "explanation": "Slide 39: TMU dBI design principles: 簡單 simple, 快速 fast, 樣本數 (sample size). Advanced queries can use regular expressions; typing 'I50' or '428' lists matching ICD-10/ICD-9 codes."
+ },
+ {
+  "type": "mcq",
+  "q": "What does the dBI Cancer Registry module add beyond diagnosis codes?",
+  "options": [
+   "Free-text pathology reports for NLP processing",
+   "Stage and treatment (e.g., targeted, immunotherapy)",
+   "Genotype calls from whole-genome sequencing of tumors",
+   "Linked insurance claims from the NHIRD"
+  ],
+  "answer": 1,
+  "explanation": "Slide 40: dBI Cancer Registry defaults to breast cancer (ICD-O-3) and adds stage and treatment, including targeted therapy, immunotherapy and minimally invasive surgery."
+ },
+ {
+  "type": "mcq",
+  "q": "Which description of TriNetX matches the slides?",
+  "options": [
+   "TMU hospital database founded in 2007; 4M+ patients",
+   "Global federated network, founded 2013; 250M+ patients",
+   "Taiwan claims database founded in 1995; 23M+ insured people",
+   "U.S. NIH cohort founded in 2015; 810K+ participants"
+  ],
+  "answer": 1,
+  "explanation": "Slide 47: TriNetX - global federated health research network founded in 2013; 250M+ patient lives, 170+ healthcare organizations, 30+ countries; in Taiwan 12 hospitals joined with support from partners like AstraZeneca.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In TriNetX's federated network model, what happens to patients' personal information?",
+  "options": [
+   "It is copied to each researcher's computer",
+   "It never leaves the original institution",
+   "It is sold to partners after de-identification",
+   "It is pooled in a central U.S. data warehouse"
+  ],
+  "answer": 1,
+  "explanation": "Slide 48: Data are standardized (FHIR), de-identified and tokenized, compliant with HIPAA and GDPR; patients' personal information never leaves the original institution.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the TriNetX case study (female LUTS patients), why is temporal logic applied in Step 2?",
+  "options": [
+   "To restrict the cohort to patients seen within the last calendar year",
+   "To ensure LUTS diagnoses were made only by urology specialists",
+   "To make sure ACS was not diagnosed before the first LUTS diagnosis",
+   "To match each LUTS patient with a male control of the same age"
+  ],
+  "answer": 2,
+  "explanation": "Slide 52: The exclusion criterion must ensure the ACS diagnosis did not occur before the first LUTS diagnosis (index event). Slide 50: retrospective cohort, 2011/01/01-2021/12/31, ACS within 1-5 years after LUTS."
+ },
+ {
+  "type": "mcq",
+  "q": "In Step 1 of the TriNetX case study, which criterion was placed under 'CANNOT HAVE'?",
+  "options": [
+   "Pre-existing ACS (I20, I21, I24)",
+   "LUTS codes ICD-10-CM R30-R39",
+   "Female sex and age 20 years or older",
+   "Three or more clinic visits"
+  ],
+  "answer": 0,
+  "explanation": "Slide 51: MUST HAVE - female, age >= 20; ICD-10-CM R30-R39; visits >= 3. CANNOT HAVE - I20, I21, I24 (ACS before LUTS)."
+ },
+ {
+  "type": "mcq",
+  "q": "In the TriNetX logistic regression for ACS risk among female LUTS patients, which covariate had the highest odds ratio?",
+  "options": [
+   "Hypertension (OR 2.281)",
+   "Diabetes mellitus (OR 1.321)",
+   "Creatinine (OR 4.184)",
+   "Hyperlipidemia (OR 1.343)"
+  ],
+  "answer": 0,
+  "explanation": "Slide 54: Logistic regression - hypertension OR 2.281 (2.222-2.341), diabetes 1.321, hyperlipidemia 1.343, all p < 0.00001. (4.184 is the hazard ratio in the Kaplan-Meier extension on Slide 55.)"
+ },
+ {
+  "type": "mcq",
+  "q": "In the extended Kaplan-Meier analysis, what was the hazard ratio for death in LUTS patients who developed ACS versus those who did not?",
+  "options": [
+   "1.343",
+   "0.704",
+   "4.184",
+   "2.281"
+  ],
+  "answer": 2,
+  "explanation": "Slide 55: Kaplan-Meier survival - LUTS with subsequent ACS (n=75,280) vs without (n=824,712); HR = 4.184 (95% CI 4.109-4.261), p < 0.0001."
+ },
+ {
+  "type": "mcq",
+  "q": "Which is listed as a LIMITATION of the TriNetX platform?",
+  "options": [
+   "Its data come from only one country, limiting global comparison",
+   "It mainly supports cohort designs; advanced models need data export",
+   "It cannot be used for rare disease studies because of small size",
+   "Its interface requires heavy manual coding and pre-processing"
+  ],
+  "answer": 1,
+  "explanation": "Slide 56: Strengths - massive global database (international comparison, rare disease), highly efficient point-and-click workflow, integrated analytics. Limitations - specific study design (primarily cohort) and curated statistical methods (advanced/custom models may require export).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "A team wants nationwide Taiwanese epidemiology for health policy with a very low loss-to-follow-up rate. Which resource do the slides recommend?",
+  "options": [
+   "NHIRD (健保資料庫)",
+   "MIMIC-IV",
+   "All of Us",
+   "TriNetX (global network)"
+  ],
+  "answer": 0,
+  "explanation": "Slide 57: NHIRD - nationwide, comprehensive for Taiwan; primarily claims data with longitudinal tracking of the entire population; ideal for nationwide epidemiology, health policy research, low loss-to-follow-up.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the PICO framework, what does the 'C' stand for?",
+  "options": [
+   "Cohort or case",
+   "Comparison or control",
+   "Covariate or confounder",
+   "Cost or coverage"
+  ],
+  "answer": 1,
+  "explanation": "Slide 60: P = Patient/Population/Problem; I = Intervention (or exposure); C = Comparison or Control (main alternative to compare); O = Outcome. Summary (Slide 65) also lists Comparator.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to the PICO slide, why is a well-formed PICO question important?",
+  "options": [
+   "It guarantees statistically significant results",
+   "It is needed only for randomized controlled trials",
+   "It is the foundation of an efficient EBM literature search",
+   "It replaces the need for IRB review of the study"
+  ],
+  "answer": 2,
+  "explanation": "Slide 60: PICO helps structure a clinical question to make it searchable and answerable; a well-formed PICO question is the foundation of an efficient EBM search."
+ },
+ {
+  "type": "mcq",
+  "q": "On the 'Start with why - PICOTS' slide, what is the step immediately after '1. Question (PICO)'?",
+  "options": [
+   "Setting (S)",
+   "Patient / Population (P)",
+   "Hypothesis",
+   "Timing (T)"
+  ],
+  "answer": 2,
+  "explanation": "Slide 61: Ask an answerable clinical question - 1. Question (PICO), 2. Hypothesis, 3. Patient/Population (inclusion & exclusion criteria), 4. Intervention/Exposure, 5. Comparator, 6. Outcome, 7. Timing, 8. Setting; then 'What is your title for journal article?'"
+ },
+ {
+  "type": "mcq",
+  "q": "The 'Start with why' slide borrows the Golden Circle concept. Who is it attributed to, and what is its order?",
+  "options": [
+   "David Sackett; How -> Why -> What",
+   "Simon Sinek; Why -> How -> What",
+   "Simon Sinek; What -> How -> Why",
+   "David Sackett; Why -> What -> How"
+  ],
+  "answer": 1,
+  "explanation": "Slide 61: Golden Circle (Simon Sinek) - WHY -> HOW -> WHAT, linked to 'Providing evidence to improve practice' (evidence gap)."
+ },
+ {
+  "type": "mcq",
+  "q": "According to the FDA-based PICOTS definitions, which element defines the duration of treatment and the follow-up schedule that matter to patients?",
+  "options": [
+   "Outcome (O)",
+   "Setting (S)",
+   "Intervention (I)",
+   "Timing (T)"
+  ],
+  "answer": 3,
+  "explanation": "Slide 62: T: Timing - define the duration of treatment and the follow-up schedule that matter to patients; consider both long- and short-term outcomes.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which recommendation is given for the Comparator (C) in the FDA-based PICOTS definitions?",
+  "options": [
+   "Avoid an active comparator with known poor effectiveness in subgroups",
+   "Always use a placebo, since active comparators always bias the results",
+   "Choose the comparator after seeing the outcome data",
+   "Never define 'usual care', as it varies across settings"
+  ],
+  "answer": 0,
+  "explanation": "Slide 62: C: Comparator - define placebo or active control; consider blinding; if 'usual care', define its components clearly; do not select an active comparator that has known poor effectiveness in specific subgroup populations."
+ },
+ {
+  "type": "mcq",
+  "q": "Per the FDA-based PICOTS definitions, what does the Outcome (O) guidance say?",
+  "options": [
+   "Prefer surrogate outcomes even when not clinically relevant",
+   "Report only significant findings; drop subgroup analyses afterwards",
+   "Define outcomes after data collection to keep flexibility",
+   "Report all findings as defined in the protocol; note post hoc analyses"
+  ],
+  "answer": 3,
+  "explanation": "Slide 62: O: Outcome - safety and effectiveness outcomes that matter to patients; surrogate outcomes must be clinically relevant; define planned outcomes and analyses in the protocol; pre-specify subgroups; report all findings as defined in the protocol; note any post hoc analyses."
+ },
+ {
+  "type": "mcq",
+  "q": "Clinical scenario: in patients after abdominal surgery, does chewing gum, compared with no chewing gum, affect post-operative ileus? What is the 'O' in this PICO?",
+  "options": [
+   "Patients after abdominal surgery (腹部手術後病人)",
+   "No chewing gum / standard care",
+   "Incidence of post-operative ileus",
+   "Chewing gum after the operation"
+  ],
+  "answer": 2,
+  "explanation": "Slides 63-64: P = post-abdominal surgery patients; I = chewing gum; C = no chewing gum / standard care; O = incidence of post-operative ileus.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which three resources does the lecture summary list under 'Biomedical Data Resources'?",
+  "options": [
+   "All of Us, TMUCRD, TriNetX",
+   "TCGA, Taiwan Biobank, OHDSI",
+   "UK Biobank, NHIRD, MIMIC-IV",
+   "NHANES, GBD, Cancer Registry"
+  ],
+  "answer": 0,
+  "explanation": "Slide 65 (Summary) / Slide 2 (Agenda): Precision Medicine Orientation (phenotypes, genotypes, behaviors, environments); Biomedical Data Resources: 1. All of Us, 2. TMUCRD, 3. TriNetX; PICOTS process.",
+  "star": true
+ }
+]

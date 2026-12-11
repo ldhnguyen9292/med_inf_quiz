@@ -1,0 +1,623 @@
+[
+  {
+    "type": "mcq",
+    "q": "The Week 11 lecturer (羅友聲, Lo Yu-Sheng) currently chairs which health data standards organisation, according to his bio slide?",
+    "options": [
+      "IHE Taiwan (醫療資訊整合協會)",
+      "DICOM Taiwan Standards Committee",
+      "HL7 Taiwan (台灣健康資訊交換第七層協定)",
+      "Taiwan Association of Medical Informatics"
+    ],
+    "answer": 2,
+    "explanation": "Slide 2: he is 理事長 (chairman) of HL7 Taiwan, Director of TMU's Center of Digital Innovation and Development, and former TMU CIO (2015-2018)."
+  },
+  {
+    "type": "mcq",
+    "q": "How does the lecture define Health Information Infrastructure (HII)?",
+    "options": [
+      "Community-level informatics systems that make comprehensive electronic patient records accessible when and where needed for entire populations",
+      "A single hospital's information system that links its own wards, laboratory and pharmacy into one in-house database",
+      "A national billing network that sends insurance claims from providers to the payer for automated reimbursement",
+      "A set of cloud servers and fibre networks that hospitals rent to store medical images and back up their records"
+    ],
+    "answer": 0,
+    "explanation": "Slides 4-5: HII = community-level informatics systems 'that ensure comprehensive electronic patient records are accessible when and where needed for entire populations'.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 5 lists four areas that HII serves (Vision and Purpose). Which of the following is NOT one of them?",
+    "options": [
+      "Clinical care",
+      "Medical research",
+      "Policy planning",
+      "Brand marketing"
+    ],
+    "answer": 3,
+    "explanation": "Slide 5: the four purposes are Clinical Care, Public Health, Medical Research and Policy Planning.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "According to the value-versus-completeness figure (Fig. 15.1) shown in the lecture, how complete must a patient's medical information typically be before it becomes truly valuable to clinicians?",
+    "options": [
+      "Over 50% complete",
+      "Over 85% complete",
+      "Over 65% complete",
+      "Essentially 100% complete"
+    ],
+    "answer": 1,
+    "explanation": "Slide 7 (Fig. 15.1): medical information 'typically needs to be over 85% complete before it starts being truly valuable to clinicians'; value stays near zero until about 65-70% and then rises steeply.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 6 lists the cost of incomplete patient data. Which of the following is NOT one of the listed consequences?",
+    "options": [
+      "More redundant tests",
+      "Increased safety risks",
+      "Faster reimbursement",
+      "More medical errors"
+    ],
+    "answer": 2,
+    "explanation": "Slide 6: incomplete records reduce clinical value, increase safety risks, and contribute to medical errors, redundant tests and unnecessary healthcare costs ('Medical errors -> high cost')."
+  },
+  {
+    "type": "mcq",
+    "q": "According to the lecture, why did many U.S. Health Information Exchange (HIE) initiatives fail?",
+    "options": [
+      "They held only partial data and were not financially sustainable",
+      "They were banned by HIPAA from sharing data across states",
+      "They relied on FHIR, which hospitals refused to implement",
+      "They stored data on paper and could not be digitised"
+    ],
+    "answer": 0,
+    "explanation": "Slide 6: 'Many U.S. HIE initiatives failed due to partial data and financial unsustainability', so patients still lack full record access.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "In which years were the 21st Century Cures Act and its Final Rule issued, as stated on the slides?",
+    "options": [
+      "Act 2009 (HITECH), Final Rule 2015",
+      "Act 2010, Final Rule 2016",
+      "Act 2016, Final Rule 2024",
+      "Act 2016, Final Rule 2020"
+    ],
+    "answer": 3,
+    "explanation": "Slides 6 and 11: the Act was signed in 2016; the Final Rule came in 2020.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which set of mechanisms does slide 6 say the 21st Century Cures Act and Final Rule use to enforce comprehensive, longitudinal, secure EHRs?",
+    "options": [
+      "One federal EHR, paid record copies, and vendor certification fees",
+      "Open APIs, free patient access, and a ban on information blocking",
+      "Paper backups, state-level registries, and opt-in data sharing",
+      "Mandatory blockchain storage, data sales, and insurer-owned portals"
+    ],
+    "answer": 1,
+    "explanation": "Slide 6: the Act (2016) and Final Rule (2020) enforce comprehensive, longitudinal and secure EHRs via open APIs, free patient access, and a strict prohibition on information blocking."
+  },
+  {
+    "type": "mcq",
+    "q": "Under the 21st Century Cures Act, how much research funding did the slide say was given to NIH, and for which initiatives?",
+    "options": [
+      "$1.2B for state HIE grants, telehealth and rural hospitals",
+      "$4.8B for EHR incentives under Meaningful Use",
+      "$4.8B for Precision Medicine, Cancer Moonshot and BRAIN",
+      "$27B for hospital EHR adoption and HITECH"
+    ],
+    "answer": 2,
+    "explanation": "Slide 11: Research Funding - providing $4.8B to NIH for Precision Medicine, Cancer Moonshot and BRAIN initiatives."
+  },
+  {
+    "type": "mcq",
+    "q": "Which statement correctly describes the 'No Information Blocking' element of the 21st Century Cures Act on slide 11?",
+    "options": [
+      "It bans intentional barriers to patients' access to their electronic data",
+      "It blocks insurers from viewing patient data without a court order",
+      "It requires all EHR data to be encrypted and kept on servers inside each hospital",
+      "It lets hospitals refuse data requests from competing providers"
+    ],
+    "answer": 0,
+    "explanation": "Slide 11: No Information Blocking = prohibiting intentional barriers to patient access of their electronic health data. Other elements: accelerated approval, research funding, interoperability, patient data access, mental health support."
+  },
+  {
+    "type": "mcq",
+    "q": "Which agency built the NHI MediCloud System (健保醫療資訊雲端查詢系統)?",
+    "options": [
+      "MOHW Information Management Dept (衛福部資訊處)",
+      "Taiwan Food and Drug Administration (食品藥物管理署)",
+      "Taiwan Centers for Disease Control (疾病管制署)",
+      "National Health Insurance Administration (中央健康保險署)"
+    ],
+    "answer": 3,
+    "explanation": "Slide 9: the MediCloud system is an important platform built by 衛生福利部中央健康保險署 (NHIA)."
+  },
+  {
+    "type": "mcq",
+    "q": "A physician sees a new patient who has been treated at three other clinics. To check that patient's recent medications and tests during the visit and avoid duplicate prescribing, which Taiwanese system described in the lecture should she use?",
+    "options": [
+      "NHI Rule Check in the TMU CPOE",
+      "NHI MediCloud System (健保醫療資訊雲端查詢系統)",
+      "Research hub (NLP-找數據) at TMU",
+      "GenoCare Q genomic-clinical report service"
+    ],
+    "answer": 1,
+    "explanation": "Slide 9: MediCloud uses cloud technology to integrate visit and medication records scattered across institutions so clinicians can query them in real time, improving safety and avoiding repeated tests and duplicate medications.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "When was Taiwan's 'Three Major Smart Healthcare Centres' (臺灣智慧醫療三大中心) programme launched, and by whom?",
+    "options": [
+      "October 2024, led by the MOHW (衛福部)",
+      "October 2022, led by the NHIA (健保署)",
+      "January 2025, led by the CDE (醫藥品查驗中心)",
+      "March 2016, led by Academia Sinica"
+    ],
+    "answer": 0,
+    "explanation": "Slide 12: the most important national AI-in-healthcare project, led by 衛福部 and launched in October 2024.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which of Taiwan's three smart-healthcare AI centres sets standards for de-identification, transparency, clinical accuracy and explainability, and monitors AI across its whole life cycle?",
+    "options": [
+      "Clinical AI Validation Centre (臨床AI取證驗證中心)",
+      "AI Impact Research Centre (AI影響性研究中心)",
+      "Responsible AI Execution Centre (負責任AI執行中心)",
+      "National AI Medical Device Review Office (AI醫材審查辦公室)"
+    ],
+    "answer": 2,
+    "explanation": "Slide 12: 負責任AI執行中心 aims to ensure AI is ethical, safe, privacy-protecting and responsible; it sets AI governance rules and monitors the AI life cycle to build trust."
+  },
+  {
+    "type": "mcq",
+    "q": "Which of Taiwan's three smart-healthcare AI centres pools multi-hospital clinical data to validate AI products for the Taiwanese population and shorten time to market?",
+    "options": [
+      "Responsible AI Execution Centre (負責任AI執行中心)",
+      "AI Impact Research Centre (AI影響性研究中心)",
+      "National Health Data Centre (國家健康資料中心)",
+      "Clinical AI Validation Centre (臨床AI取證驗證中心)"
+    ],
+    "answer": 3,
+    "explanation": "Slide 12: 臨床AI取證驗證中心 aims to speed up review and market entry of AI medical devices through large-scale multi-hospital validation; the CDE (醫藥品查驗中心) provides regulatory guidance."
+  },
+  {
+    "type": "mcq",
+    "q": "The AI Impact Research Centre (AI影響性研究中心) mainly aims to:",
+    "options": [
+      "Write ethical rules for de-identifying AI training data",
+      "Get valuable AI medical devices covered by NHI reimbursement",
+      "Run multi-hospital validation to speed up AI device approval and launch",
+      "Train hospital staff to use generative AI chatbots"
+    ],
+    "answer": 1,
+    "explanation": "Slide 12: its goal is to bring AI medical devices into NHI (健保) payment, using clinical trials and economic analysis to build a scientific pricing basis."
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 12 says the three AI centres are meant to overcome the 'last mile' (最後一哩路) challenge. What does this refer to?",
+    "options": [
+      "Moving AI from research and development into real clinical use",
+      "Connecting rural clinics to the national fibre network",
+      "Delivering medicines to remote islands by drone",
+      "Finishing the migration from HIS 3.0 to HIS 4.0"
+    ],
+    "answer": 0,
+    "explanation": "Slide 12 (and notes): the centres aim to build a safe, effective, trustworthy AI ecosystem and overcome the 'last mile' of moving AI from development into clinical practice."
+  },
+  {
+    "type": "mcq",
+    "q": "According to slide 13 (Value in Patient Care), by how much do clinical reminders and alerts reduce medication errors?",
+    "options": [
+      "By about 10%",
+      "By about 25%",
+      "By over 50%",
+      "By over 90%"
+    ],
+    "answer": 2,
+    "explanation": "Slide 13: clinical reminders and alerts reduce medication errors by over 50% and improve adherence to recommended care protocols.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "What annual saving does slide 13 estimate from nationwide HII adoption (U.S.)?",
+    "options": [
+      "$4.8-10 billion per year",
+      "$27-50 billion per year",
+      "$500-900 billion each year",
+      "$142-371 billion per year"
+    ],
+    "answer": 3,
+    "explanation": "Slide 13: Economic Efficiency - nationwide HII adoption can save between $142-371 billion annually by removing redundancy and inefficiency. ($4.8B is the NIH Cures Act funding on slide 11.)",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 14 lists six foundational requirements (pillars) for HII. Which of the following is NOT one of them?",
+    "options": [
+      "Single-vendor sourcing",
+      "Stakeholder cooperation",
+      "Independent governance",
+      "Financial sustainability"
+    ],
+    "answer": 0,
+    "explanation": "Slide 14: the six pillars are Privacy and Trust, Stakeholder Cooperation, Standardization, Financial Sustainability, Community Focus, and Independent Governance.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Two hospitals exchange lab results, but one codes glucose with local codes and the other with a different vocabulary, so the data cannot be combined. Which HII requirement on slide 14 is mainly missing?",
+    "options": [
+      "Community focus",
+      "Standardization",
+      "Privacy and trust",
+      "Independent governance"
+    ],
+    "answer": 1,
+    "explanation": "Slide 14: Standardization = all health data in interoperable electronic formats with common vocabularies and seamless exchange protocols (the notes link this to HL7/FHIR)."
+  },
+  {
+    "type": "mcq",
+    "q": "Which funding mix does slide 14 describe under 'Financial Sustainability' for HII?",
+    "options": [
+      "Patient subscription fees, advertising, and insurer premiums",
+      "Private equity, vendor licences, and charitable donations",
+      "Public funds, reinvested savings, and research-data revenue",
+      "One-off government grants that end after start-up"
+    ],
+    "answer": 2,
+    "explanation": "Slide 14: Financial Sustainability = combine public funding, reinvestment of efficiency savings, and new revenue streams from research data utilisation."
+  },
+  {
+    "type": "mcq",
+    "q": "Under slide 14, what does the 'Stakeholder Cooperation' requirement call for?",
+    "options": [
+      "Neutral bodies that run the infrastructure accountably",
+      "Local grassroots trust that overcomes resistance to change",
+      "Patient control over who may access their records",
+      "Incentives for competing providers to share data"
+    ],
+    "answer": 3,
+    "explanation": "Slide 14: Stakeholder Cooperation = create incentives for data sharing among competing healthcare entities and align their interests with community health goals. The other options describe Independent Governance, Community Focus, and Privacy and Trust."
+  },
+  {
+    "type": "mcq",
+    "q": "In the institution-centric HII model (slide 15), where do the data reside and how are they exchanged?",
+    "options": [
+      "In a central bank, with access controlled by each patient",
+      "At each originating institution, via point-to-point connections",
+      "On the patient's phone, synced to the insurer's cloud",
+      "In one national EHR that every hospital must use"
+    ],
+    "answer": 1,
+    "explanation": "Slide 15: the institution-centric model keeps data at the originating institutions with point-to-point connections; it faces scalability, cost and interoperability problems. Example: 衛福部資訊處 EEC platform.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which HII architecture does slide 15 describe as 'Health Record Banking', and which Taiwanese example does it give?",
+    "options": [
+      "Institution-centric model; 衛福部健保署 (NHIA)",
+      "Patient-centric model; 衛福部資訊處 EEC platform",
+      "Patient-centric model; 衛福部健保署 (NHIA)",
+      "Institution-centric model; 衛福部資訊處 EEC platform"
+    ],
+    "answer": 2,
+    "explanation": "Slide 15: Patient-Centric Model = Health Record Banking storing data centrally under patient control (e.g. 衛福部健保署). Institution-centric example = 衛福部資訊處 EEC platform.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which architectural model does the lecture recommend for HII, and why?",
+    "options": [
+      "Institution-centric, because each hospital keeps full control of its data",
+      "Institution-centric, because point-to-point links are cheapest",
+      "Patient-centric, because it needs no data standards at all",
+      "Patient-centric: better scalability, cost-effectiveness, privacy"
+    ],
+    "answer": 3,
+    "explanation": "Slide 15: Recommended Approach - patient-centric models show superior scalability, cost-effectiveness and privacy protection compared with institution-centric models."
+  },
+  {
+    "type": "mcq",
+    "q": "What is the MOHW's EEC (2011)?",
+    "options": [
+      "Electronic Medical Record Exchange Center (電子病歷交換中心)",
+      "Emergency Evacuation and Coordination Center (緊急應變指揮中心)",
+      "Electronic Eligibility Check Center (健保資格查核中心)",
+      "Epidemic Early-warning Center (疫情預警中心)"
+    ],
+    "answer": 0,
+    "explanation": "Slide 16: 衛福部 (2011) EEC = 電子病歷交換中心, a platform that lets different institutions exchange patients' electronic medical records safely and legally.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "In the EEC architecture diagram (slide 16), what must be in place before a requesting hospital (調閱病歷醫院) can query, retrieve and download a patient's records from a providing hospital?",
+    "options": [
+      "A FHIR API key issued by the NHIA to each hospital",
+      "A cross-hospital record-access consent form (跨院調閱同意書)",
+      "A paper referral letter signed by the patient's GP",
+      "A direct PACS link between the two hospitals"
+    ],
+    "answer": 1,
+    "explanation": "Slide 16 (EEC建置環境架構): each hospital connects via an EEC gateway (閘道器); the providing hospital (EMR + PACS via DICOM) sends to the EEC host, and the requesting hospital queries, retrieves and downloads after a 跨院調閱同意書."
+  },
+  {
+    "type": "mcq",
+    "q": "What did the TMU Health HIS 3.0 project (2023-2024) achieve, according to the IT roadmap slide?",
+    "options": [
+      "It moved all three hospitals onto a commercial US EHR",
+      "It merged TMU's records into the NHI MediCloud system",
+      "It replaced an outsourced HIS with home-grown HIS 3.0",
+      "It outsourced the three hospitals' IT teams to one vendor"
+    ],
+    "answer": 2,
+    "explanation": "Slide 17: HIS 3.0 project (2023.10 to 2024.07.01) = replacement of the outsourced system and launch of TMU HIS 3.0, a home-grown platform with 1 IT team ('One Campus')."
+  },
+  {
+    "type": "mcq",
+    "q": "TMU Health HIS 4.x is organised around 'Excellence in Healthcare: Acute, Ambulatory, Advanced'. Which services are listed under Ambulatory?",
+    "options": [
+      "Digital pathology, precision medicine, AI diagnostics",
+      "HIS 3.0 to 4.0 upgrade, GenAI, smart wards",
+      "AKI-AKD care, Ted ICU 2.0, Deep Lung-CAC",
+      "Telemedicine, Hospital at Home, Resilient Medicine"
+    ],
+    "answer": 3,
+    "explanation": "Slide 17: Acute = HIS3.0->4.0 upgrade, GenAI innovations, smart ward; Ambulatory = telemedicine/telehealth, Hospital at Home (HaH), Resilient Medicine; Advanced = digital pathology, precision medicine, AI-powered diagnostic tools (AKI-AKD, Ted ICU2.0, Deep Lung-CAC)."
+  },
+  {
+    "type": "mcq",
+    "q": "In the TMU Health GenAI Innovation Roadmap (HIS 3.0 -> HIS 4.x), which stage covers 'One-Day Image Report Pipelines' for DICOM and non-DICOM images?",
+    "options": [
+      "4.1 Reports",
+      "4.0 Document",
+      "4.2 Research/Teaching",
+      "4.3 Decision making"
+    ],
+    "answer": 0,
+    "explanation": "Slide 18: 4.0 Document (admission, progress, handover notes...), 4.1 Reports (One-Day Image Report Pipelines), 4.2 Research/Teaching (ResearchQ & CaseQ, LangChain with NCBI/PubMed), 4.3 Decision making (diagnosis coding, CKM and sepsis prediction models). The image base model uses NVIDIA+SuperMicro GPUs and the MONAI framework."
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 19 shows TMU Health's approach to leveraging LLMs. Which combination makes up this approach?",
+    "options": [
+      "A home-built LLM trained from scratch on TMU's own data only",
+      "LLMs + TMU prompt service + RAG on TMU clinical data",
+      "Rule-based engines + a manual chart review by medical students",
+      "Public chatbots used directly by doctors without hospital data"
+    ],
+    "answer": 1,
+    "explanation": "Slide 19: LLMs (e.g. Google MedPaLM2, Gemini; Microsoft OpenAI) -> TMU Health prompt service -> RAG on the TMU Health clinical database, with the goal of One-Click Notes (medical, nursing, coding, image/report)."
+  },
+  {
+    "type": "mcq",
+    "q": "What is Retrieval-Augmented Generation (RAG), as defined in the lecture?",
+    "options": [
+      "Retraining the whole LLM on hospital data every night so that it memorises every single patient record by heart",
+      "Using a rule engine to reject any LLM answer that does not match a stored template",
+      "Combining information retrieval with generative AI to improve LLM accuracy and reduce hallucinations",
+      "Compressing an LLM so it can run offline on a bedside device without any database"
+    ],
+    "answer": 2,
+    "explanation": "Slide 20: RAG combines information retrieval with generative AI to enhance accuracy, reliability and transparency of LLMs and reduce 'hallucinations'.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "What is the correct order of the two stages of RAG described on slide 20?",
+    "options": [
+      "Retrieve from an external knowledge base, then combine with the query and generate",
+      "Generate a draft answer first, then search the web to fact-check it",
+      "Fine-tune the LLM on the query, then retrieve documents to cite at the end",
+      "Classify the query with a rule engine, then return a stored template answer"
+    ],
+    "answer": 0,
+    "explanation": "Slide 20: (1) Retrieval stage - search an external authoritative knowledge base; (2) Augmentation & Generation - combine the query with retrieved information into enriched context, which the LLM uses to generate the answer.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which of the following is NOT listed on slide 20 as a key advantage of RAG?",
+    "options": [
+      "It reduces hallucinated answers",
+      "It lets users trace answers to sources",
+      "It avoids retraining the whole LLM",
+      "It works without any knowledge base"
+    ],
+    "answer": 3,
+    "explanation": "Slide 20: advantages = improved accuracy (up-to-date info), reduced hallucination, transparency & traceability, cost-effectiveness (no full retraining), and flexibility (Q&A, CDS, legal). RAG depends on an external knowledge base."
+  },
+  {
+    "type": "mcq",
+    "q": "For the GenAI-assisted nursing handover document, which LLM was used and what was the reported time saving?",
+    "options": [
+      "Gemini 1.5 Pro; from 5 min to under 10 s per case",
+      "Gemini 2.0 Flash; from 15 min to 5 min per case",
+      "GPT-4; from 10 min to 1 min per case",
+      "MedPaLM 2; from 5 min to 2 min per case"
+    ],
+    "answer": 0,
+    "explanation": "Slide 21: Google Gemini 1.5 Pro with a nursing-specific RAG pipeline; documentation time fell from 5 min/case to <10 s/case.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which LLM and retrieval set-up does slide 22 describe for the GenAI-assisted medical progress note?",
+    "options": [
+      "Gemini 1.5 Pro with a nursing-specific RAG pipeline",
+      "MedPaLM 2 fine-tuned on TMU discharge summaries",
+      "Gemini 2.0 Flash with a specialty-specific RAG pipeline",
+      "GPT-4 with no retrieval, prompted by hand by each physician"
+    ],
+    "answer": 2,
+    "explanation": "Slide 22: Google Gemini-2.0-flash; generates structured medical notes tailored by specialty, using a specialty-specific RAG pipeline. (Gemini 1.5 Pro + nursing RAG = slide 21 handover note.)"
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 22 reports progress-note outcomes as shares of 691,716 notes. Which pair of figures appears on the slide?",
+    "options": [
+      "<=10 min: 95% (657,130) and <=2 min: 80% (553,373)",
+      "<=15 min: 90% (619,428) and <=5 min: 85% (526,399)",
+      "<=30 min: 90% (619,428) and <=10 min: 50% (345,858)",
+      "<=15 min: 85% (587,958) and <=5 min: 50% (345,858)"
+    ],
+    "answer": 1,
+    "explanation": "Slide 22: Before/After panels show <=15 min with 90% (619,428/691,716) and <=5 min with 85% (526,399/691,716)."
+  },
+  {
+    "type": "mcq",
+    "q": "What is the four-step 'One-Click' Notes approach on slide 23, in order?",
+    "options": [
+      "Unified structure -> tailored LLM -> EMR integration -> staff validation",
+      "Tailored LLM -> staff validation -> unified structure -> EMR system integration",
+      "EMR integration -> unified structure -> staff validation -> tailored LLM",
+      "Staff validation -> tailored LLM -> EMR integration -> unified structure"
+    ],
+    "answer": 0,
+    "explanation": "Slide 23: Our approach: 'One-Click' Notes - unified structure -> tailored LLM -> EMR system integration -> clinical staff validation.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 23 cites MIT NANDA's 'Generative AI Divide: State of Business AI 2025'. What success factor of the 5% of successful projects does the lecturer highlight?",
+    "options": [
+      "AI is bought from the largest vendors",
+      "AI runs only on in-house GPU clusters",
+      "AI fully replaces clinical staff tasks",
+      "AI is integrated into daily workflows"
+    ],
+    "answer": 3,
+    "explanation": "Slide 23: '5% 成功因素 => AI integrates into daily workflows (2025)'."
+  },
+  {
+    "type": "mcq",
+    "q": "What is the main purpose of the GenAI-assisted 'Nursing Q' chatbot (slide 24)?",
+    "options": [
+      "Automatic ICD-10 coding of nursing records for NHI claims",
+      "Onboarding support for young nurses from senior staff knowledge",
+      "Real-time sepsis alerts pushed to ICU nurses from bedside vital signs",
+      "Writing handover notes from vital signs and lab results"
+    ],
+    "answer": 1,
+    "explanation": "Slide 24: Gemini-2.0-flash natural-language Q&A from an institutional knowledge base of experienced staff, giving onboarding support to 'young nurses' (workflows, IT operations, care protocols, policies) via a tailored RAG layer; e.g. 'How can I reprint a blood test order?'."
+  },
+  {
+    "type": "mcq",
+    "q": "A clinical teacher wants the system to automatically generate teaching cases for students. Which TMU Research & Education tool on slide 25 fits?",
+    "options": [
+      "Research hub (NLP-找數據)",
+      "Research Q (解析&文獻探勘)",
+      "Case Q (自動化個案生成)",
+      "Nursing Q (新進護理師問答)"
+    ],
+    "answer": 2,
+    "explanation": "Slide 25: Research hub = NLP to find data; Research Q = parsing and literature mining; Case Q = automated case generation (slide 18 also lists 教學個案準備)."
+  },
+  {
+    "type": "mcq",
+    "q": "What does GenoCare Q (slide 26) do?",
+    "options": [
+      "Tracks pathology specimens with t1-t6 timestamps from CPOE to review",
+      "Checks each CPOE order against NHI payment rules and blocks it",
+      "Scores ICU patients' sepsis risk from routine vital signs and labs",
+      "Uses an LLM to merge genetic reports and EMRs into one report"
+    ],
+    "answer": 3,
+    "explanation": "Slide 26: GenoCare Q - genetic testing report + patient EMRs -> LLM -> integrated patient report (genomic-clinical-recommendation) and CPOE with personalised CDSS. Close-loop t1-t6 tracking belongs to the digital pathology AI system."
+  },
+  {
+    "type": "mcq",
+    "q": "In the GPU-assisted One-Day Report pipeline (slide 27, e.g. breast ultrasound), which models were used for classification and segmentation?",
+    "options": [
+      "ResNet-18 (CNN) and MONAI U-Net",
+      "U-Net and ResNet-50 (CNN)",
+      "Vision Transformer and YOLO",
+      "MONAI U-Net and Gemini 1.5 Pro"
+    ],
+    "answer": 0,
+    "explanation": "Slide 27: I. ResNet-18 (CNN) classification (PyTorch), II. MONAI U-Net segmentation, III. report generation by GenAI."
+  },
+  {
+    "type": "mcq",
+    "q": "Which performance figures are reported on slide 27 for the image AI pipeline?",
+    "options": [
+      "Accuracy 96.6% (155/188); sensitivity 82.6%, specificity 90.8%",
+      "Accuracy 82.6% (155/188); sensitivity 90.8%, specificity 98.7%",
+      "Accuracy 90.8% (188/207); sensitivity 98.7% (585/593), specificity 82.6%",
+      "Accuracy 98.7% (585/593); sensitivity 96.6%, specificity 90.8%"
+    ],
+    "answer": 1,
+    "explanation": "Slide 27: classification accuracy (正確率) 82.6% (155/188); case finding sensitivity 90.8 (188/207), specificity 98.7 (585/593), overall accuracy 96.6 ((585+188)/800).",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "What does the TED ICU system (slide 28) predict, and what principle about its use did the lecturer stress?",
+    "options": [
+      "Bed demand; it assigns ICU beds without clinician review",
+      "Mortality; its output alone decides when to withdraw treatment",
+      "Sepsis risk; it supports, not replaces, clinician judgement",
+      "Acute kidney injury; it orders dialysis on its own"
+    ],
+    "answer": 2,
+    "explanation": "Slide 28 + notes: TED ICU uses an explainable, high-performance ML sepsis prediction model for early real-time risk warnings, faster decisions and shorter ICU stay; AI does not replace physicians' judgement.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which of the following is NOT one of the input variables (eigenvalues) shown for the TED ICU sepsis model?",
+    "options": [
+      "Creatinine",
+      "SpO2",
+      "Platelet count (PLT)",
+      "Serum lactate"
+    ],
+    "answer": 3,
+    "explanation": "Slide 28: inputs = age, SBP, DBP, MP, BT, SpO2, WBC, GCS, PLT, T-Bil, creatinine. Lactate is not listed."
+  },
+  {
+    "type": "mcq",
+    "q": "What is the purpose of the NHI Rule Check system (slide 29)?",
+    "options": [
+      "Compare orders with an NHI rule base and block violations in CPOE",
+      "Let patients view their NHI claims history on a mobile app",
+      "Predict which hospitals will exceed their annual NHI budget",
+      "Send monthly claims from the HIS to the NHIA"
+    ],
+    "answer": 0,
+    "explanation": "Slide 29: build an NHI database (knowledge base) with customised rules/variables (age, sex, department, diagnosis...), automated code comparison and CPOE system block, to reduce maintenance effort.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "The lecturer's key message was that digital transformation in healthcare is not mainly about technology. Which of the following was NOT one of the four factors he named?",
+    "options": [
+      "High-quality data",
+      "Newest hardware",
+      "System integration",
+      "Clinical understanding"
+    ],
+    "answer": 1,
+    "explanation": "Notes (key message): success depends on deep clinical understanding, high-quality data, robust system integration, and governance & collaboration.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "According to the class notes, what does MESH (Medical Engine for Smart History) do?",
+    "options": [
+      "Draws a family tree that marks relatives with chronic disease",
+      "Exchanges records between hospitals via EEC gateways",
+      "Generates teaching cases from de-identified patient data",
+      "Sorts and summarises past history by each specialty's needs"
+    ],
+    "answer": 3,
+    "explanation": "Notes: MESH organises and summarises history (labs, reports, images) by specialty - e.g. internists see HbA1c quickly, surgeons see imaging, biomarkers and medications - into one structured summary page. The family tree is the Family Health Atlas."
+  }
+]

@@ -49,6 +49,41 @@ window.QUESTION_BANK = {
    "title": "Telehealth & Wearables",
    "exam": "midterm",
    "count": 47
+  },
+  {
+   "slug": "genome",
+   "week": 10,
+   "title": "Genomics & Biomedicine",
+   "exam": "final",
+   "count": 50
+  },
+  {
+   "slug": "infrastructure",
+   "week": 11,
+   "title": "Health Information Infrastructure",
+   "exam": "final",
+   "count": 50
+  },
+  {
+   "slug": "bioinformatics",
+   "week": 12,
+   "title": "Bioinformatics",
+   "exam": "final",
+   "count": 62
+  },
+  {
+   "slug": "data_analysis",
+   "week": 13,
+   "title": "Biomedical Data Resources & Analysis",
+   "exam": "final",
+   "count": 55
+  },
+  {
+   "slug": "sequencing",
+   "week": 14,
+   "title": "Bioinformation Technology I (Intro to Sequencing)",
+   "exam": "final",
+   "count": 54
   }
  ],
  "questions": [
@@ -5307,6 +5342,3912 @@ window.QUESTION_BANK = {
    "star": true,
    "id": "telehealth-047",
    "lecture": "telehealth"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following was NOT one of the four outline topics of the Week 10 lecture 'Genomics & Biomedicine' (Slide 2)?",
+   "options": [
+    "Genome and genomics",
+    "Human genome project",
+    "How to sequence a human genome",
+    "Impact of genomics on clinical practice"
+   ],
+   "answer": 2,
+   "explanation": "Slide 2 (Outline) lists four topics: genome and genomics; Human genome project; genomic variation and biomedicine; impact of genomics on clinical practice. 'How to sequence a human genome?' is the NEXT lecture's topic (Slide 29).",
+   "id": "genome-001",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the base-pair rule shown on Slide 4, adenine (A) pairs with which base?",
+   "options": [
+    "Thymine (T)",
+    "Cytosine (C)",
+    "Adenine (A)",
+    "Guanine (G)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 4 (Base-Pair Rule): Adenine pairs with Thymine (A–T) and Guanine pairs with Cytosine (G–C).",
+   "star": true,
+   "id": "genome-002",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "One DNA strand reads A-G-C-T. Using the base-pair rule on Slide 4, what is the sequence of the complementary strand at the same positions?",
+   "options": [
+    "A-G-C-T",
+    "G-A-T-C",
+    "T-C-G-A",
+    "C-T-A-G"
+   ],
+   "answer": 2,
+   "explanation": "Slide 4: A pairs with T and G pairs with C, so A-G-C-T is paired with T-C-G-A.",
+   "id": "genome-003",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is NOT one of the four DNA bases shown on Slide 4?",
+   "options": [
+    "Guanine",
+    "Uracil",
+    "Adenine",
+    "Cytosine"
+   ],
+   "answer": 1,
+   "explanation": "Slide 4 shows only Adenine, Thymine, Guanine and Cytosine. Uracil is not on the slide.",
+   "id": "genome-004",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 5, what is a 'genome'?",
+   "options": [
+    "An organism's complete set of DNA",
+    "The scientific study of all genetic information",
+    "One of the 23 chromosome pairs in a human cell",
+    "A single section of DNA that codes for one protein"
+   ],
+   "answer": 0,
+   "explanation": "Slide 5: Genome = an organism's complete set of DNA (the human genome is ~3 billion DNA base pairs).",
+   "star": true,
+   "id": "genome-005",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "How does Slide 5 distinguish 'genomics' from 'genes'?",
+   "options": [
+    "Genomics studies the proteins; genes are the 23 chromosome pairs",
+    "Genomics is one DNA section; genes are the organism's whole DNA set",
+    "Both terms simply mean an organism's complete set of DNA",
+    "Genomics studies the whole genome; genes are sections of DNA"
+   ],
+   "answer": 3,
+   "explanation": "Slide 5: Genomics = the study of an organism's complete set of genetic information (i.e., genome). Genes = some sections of our DNA.",
+   "star": true,
+   "id": "genome-006",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "About how many DNA base pairs make up the human genome (Slide 5)?",
+   "options": [
+    "~3 million",
+    "~30 million",
+    "~300 million",
+    "~3 billion"
+   ],
+   "answer": 3,
+   "explanation": "Slide 5: the human genome is ~3 billion DNA base pairs.",
+   "star": true,
+   "id": "genome-007",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "About how many protein-coding genes are in the human genome, according to Slide 5?",
+   "options": [
+    "~2,000 to 2,500",
+    "~20,000 to 25,000",
+    "~200,000 to 250,000",
+    "~2 to 2.5 million"
+   ],
+   "answer": 1,
+   "explanation": "Slide 5: about 20,000 to 25,000 protein-coding genes in the human genome.",
+   "star": true,
+   "id": "genome-008",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "How many pairs of chromosomes do humans have (Slide 6)?",
+   "options": [
+    "22 pairs",
+    "23 pairs",
+    "24 pairs",
+    "46 pairs"
+   ],
+   "answer": 1,
+   "explanation": "Slide 6 title: 'Human have 23 pairs of chromosomes'. The karyotype shows chromosomes 1–22 plus X and Y.",
+   "star": true,
+   "id": "genome-009",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "In the chromosome close-up on Slide 6 (NHGRI fact sheet), what labels mark the two ends and the constricted middle of a chromosome?",
+   "options": [
+    "Centromeres at the two ends; a telomere in the middle",
+    "Histones at the two ends; a base pair in the middle",
+    "Genes at the two ends; a histone core in the middle",
+    "Telomeres at the ends; centromere in the middle"
+   ],
+   "answer": 3,
+   "explanation": "Slide 6: the chromosome inset labels Telomere (top), Centromere (middle) and Telomere (bottom). The same figure shows DNA wrapped around histones.",
+   "id": "genome-010",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the 'Your Genome' infographic (Slide 7), how much of your genome comes from each parent?",
+   "options": [
+    "About 1/4 from each parent, 1/2 from grandparents",
+    "All of it from the mother",
+    "Mostly from the father",
+    "About 1/2 from each parent"
+   ],
+   "answer": 3,
+   "explanation": "Slide 7: your genome holds instructions passed down from your mother and father, shown as 1/2 Father and 1/2 Mother. These instructions (height, eye color, disease) make you unique.",
+   "id": "genome-011",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 8 ('Your Genome & You'), why do we now sequence and analyze genomic information?",
+   "options": [
+    "To assign people to insurance risk classes",
+    "To inform healthcare: diagnose, treat and even prevent disease",
+    "To replace the physical examination entirely in routine primary care",
+    "To predict a person's exact lifespan at birth"
+   ],
+   "answer": 1,
+   "explanation": "Slide 8: 'We can now sequence and analyze genomic information to inform healthcare, helping to better diagnose, treat and even prevent disease.' The infographic adds that your life (diet, exercise, smoking, stress) and your environment also matter.",
+   "id": "genome-012",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "When was the Human Genome Project (HGP) launched and completed (Slide 9)?",
+   "options": [
+    "Launched October 1990, completed April 2003",
+    "Launched April 1989, completed October 2001",
+    "Launched October 1993, completed April 2003",
+    "Launched March 1990, completed March 2022"
+   ],
+   "answer": 0,
+   "explanation": "Slide 9: the HGP was launched in October 1990 and completed in April 2003.",
+   "star": true,
+   "id": "genome-013",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "What did the Human Genome Project cost, according to Slide 9?",
+   "options": [
+    "$300 million",
+    "$1 billion",
+    "$3 billion",
+    "$30 billion"
+   ],
+   "answer": 2,
+   "explanation": "Slide 9: the HGP cost $3 billion.",
+   "star": true,
+   "id": "genome-014",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "The reference genome produced by the Human Genome Project accounted for what share of the human genome (Slide 9)?",
+   "options": [
+    "92%",
+    "93%",
+    "99.9%",
+    "100%"
+   ],
+   "answer": 0,
+   "explanation": "Slide 9: the first sequence of the human genome (the reference genome) accounted for 92% of the human genome. A complete, gapless genome came only in March 2022.",
+   "star": true,
+   "id": "genome-015",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 9, how was the DNA sequenced by the Human Genome Project sourced?",
+   "options": [
+    "100% from a single anonymous volunteer donor",
+    "50% from 11 donors and 50% from one donor",
+    "93% from 11 donors and 7% from one donor",
+    "92% from one donor and 8% from 11 other donors"
+   ],
+   "answer": 2,
+   "explanation": "Slide 9: 93% from 11 donors, and 7% from one donor.",
+   "id": "genome-016",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "When was the first complete, gapless human genome reported, according to Slide 9?",
+   "options": [
+    "April 2003",
+    "October 2010",
+    "March 2018",
+    "March 2022"
+   ],
+   "answer": 3,
+   "explanation": "Slide 9: March 2022, the first complete, gapless human genome. (The 2003 HGP reference covered 92%.)",
+   "star": true,
+   "id": "genome-017",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 10 sums up the impact of the Human Genome Project. Which statement matches the slide?",
+   "options": [
+    "It ended the need for clinical trials of new medicines",
+    "It removed the need for a human reference genome",
+    "It proved that most diseases are caused by a single gene",
+    "It gave fundamental information about the human blueprint"
+   ],
+   "answer": 3,
+   "explanation": "Slide 10: the HGP 'provided fundamental information about the human blueprint' and 'accelerated the study of human biology and improved the practice of medicine.'",
+   "id": "genome-018",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "On the HGP timeline (Slide 10), which human chromosome was the first to be completely sequenced, in 1999?",
+   "options": [
+    "Chromosome 22",
+    "Chromosome 1",
+    "Chromosome 21",
+    "The X chromosome"
+   ],
+   "answer": 0,
+   "explanation": "Slide 10 timeline, 1999: 'Sequence of first human chromosome (chromosome 22) completed'; full-scale human genome sequencing also began that year.",
+   "id": "genome-019",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the HGP timeline on Slide 10, when was the draft human genome sequence published, and when was the finished version completed?",
+   "options": [
+    "Draft 1999; finished 2001",
+    "Draft 2001; finished 2003",
+    "Draft 2003; finished 2022",
+    "Draft 1996; finished 2000"
+   ],
+   "answer": 1,
+   "explanation": "Slide 10 timeline: 2000 draft completed; 2001 draft human genome sequence published (Science, Nature); 2003 finished version completed, and the HGP ends with all goals achieved.",
+   "id": "genome-020",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "On the HGP timeline (Slide 10), what did the 1996 'Bermuda principles' establish?",
+   "options": [
+    "A ban on genetic discrimination in the federal workplace",
+    "International standards for naming new genes",
+    "Ethical review rules for genome donors",
+    "Rapid and open release of sequence data"
+   ],
+   "answer": 3,
+   "explanation": "Slide 10 timeline, 1996: 'Bermuda principles for rapid and open data release established'. (The workplace discrimination ban was a 2000 executive order.)",
+   "id": "genome-021",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "How does Slide 12 define genomic variation?",
+   "options": [
+    "DNA damage caused by the environment, such as smoking",
+    "Differences in protein levels between body tissues",
+    "Changes in gene expression across a person's lifetime",
+    "DNA sequence differences among individuals/populations"
+   ],
+   "answer": 3,
+   "explanation": "Slide 12: Genomic variation = DNA sequence differences among individuals/populations. Some variants influence biological function (appearance, disease risk) and others have no biological effects.",
+   "star": true,
+   "id": "genome-022",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "About what share of an individual's genome differs from the human reference sequence (Slide 12)?",
+   "options": [
+    "~0.01%",
+    "~1%",
+    "~10%",
+    "~25%"
+   ],
+   "answer": 1,
+   "explanation": "Slide 12 (highlighted in red): '~1% of an individual's genome will differ from the human reference sequence'.",
+   "star": true,
+   "id": "genome-023",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "In the variation chart on Slide 12, which category accounts for about 30M (1%) of differences, compared with about 3M (0.1%) for sequence variation?",
+   "options": [
+    "Structural variation",
+    "Single nucleotide variation",
+    "Chromosome/genome variation",
+    "Epigenetic (methylation) variation"
+   ],
+   "answer": 0,
+   "explanation": "Slide 12: Structural variation ≈ 30M (1%); Sequence variation (single nucleotide changes) ≈ 3M (0.1%). Chromosome/genome variation is a separate, whole-chromosome level.",
+   "id": "genome-024",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "In the Slide 12 chart, aneuploidy and ring chromosomes are listed under which level of variation?",
+   "options": [
+    "1 kb to submicroscopic (structural variation)",
+    "Whole chromosomal to genome",
+    "2 bp to 1 kb (structural variation)",
+    "Single nucleotide (sequence variation)"
+   ],
+   "answer": 1,
+   "explanation": "Slide 12: 'Whole chromosomal to genome' (Chromosome/Genome Variation) lists interchromosomal translocations, ring chromosomes, isochromosomes, marker chromosomes, aneuploidy and aneusomy.",
+   "id": "genome-025",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 13, a single nucleotide variant (SNV) is:",
+   "options": [
+    "An insertion of several nucleotides into a sequence",
+    "A short segment repeated several times in a row",
+    "A chromosome segment moved to another chromosome",
+    "A substitution of one nucleotide for another"
+   ],
+   "answer": 3,
+   "explanation": "Slide 13: an SNV is a substitution of a single nucleotide for another. It can be rare in one population but common in another.",
+   "star": true,
+   "id": "genome-026",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "What frequency threshold separates a single nucleotide polymorphism (SNP) from other SNVs, per Slide 13?",
+   "options": [
+    "Present in at least 0.1% of the population",
+    "Present in at least 1% of the population",
+    "Present in at least 5% of the population",
+    "Present in at least 50% of the population"
+   ],
+   "answer": 1,
+   "explanation": "Slide 13: a SNP is a single-nucleotide change present in at least 1% of the population.",
+   "star": true,
+   "id": "genome-027",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "A single-base change is found in 0.3% of one population. Using the definitions on Slide 13, how should it be classified there?",
+   "options": [
+    "A SNP, because it changes exactly one base",
+    "A copy number variation of that base",
+    "An indel, because it is rare in the population",
+    "An SNV but not a SNP"
+   ],
+   "answer": 3,
+   "explanation": "Slide 13: any single-nucleotide substitution is an SNV, but it counts as a SNP only when present in at least 1% of the population. 0.3% is below that threshold. (An SNV can be rare in one population but common in another.)",
+   "id": "genome-028",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "At the base-pair level, how similar are human genomes among people, according to Slide 13?",
+   "options": [
+    "About 90% identical (~300 million differences)",
+    "About 99% identical (~30 million differences)",
+    "More than 99.9% identical (~3 million differences)",
+    "More than 99.999% identical (~30,000 differences)"
+   ],
+   "answer": 2,
+   "explanation": "Slide 13: human genomes are more than 99.9% identical among people (~3 million genomic differences).",
+   "star": true,
+   "id": "genome-029",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Reference: ACTTCCTAA. Patient: ACTT---AA. Based on Slide 14, what type of variation is this?",
+   "options": [
+    "Inversion",
+    "Insertion",
+    "Deletion",
+    "Single nucleotide substitution"
+   ],
+   "answer": 2,
+   "explanation": "Slide 14: deletions are shown as ACTTCCTAA vs ACTT-CTAA and ACTT---AA, where nucleotides are removed. Indels = one or more nucleotides being inserted or deleted.",
+   "id": "genome-030",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Reference: ACTTCCTAATCC---------TATCC. Variant: ACTTCCTAATCCTCCTCCTCCTATCC, with the extra copies labeled R1, R2, R3 (Slide 14). What does this example show?",
+   "options": [
+    "A chromosomal inversion",
+    "A tandem repeat/duplication",
+    "A chromosomal translocation",
+    "A single nucleotide polymorphism"
+   ],
+   "answer": 1,
+   "explanation": "Slide 14: 'Tandem repeats/duplications': a short unit (TCC) repeated back-to-back three times (R1, R2, R3).",
+   "id": "genome-031",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "In the 'Macroinsertion' figure on Slide 15, what happens?",
+   "options": [
+    "Chromosomes 4 and 20 fuse into one chromosome",
+    "A segment of chromosome 4 is copied next to itself",
+    "A segment of chromosome 4 is inserted into chromosome 20",
+    "Chromosome 4 loses a segment that is never re-attached anywhere"
+   ],
+   "answer": 2,
+   "explanation": "Slide 15: Macroinsertion: a segment of chromosome 4 (before) ends up inserted in chromosome 20 (after). The slide also shows a deletion (segment lost from chromosome 4) and a duplication (segment repeated on chromosome 4).",
+   "id": "genome-032",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Which definition of a chromosomal translocation matches Slide 16?",
+   "options": [
+    "A chromosome breaks and the pieces re-attach to different chromosomes",
+    "A single base is substituted for another base",
+    "Extra copies of a DNA segment are added in tandem",
+    "A segment breaks off and reattaches to the same chromosome in reverse orientation"
+   ],
+   "answer": 0,
+   "explanation": "Slide 16: Translocation = a chromosome breaks and the (typically two) fragmented pieces re-attach to different chromosomes.",
+   "star": true,
+   "id": "genome-033",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "A segment breaks off chromosome 4 and reattaches to chromosome 4 in reverse orientation. According to Slide 16, this is:",
+   "options": [
+    "A copy number variation",
+    "A translocation",
+    "An inversion",
+    "A macroinsertion"
+   ],
+   "answer": 2,
+   "explanation": "Slide 16: Inversion = a segment breaks off and reattaches within the same chromosome, but in reverse orientation. A translocation re-attaches pieces to DIFFERENT chromosomes.",
+   "id": "genome-034",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "How does Slide 17 define copy number variation (CNV)?",
+   "options": [
+    "A reversal of a DNA segment within one chromosome",
+    "A one-nucleotide substitution present in at least 1% of people",
+    "The number of copies of a DNA segment varies among individuals",
+    "The exchange of segments between two different chromosomes"
+   ],
+   "answer": 2,
+   "explanation": "Slide 17: CNV = the number of copies of a specific segment of DNA varies among different individuals' genomes.",
+   "star": true,
+   "id": "genome-035",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "In the Slide 17 figure, Individual 2 has 5 repeats of a segment on the maternal chromosome and 1 on the paternal chromosome, while Individual 1 has 3 and 3. What does this illustrate?",
+   "options": [
+    "Single nucleotide polymorphism",
+    "Copy number variation",
+    "Chromosomal inversion",
+    "Reciprocal translocation"
+   ],
+   "answer": 1,
+   "explanation": "Slide 17: the figure compares the number of repeats of a segment per chromosome (Ind. 1: 3/3; Ind. 2: 5/1; Ind. 3: 3/5) to illustrate copy number variation.",
+   "id": "genome-036",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 18, much of the variation observed among individuals is:",
+   "options": [
+    "Essentially selectively neutral",
+    "Strongly harmful and actively selected against",
+    "Caused mainly by environmental DNA damage",
+    "Mostly beneficial and spreading quickly"
+   ],
+   "answer": 0,
+   "explanation": "Slide 18: much of the variation among individuals must have little beneficial or detrimental effect and be essentially selectively neutral.",
+   "id": "genome-037",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Which reason does Slide 18 give for why most observed variation is selectively neutral?",
+   "options": [
+    "Mutations happen only in non-coding regions of DNA",
+    "DNA repair corrects all harmful mutations before birth",
+    "Neutral mutations arise far more often than any other kind of mutation",
+    "Harmful mutations are screened out; advantageous ones are rare"
+   ],
+   "answer": 3,
+   "explanation": "Slide 18: Why? Deleterious mutations are screened out, and advantageous mutations are rare.",
+   "id": "genome-038",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 19, what does pharmacogenomics study?",
+   "options": [
+    "How organs absorb, distribute and excrete a drug over time",
+    "How new drug molecules are designed and synthesized",
+    "How drug safety is monitored after market approval",
+    "Gene variations among people that affect drug response"
+   ],
+   "answer": 3,
+   "explanation": "Slide 19: 'Pharmacogenomics studies gene variations among individuals and groups of people that affect the responses to medication.' (Safety monitoring after approval is pharmacovigilance, Slide 26.)",
+   "star": true,
+   "id": "genome-039",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Three patients with different genetic polymorphisms take the same drug: one is cured, one gets no benefit, one has a severe side effect. Which field on Slide 19 studies this?",
+   "options": [
+    "Epigenomics",
+    "Pharmacogenomics",
+    "Pharmacokinetics",
+    "Pharmacovigilance"
+   ],
+   "answer": 1,
+   "explanation": "Slide 19: the figure shows one drug treatment leading to 'Effective cure', 'Non effectiveness' or 'Severe side effect' depending on genetic polymorphism. Pharmacogenomics studies these gene-based differences in medication response.",
+   "id": "genome-040",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "What does the FDA guideline on Slide 21 recommend about genomic sample acquisition in clinical development?",
+   "options": [
+    "Strongly encouraged in all phases and studies",
+    "Only in Phase III confirmatory trials with large samples",
+    "Only after the drug has reached the market",
+    "Only in trials of rare genetic diseases"
+   ],
+   "answer": 0,
+   "explanation": "Slide 21: genomics can improve drug efficacy and accelerate precision healthcare. With advances in science, there is a need to maximize the value of collected samples and data, so genomic sample acquisition is strongly encouraged in all phases and studies of clinical development.",
+   "star": true,
+   "id": "genome-041",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is NOT one of the five potentials of genomics-based clinical trials listed on Slide 22?",
+   "options": [
+    "Increased patient engagement",
+    "Patient stratification",
+    "Removing the need for drug labelling",
+    "Contributing to the future of personalized research"
+   ],
+   "answer": 2,
+   "explanation": "Slide 22 lists: account for sources of variability; patient stratification; building global research platforms; increased patient engagement; contributing to the future of personalized research.",
+   "star": true,
+   "id": "genome-042",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Per Slide 23, the FDA says identifying genomic biomarkers underlying variability in drug response may be valuable for which purposes?",
+   "options": [
+    "Cutting sample size, skipping follow-up and waiving consent",
+    "Optimizing therapy, designing efficient studies, informing labelling",
+    "Replacing physicians, nurses and pharmacists in prescribing",
+    "Setting drug prices, extending patents and planning marketing"
+   ],
+   "answer": 1,
+   "explanation": "Slide 23 (FDA quote): genomic biomarkers 'may be valuable to optimize patient therapy, design more efficient studies and inform drug labelling'. Genetic differences in participants let scientists identify biomarkers associated with clinical outcome.",
+   "id": "genome-043",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "A sponsor uses genomic profiles to split recruits into subgroups and enroll the best candidates. According to Slide 24, what benefit is expected?",
+   "options": [
+    "Faster trials; ineffective therapies dropped earlier",
+    "Longer trials that include many more patients overall",
+    "Complete prevention of all side effects in the trial",
+    "No further need for regulatory approval of the drug"
+   ],
+   "answer": 0,
+   "explanation": "Slide 24 (Patient Stratification): genomics distinguishes patients into subgroups to identify the best candidates. This speeds up trials and eliminates ineffective therapies earlier, getting products to market sooner and reducing costs.",
+   "id": "genome-044",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "A rare-disease trial that uses genomic stratification struggles because finding eligible patients takes too long. Which approach does Slide 25 suggest?",
+   "options": [
+    "Build research platforms with partners to broaden reach",
+    "Drop the stratification and enroll every patient who applies",
+    "Recruit only from a single national referral hospital",
+    "Shorten the follow-up period for each enrolled patient"
+   ],
+   "answer": 0,
+   "explanation": "Slide 25 (Building global research platforms): stratification can lengthen patient identification, e.g., for rare diseases. Researchers can build research platforms with partnerships and collaborative initiatives to gain broader reach and increase awareness of trials.",
+   "id": "genome-045",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "How is pharmacovigilance defined on Slide 26?",
+   "options": [
+    "Monitoring medicine safety and acting to reduce risks and increase benefits",
+    "Studying gene variants that change how patients respond to drugs",
+    "Splitting trial patients into genomic subgroups before enrollment",
+    "Sharing genomic trial data across international research platforms"
+   ],
+   "answer": 0,
+   "explanation": "Slide 26: pharmacovigilance = the process and science of monitoring the safety of medicines and taking action to reduce the risks and increase the benefits of medicines.",
+   "star": true,
+   "id": "genome-046",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 26, what increases patient engagement when genomics is integrated into trials?",
+   "options": [
+    "Fewer study visits and less contact with the team",
+    "Shorter and simpler informed consent forms",
+    "Result interpretation and ongoing support for patients",
+    "Paying participants more for each study visit"
+   ],
+   "answer": 2,
+   "explanation": "Slide 26: result interpretation and ongoing support for patient groups increase engagement. This raises involvement and efficiency and creates chances to contact patients for future trials or pharmacovigilance.",
+   "id": "genome-047",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to Slide 27, wider adoption of genomics in clinical trials can contribute to the future of personalized medicine research mainly through:",
+   "options": [
+    "Data sharing",
+    "Removing control groups",
+    "Lower drug prices",
+    "Fewer trial phases"
+   ],
+   "answer": 0,
+   "explanation": "Slide 27: as genomics in clinical trials becomes more widespread, it can contribute to the future of personalized medicine research with data sharing.",
+   "id": "genome-048",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the subject of the ICH E18 guidance (基因組採樣與基因組數據管理指引) cited on Slide 28?",
+   "options": [
+    "Good clinical practice for medical device trials",
+    "Pharmacovigilance reporting for already-marketed drugs",
+    "Genomic sampling and management of genomic data",
+    "Electronic health record interoperability standards"
+   ],
+   "answer": 2,
+   "explanation": "Slide 28: 'E18 Genomic Sampling and Management of Genomic Data Guidance for Industry' (FDA, March 2018). Taiwan's Chinese version, ICH E18：基因組採樣與基因組數據管理指引, is dated 111年12月.",
+   "id": "genome-049",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "When was the FDA's E18 'Genomic Sampling and Management of Genomic Data' guidance for industry issued, according to Slide 28?",
+   "options": [
+    "April 2003",
+    "March 2018",
+    "March 2022",
+    "October 2024"
+   ],
+   "answer": 1,
+   "explanation": "Slide 28: FDA E18 guidance, MARCH 2018. (The Taiwan Chinese version is dated 111年12月.)",
+   "id": "genome-050",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "The Week 11 lecturer (羅友聲, Lo Yu-Sheng) currently chairs which health data standards organisation, according to his bio slide?",
+   "options": [
+    "IHE Taiwan (醫療資訊整合協會)",
+    "DICOM Taiwan Standards Committee",
+    "HL7 Taiwan (台灣健康資訊交換第七層協定)",
+    "Taiwan Association of Medical Informatics"
+   ],
+   "answer": 2,
+   "explanation": "Slide 2: he is 理事長 (chairman) of HL7 Taiwan, Director of TMU's Center of Digital Innovation and Development, and former TMU CIO (2015-2018).",
+   "id": "infrastructure-001",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "How does the lecture define Health Information Infrastructure (HII)?",
+   "options": [
+    "Community-level informatics systems that make comprehensive electronic patient records accessible when and where needed for entire populations",
+    "A single hospital's information system that links its own wards, laboratory and pharmacy into one in-house database",
+    "A national billing network that sends insurance claims from providers to the payer for automated reimbursement",
+    "A set of cloud servers and fibre networks that hospitals rent to store medical images and back up their records"
+   ],
+   "answer": 0,
+   "explanation": "Slides 4-5: HII = community-level informatics systems 'that ensure comprehensive electronic patient records are accessible when and where needed for entire populations'.",
+   "star": true,
+   "id": "infrastructure-002",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 5 lists four areas that HII serves (Vision and Purpose). Which of the following is NOT one of them?",
+   "options": [
+    "Clinical care",
+    "Medical research",
+    "Policy planning",
+    "Brand marketing"
+   ],
+   "answer": 3,
+   "explanation": "Slide 5: the four purposes are Clinical Care, Public Health, Medical Research and Policy Planning.",
+   "star": true,
+   "id": "infrastructure-003",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the value-versus-completeness figure (Fig. 15.1) shown in the lecture, how complete must a patient's medical information typically be before it becomes truly valuable to clinicians?",
+   "options": [
+    "Over 50% complete",
+    "Over 85% complete",
+    "Over 65% complete",
+    "Essentially 100% complete"
+   ],
+   "answer": 1,
+   "explanation": "Slide 7 (Fig. 15.1): medical information 'typically needs to be over 85% complete before it starts being truly valuable to clinicians'; value stays near zero until about 65-70% and then rises steeply.",
+   "star": true,
+   "id": "infrastructure-004",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 6 lists the cost of incomplete patient data. Which of the following is NOT one of the listed consequences?",
+   "options": [
+    "More redundant tests",
+    "Increased safety risks",
+    "Faster reimbursement",
+    "More medical errors"
+   ],
+   "answer": 2,
+   "explanation": "Slide 6: incomplete records reduce clinical value, increase safety risks, and contribute to medical errors, redundant tests and unnecessary healthcare costs ('Medical errors -> high cost').",
+   "id": "infrastructure-005",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the lecture, why did many U.S. Health Information Exchange (HIE) initiatives fail?",
+   "options": [
+    "They held only partial data and were not financially sustainable",
+    "They were banned by HIPAA from sharing data across states",
+    "They relied on FHIR, which hospitals refused to implement",
+    "They stored data on paper and could not be digitised"
+   ],
+   "answer": 0,
+   "explanation": "Slide 6: 'Many U.S. HIE initiatives failed due to partial data and financial unsustainability', so patients still lack full record access.",
+   "star": true,
+   "id": "infrastructure-006",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "In which years were the 21st Century Cures Act and its Final Rule issued, as stated on the slides?",
+   "options": [
+    "Act 2009 (HITECH), Final Rule 2015",
+    "Act 2010, Final Rule 2016",
+    "Act 2016, Final Rule 2024",
+    "Act 2016, Final Rule 2020"
+   ],
+   "answer": 3,
+   "explanation": "Slides 6 and 11: the Act was signed in 2016; the Final Rule came in 2020.",
+   "star": true,
+   "id": "infrastructure-007",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which set of mechanisms does slide 6 say the 21st Century Cures Act and Final Rule use to enforce comprehensive, longitudinal, secure EHRs?",
+   "options": [
+    "One federal EHR, paid record copies, and vendor certification fees",
+    "Open APIs, free patient access, and a ban on information blocking",
+    "Paper backups, state-level registries, and opt-in data sharing",
+    "Mandatory blockchain storage, data sales, and insurer-owned portals"
+   ],
+   "answer": 1,
+   "explanation": "Slide 6: the Act (2016) and Final Rule (2020) enforce comprehensive, longitudinal and secure EHRs via open APIs, free patient access, and a strict prohibition on information blocking.",
+   "id": "infrastructure-008",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Under the 21st Century Cures Act, how much research funding did the slide say was given to NIH, and for which initiatives?",
+   "options": [
+    "$1.2B for state HIE grants, telehealth and rural hospitals",
+    "$4.8B for EHR incentives under Meaningful Use",
+    "$4.8B for Precision Medicine, Cancer Moonshot and BRAIN",
+    "$27B for hospital EHR adoption and HITECH"
+   ],
+   "answer": 2,
+   "explanation": "Slide 11: Research Funding - providing $4.8B to NIH for Precision Medicine, Cancer Moonshot and BRAIN initiatives.",
+   "id": "infrastructure-009",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement correctly describes the 'No Information Blocking' element of the 21st Century Cures Act on slide 11?",
+   "options": [
+    "It bans intentional barriers to patients' access to their electronic data",
+    "It blocks insurers from viewing patient data without a court order",
+    "It requires all EHR data to be encrypted and kept on servers inside each hospital",
+    "It lets hospitals refuse data requests from competing providers"
+   ],
+   "answer": 0,
+   "explanation": "Slide 11: No Information Blocking = prohibiting intentional barriers to patient access of their electronic health data. Other elements: accelerated approval, research funding, interoperability, patient data access, mental health support.",
+   "id": "infrastructure-010",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which agency built the NHI MediCloud System (健保醫療資訊雲端查詢系統)?",
+   "options": [
+    "MOHW Information Management Dept (衛福部資訊處)",
+    "Taiwan Food and Drug Administration (食品藥物管理署)",
+    "Taiwan Centers for Disease Control (疾病管制署)",
+    "National Health Insurance Administration (中央健康保險署)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 9: the MediCloud system is an important platform built by 衛生福利部中央健康保險署 (NHIA).",
+   "id": "infrastructure-011",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "A physician sees a new patient who has been treated at three other clinics. To check that patient's recent medications and tests during the visit and avoid duplicate prescribing, which Taiwanese system described in the lecture should she use?",
+   "options": [
+    "NHI Rule Check in the TMU CPOE",
+    "NHI MediCloud System (健保醫療資訊雲端查詢系統)",
+    "Research hub (NLP-找數據) at TMU",
+    "GenoCare Q genomic-clinical report service"
+   ],
+   "answer": 1,
+   "explanation": "Slide 9: MediCloud uses cloud technology to integrate visit and medication records scattered across institutions so clinicians can query them in real time, improving safety and avoiding repeated tests and duplicate medications.",
+   "star": true,
+   "id": "infrastructure-012",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "When was Taiwan's 'Three Major Smart Healthcare Centres' (臺灣智慧醫療三大中心) programme launched, and by whom?",
+   "options": [
+    "October 2024, led by the MOHW (衛福部)",
+    "October 2022, led by the NHIA (健保署)",
+    "January 2025, led by the CDE (醫藥品查驗中心)",
+    "March 2016, led by Academia Sinica"
+   ],
+   "answer": 0,
+   "explanation": "Slide 12: the most important national AI-in-healthcare project, led by 衛福部 and launched in October 2024.",
+   "star": true,
+   "id": "infrastructure-013",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of Taiwan's three smart-healthcare AI centres sets standards for de-identification, transparency, clinical accuracy and explainability, and monitors AI across its whole life cycle?",
+   "options": [
+    "Clinical AI Validation Centre (臨床AI取證驗證中心)",
+    "AI Impact Research Centre (AI影響性研究中心)",
+    "Responsible AI Execution Centre (負責任AI執行中心)",
+    "National AI Medical Device Review Office (AI醫材審查辦公室)"
+   ],
+   "answer": 2,
+   "explanation": "Slide 12: 負責任AI執行中心 aims to ensure AI is ethical, safe, privacy-protecting and responsible; it sets AI governance rules and monitors the AI life cycle to build trust.",
+   "id": "infrastructure-014",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of Taiwan's three smart-healthcare AI centres pools multi-hospital clinical data to validate AI products for the Taiwanese population and shorten time to market?",
+   "options": [
+    "Responsible AI Execution Centre (負責任AI執行中心)",
+    "AI Impact Research Centre (AI影響性研究中心)",
+    "National Health Data Centre (國家健康資料中心)",
+    "Clinical AI Validation Centre (臨床AI取證驗證中心)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 12: 臨床AI取證驗證中心 aims to speed up review and market entry of AI medical devices through large-scale multi-hospital validation; the CDE (醫藥品查驗中心) provides regulatory guidance.",
+   "id": "infrastructure-015",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "The AI Impact Research Centre (AI影響性研究中心) mainly aims to:",
+   "options": [
+    "Write ethical rules for de-identifying AI training data",
+    "Get valuable AI medical devices covered by NHI reimbursement",
+    "Run multi-hospital validation to speed up AI device approval and launch",
+    "Train hospital staff to use generative AI chatbots"
+   ],
+   "answer": 1,
+   "explanation": "Slide 12: its goal is to bring AI medical devices into NHI (健保) payment, using clinical trials and economic analysis to build a scientific pricing basis.",
+   "id": "infrastructure-016",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 12 says the three AI centres are meant to overcome the 'last mile' (最後一哩路) challenge. What does this refer to?",
+   "options": [
+    "Moving AI from research and development into real clinical use",
+    "Connecting rural clinics to the national fibre network",
+    "Delivering medicines to remote islands by drone",
+    "Finishing the migration from HIS 3.0 to HIS 4.0"
+   ],
+   "answer": 0,
+   "explanation": "Slide 12 (and notes): the centres aim to build a safe, effective, trustworthy AI ecosystem and overcome the 'last mile' of moving AI from development into clinical practice.",
+   "id": "infrastructure-017",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 13 (Value in Patient Care), by how much do clinical reminders and alerts reduce medication errors?",
+   "options": [
+    "By about 10%",
+    "By about 25%",
+    "By over 50%",
+    "By over 90%"
+   ],
+   "answer": 2,
+   "explanation": "Slide 13: clinical reminders and alerts reduce medication errors by over 50% and improve adherence to recommended care protocols.",
+   "star": true,
+   "id": "infrastructure-018",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What annual saving does slide 13 estimate from nationwide HII adoption (U.S.)?",
+   "options": [
+    "$4.8-10 billion per year",
+    "$27-50 billion per year",
+    "$500-900 billion each year",
+    "$142-371 billion per year"
+   ],
+   "answer": 3,
+   "explanation": "Slide 13: Economic Efficiency - nationwide HII adoption can save between $142-371 billion annually by removing redundancy and inefficiency. ($4.8B is the NIH Cures Act funding on slide 11.)",
+   "star": true,
+   "id": "infrastructure-019",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 14 lists six foundational requirements (pillars) for HII. Which of the following is NOT one of them?",
+   "options": [
+    "Single-vendor sourcing",
+    "Stakeholder cooperation",
+    "Independent governance",
+    "Financial sustainability"
+   ],
+   "answer": 0,
+   "explanation": "Slide 14: the six pillars are Privacy and Trust, Stakeholder Cooperation, Standardization, Financial Sustainability, Community Focus, and Independent Governance.",
+   "star": true,
+   "id": "infrastructure-020",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Two hospitals exchange lab results, but one codes glucose with local codes and the other with a different vocabulary, so the data cannot be combined. Which HII requirement on slide 14 is mainly missing?",
+   "options": [
+    "Community focus",
+    "Standardization",
+    "Privacy and trust",
+    "Independent governance"
+   ],
+   "answer": 1,
+   "explanation": "Slide 14: Standardization = all health data in interoperable electronic formats with common vocabularies and seamless exchange protocols (the notes link this to HL7/FHIR).",
+   "id": "infrastructure-021",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which funding mix does slide 14 describe under 'Financial Sustainability' for HII?",
+   "options": [
+    "Patient subscription fees, advertising, and insurer premiums",
+    "Private equity, vendor licences, and charitable donations",
+    "Public funds, reinvested savings, and research-data revenue",
+    "One-off government grants that end after start-up"
+   ],
+   "answer": 2,
+   "explanation": "Slide 14: Financial Sustainability = combine public funding, reinvestment of efficiency savings, and new revenue streams from research data utilisation.",
+   "id": "infrastructure-022",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Under slide 14, what does the 'Stakeholder Cooperation' requirement call for?",
+   "options": [
+    "Neutral bodies that run the infrastructure accountably",
+    "Local grassroots trust that overcomes resistance to change",
+    "Patient control over who may access their records",
+    "Incentives for competing providers to share data"
+   ],
+   "answer": 3,
+   "explanation": "Slide 14: Stakeholder Cooperation = create incentives for data sharing among competing healthcare entities and align their interests with community health goals. The other options describe Independent Governance, Community Focus, and Privacy and Trust.",
+   "id": "infrastructure-023",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "In the institution-centric HII model (slide 15), where do the data reside and how are they exchanged?",
+   "options": [
+    "In a central bank, with access controlled by each patient",
+    "At each originating institution, via point-to-point connections",
+    "On the patient's phone, synced to the insurer's cloud",
+    "In one national EHR that every hospital must use"
+   ],
+   "answer": 1,
+   "explanation": "Slide 15: the institution-centric model keeps data at the originating institutions with point-to-point connections; it faces scalability, cost and interoperability problems. Example: 衛福部資訊處 EEC platform.",
+   "star": true,
+   "id": "infrastructure-024",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which HII architecture does slide 15 describe as 'Health Record Banking', and which Taiwanese example does it give?",
+   "options": [
+    "Institution-centric model; 衛福部健保署 (NHIA)",
+    "Patient-centric model; 衛福部資訊處 EEC platform",
+    "Patient-centric model; 衛福部健保署 (NHIA)",
+    "Institution-centric model; 衛福部資訊處 EEC platform"
+   ],
+   "answer": 2,
+   "explanation": "Slide 15: Patient-Centric Model = Health Record Banking storing data centrally under patient control (e.g. 衛福部健保署). Institution-centric example = 衛福部資訊處 EEC platform.",
+   "star": true,
+   "id": "infrastructure-025",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which architectural model does the lecture recommend for HII, and why?",
+   "options": [
+    "Institution-centric, because each hospital keeps full control of its data",
+    "Institution-centric, because point-to-point links are cheapest",
+    "Patient-centric, because it needs no data standards at all",
+    "Patient-centric: better scalability, cost-effectiveness, privacy"
+   ],
+   "answer": 3,
+   "explanation": "Slide 15: Recommended Approach - patient-centric models show superior scalability, cost-effectiveness and privacy protection compared with institution-centric models.",
+   "id": "infrastructure-026",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the MOHW's EEC (2011)?",
+   "options": [
+    "Electronic Medical Record Exchange Center (電子病歷交換中心)",
+    "Emergency Evacuation and Coordination Center (緊急應變指揮中心)",
+    "Electronic Eligibility Check Center (健保資格查核中心)",
+    "Epidemic Early-warning Center (疫情預警中心)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 16: 衛福部 (2011) EEC = 電子病歷交換中心, a platform that lets different institutions exchange patients' electronic medical records safely and legally.",
+   "star": true,
+   "id": "infrastructure-027",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "In the EEC architecture diagram (slide 16), what must be in place before a requesting hospital (調閱病歷醫院) can query, retrieve and download a patient's records from a providing hospital?",
+   "options": [
+    "A FHIR API key issued by the NHIA to each hospital",
+    "A cross-hospital record-access consent form (跨院調閱同意書)",
+    "A paper referral letter signed by the patient's GP",
+    "A direct PACS link between the two hospitals"
+   ],
+   "answer": 1,
+   "explanation": "Slide 16 (EEC建置環境架構): each hospital connects via an EEC gateway (閘道器); the providing hospital (EMR + PACS via DICOM) sends to the EEC host, and the requesting hospital queries, retrieves and downloads after a 跨院調閱同意書.",
+   "id": "infrastructure-028",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What did the TMU Health HIS 3.0 project (2023-2024) achieve, according to the IT roadmap slide?",
+   "options": [
+    "It moved all three hospitals onto a commercial US EHR",
+    "It merged TMU's records into the NHI MediCloud system",
+    "It replaced an outsourced HIS with home-grown HIS 3.0",
+    "It outsourced the three hospitals' IT teams to one vendor"
+   ],
+   "answer": 2,
+   "explanation": "Slide 17: HIS 3.0 project (2023.10 to 2024.07.01) = replacement of the outsourced system and launch of TMU HIS 3.0, a home-grown platform with 1 IT team ('One Campus').",
+   "id": "infrastructure-029",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "TMU Health HIS 4.x is organised around 'Excellence in Healthcare: Acute, Ambulatory, Advanced'. Which services are listed under Ambulatory?",
+   "options": [
+    "Digital pathology, precision medicine, AI diagnostics",
+    "HIS 3.0 to 4.0 upgrade, GenAI, smart wards",
+    "AKI-AKD care, Ted ICU 2.0, Deep Lung-CAC",
+    "Telemedicine, Hospital at Home, Resilient Medicine"
+   ],
+   "answer": 3,
+   "explanation": "Slide 17: Acute = HIS3.0->4.0 upgrade, GenAI innovations, smart ward; Ambulatory = telemedicine/telehealth, Hospital at Home (HaH), Resilient Medicine; Advanced = digital pathology, precision medicine, AI-powered diagnostic tools (AKI-AKD, Ted ICU2.0, Deep Lung-CAC).",
+   "id": "infrastructure-030",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "In the TMU Health GenAI Innovation Roadmap (HIS 3.0 -> HIS 4.x), which stage covers 'One-Day Image Report Pipelines' for DICOM and non-DICOM images?",
+   "options": [
+    "4.1 Reports",
+    "4.0 Document",
+    "4.2 Research/Teaching",
+    "4.3 Decision making"
+   ],
+   "answer": 0,
+   "explanation": "Slide 18: 4.0 Document (admission, progress, handover notes...), 4.1 Reports (One-Day Image Report Pipelines), 4.2 Research/Teaching (ResearchQ & CaseQ, LangChain with NCBI/PubMed), 4.3 Decision making (diagnosis coding, CKM and sepsis prediction models). The image base model uses NVIDIA+SuperMicro GPUs and the MONAI framework.",
+   "id": "infrastructure-031",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 19 shows TMU Health's approach to leveraging LLMs. Which combination makes up this approach?",
+   "options": [
+    "A home-built LLM trained from scratch on TMU's own data only",
+    "LLMs + TMU prompt service + RAG on TMU clinical data",
+    "Rule-based engines + a manual chart review by medical students",
+    "Public chatbots used directly by doctors without hospital data"
+   ],
+   "answer": 1,
+   "explanation": "Slide 19: LLMs (e.g. Google MedPaLM2, Gemini; Microsoft OpenAI) -> TMU Health prompt service -> RAG on the TMU Health clinical database, with the goal of One-Click Notes (medical, nursing, coding, image/report).",
+   "id": "infrastructure-032",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What is Retrieval-Augmented Generation (RAG), as defined in the lecture?",
+   "options": [
+    "Retraining the whole LLM on hospital data every night so that it memorises every single patient record by heart",
+    "Using a rule engine to reject any LLM answer that does not match a stored template",
+    "Combining information retrieval with generative AI to improve LLM accuracy and reduce hallucinations",
+    "Compressing an LLM so it can run offline on a bedside device without any database"
+   ],
+   "answer": 2,
+   "explanation": "Slide 20: RAG combines information retrieval with generative AI to enhance accuracy, reliability and transparency of LLMs and reduce 'hallucinations'.",
+   "star": true,
+   "id": "infrastructure-033",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the correct order of the two stages of RAG described on slide 20?",
+   "options": [
+    "Retrieve from an external knowledge base, then combine with the query and generate",
+    "Generate a draft answer first, then search the web to fact-check it",
+    "Fine-tune the LLM on the query, then retrieve documents to cite at the end",
+    "Classify the query with a rule engine, then return a stored template answer"
+   ],
+   "answer": 0,
+   "explanation": "Slide 20: (1) Retrieval stage - search an external authoritative knowledge base; (2) Augmentation & Generation - combine the query with retrieved information into enriched context, which the LLM uses to generate the answer.",
+   "star": true,
+   "id": "infrastructure-034",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is NOT listed on slide 20 as a key advantage of RAG?",
+   "options": [
+    "It reduces hallucinated answers",
+    "It lets users trace answers to sources",
+    "It avoids retraining the whole LLM",
+    "It works without any knowledge base"
+   ],
+   "answer": 3,
+   "explanation": "Slide 20: advantages = improved accuracy (up-to-date info), reduced hallucination, transparency & traceability, cost-effectiveness (no full retraining), and flexibility (Q&A, CDS, legal). RAG depends on an external knowledge base.",
+   "id": "infrastructure-035",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "For the GenAI-assisted nursing handover document, which LLM was used and what was the reported time saving?",
+   "options": [
+    "Gemini 1.5 Pro; from 5 min to under 10 s per case",
+    "Gemini 2.0 Flash; from 15 min to 5 min per case",
+    "GPT-4; from 10 min to 1 min per case",
+    "MedPaLM 2; from 5 min to 2 min per case"
+   ],
+   "answer": 0,
+   "explanation": "Slide 21: Google Gemini 1.5 Pro with a nursing-specific RAG pipeline; documentation time fell from 5 min/case to <10 s/case.",
+   "star": true,
+   "id": "infrastructure-036",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which LLM and retrieval set-up does slide 22 describe for the GenAI-assisted medical progress note?",
+   "options": [
+    "Gemini 1.5 Pro with a nursing-specific RAG pipeline",
+    "MedPaLM 2 fine-tuned on TMU discharge summaries",
+    "Gemini 2.0 Flash with a specialty-specific RAG pipeline",
+    "GPT-4 with no retrieval, prompted by hand by each physician"
+   ],
+   "answer": 2,
+   "explanation": "Slide 22: Google Gemini-2.0-flash; generates structured medical notes tailored by specialty, using a specialty-specific RAG pipeline. (Gemini 1.5 Pro + nursing RAG = slide 21 handover note.)",
+   "id": "infrastructure-037",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 22 reports progress-note outcomes as shares of 691,716 notes. Which pair of figures appears on the slide?",
+   "options": [
+    "<=10 min: 95% (657,130) and <=2 min: 80% (553,373)",
+    "<=15 min: 90% (619,428) and <=5 min: 85% (526,399)",
+    "<=30 min: 90% (619,428) and <=10 min: 50% (345,858)",
+    "<=15 min: 85% (587,958) and <=5 min: 50% (345,858)"
+   ],
+   "answer": 1,
+   "explanation": "Slide 22: Before/After panels show <=15 min with 90% (619,428/691,716) and <=5 min with 85% (526,399/691,716).",
+   "id": "infrastructure-038",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the four-step 'One-Click' Notes approach on slide 23, in order?",
+   "options": [
+    "Unified structure -> tailored LLM -> EMR integration -> staff validation",
+    "Tailored LLM -> staff validation -> unified structure -> EMR system integration",
+    "EMR integration -> unified structure -> staff validation -> tailored LLM",
+    "Staff validation -> tailored LLM -> EMR integration -> unified structure"
+   ],
+   "answer": 0,
+   "explanation": "Slide 23: Our approach: 'One-Click' Notes - unified structure -> tailored LLM -> EMR system integration -> clinical staff validation.",
+   "star": true,
+   "id": "infrastructure-039",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 23 cites MIT NANDA's 'Generative AI Divide: State of Business AI 2025'. What success factor of the 5% of successful projects does the lecturer highlight?",
+   "options": [
+    "AI is bought from the largest vendors",
+    "AI runs only on in-house GPU clusters",
+    "AI fully replaces clinical staff tasks",
+    "AI is integrated into daily workflows"
+   ],
+   "answer": 3,
+   "explanation": "Slide 23: '5% 成功因素 => AI integrates into daily workflows (2025)'.",
+   "id": "infrastructure-040",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the main purpose of the GenAI-assisted 'Nursing Q' chatbot (slide 24)?",
+   "options": [
+    "Automatic ICD-10 coding of nursing records for NHI claims",
+    "Onboarding support for young nurses from senior staff knowledge",
+    "Real-time sepsis alerts pushed to ICU nurses from bedside vital signs",
+    "Writing handover notes from vital signs and lab results"
+   ],
+   "answer": 1,
+   "explanation": "Slide 24: Gemini-2.0-flash natural-language Q&A from an institutional knowledge base of experienced staff, giving onboarding support to 'young nurses' (workflows, IT operations, care protocols, policies) via a tailored RAG layer; e.g. 'How can I reprint a blood test order?'.",
+   "id": "infrastructure-041",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "A clinical teacher wants the system to automatically generate teaching cases for students. Which TMU Research & Education tool on slide 25 fits?",
+   "options": [
+    "Research hub (NLP-找數據)",
+    "Research Q (解析&文獻探勘)",
+    "Case Q (自動化個案生成)",
+    "Nursing Q (新進護理師問答)"
+   ],
+   "answer": 2,
+   "explanation": "Slide 25: Research hub = NLP to find data; Research Q = parsing and literature mining; Case Q = automated case generation (slide 18 also lists 教學個案準備).",
+   "id": "infrastructure-042",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What does GenoCare Q (slide 26) do?",
+   "options": [
+    "Tracks pathology specimens with t1-t6 timestamps from CPOE to review",
+    "Checks each CPOE order against NHI payment rules and blocks it",
+    "Scores ICU patients' sepsis risk from routine vital signs and labs",
+    "Uses an LLM to merge genetic reports and EMRs into one report"
+   ],
+   "answer": 3,
+   "explanation": "Slide 26: GenoCare Q - genetic testing report + patient EMRs -> LLM -> integrated patient report (genomic-clinical-recommendation) and CPOE with personalised CDSS. Close-loop t1-t6 tracking belongs to the digital pathology AI system.",
+   "id": "infrastructure-043",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "In the GPU-assisted One-Day Report pipeline (slide 27, e.g. breast ultrasound), which models were used for classification and segmentation?",
+   "options": [
+    "ResNet-18 (CNN) and MONAI U-Net",
+    "U-Net and ResNet-50 (CNN)",
+    "Vision Transformer and YOLO",
+    "MONAI U-Net and Gemini 1.5 Pro"
+   ],
+   "answer": 0,
+   "explanation": "Slide 27: I. ResNet-18 (CNN) classification (PyTorch), II. MONAI U-Net segmentation, III. report generation by GenAI.",
+   "id": "infrastructure-044",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which performance figures are reported on slide 27 for the image AI pipeline?",
+   "options": [
+    "Accuracy 96.6% (155/188); sensitivity 82.6%, specificity 90.8%",
+    "Accuracy 82.6% (155/188); sensitivity 90.8%, specificity 98.7%",
+    "Accuracy 90.8% (188/207); sensitivity 98.7% (585/593), specificity 82.6%",
+    "Accuracy 98.7% (585/593); sensitivity 96.6%, specificity 90.8%"
+   ],
+   "answer": 1,
+   "explanation": "Slide 27: classification accuracy (正確率) 82.6% (155/188); case finding sensitivity 90.8 (188/207), specificity 98.7 (585/593), overall accuracy 96.6 ((585+188)/800).",
+   "star": true,
+   "id": "infrastructure-045",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What does the TED ICU system (slide 28) predict, and what principle about its use did the lecturer stress?",
+   "options": [
+    "Bed demand; it assigns ICU beds without clinician review",
+    "Mortality; its output alone decides when to withdraw treatment",
+    "Sepsis risk; it supports, not replaces, clinician judgement",
+    "Acute kidney injury; it orders dialysis on its own"
+   ],
+   "answer": 2,
+   "explanation": "Slide 28 + notes: TED ICU uses an explainable, high-performance ML sepsis prediction model for early real-time risk warnings, faster decisions and shorter ICU stay; AI does not replace physicians' judgement.",
+   "star": true,
+   "id": "infrastructure-046",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is NOT one of the input variables (eigenvalues) shown for the TED ICU sepsis model?",
+   "options": [
+    "Creatinine",
+    "SpO2",
+    "Platelet count (PLT)",
+    "Serum lactate"
+   ],
+   "answer": 3,
+   "explanation": "Slide 28: inputs = age, SBP, DBP, MP, BT, SpO2, WBC, GCS, PLT, T-Bil, creatinine. Lactate is not listed.",
+   "id": "infrastructure-047",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the purpose of the NHI Rule Check system (slide 29)?",
+   "options": [
+    "Compare orders with an NHI rule base and block violations in CPOE",
+    "Let patients view their NHI claims history on a mobile app",
+    "Predict which hospitals will exceed their annual NHI budget",
+    "Send monthly claims from the HIS to the NHIA"
+   ],
+   "answer": 0,
+   "explanation": "Slide 29: build an NHI database (knowledge base) with customised rules/variables (age, sex, department, diagnosis...), automated code comparison and CPOE system block, to reduce maintenance effort.",
+   "star": true,
+   "id": "infrastructure-048",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "The lecturer's key message was that digital transformation in healthcare is not mainly about technology. Which of the following was NOT one of the four factors he named?",
+   "options": [
+    "High-quality data",
+    "Newest hardware",
+    "System integration",
+    "Clinical understanding"
+   ],
+   "answer": 1,
+   "explanation": "Notes (key message): success depends on deep clinical understanding, high-quality data, robust system integration, and governance & collaboration.",
+   "star": true,
+   "id": "infrastructure-049",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the class notes, what does MESH (Medical Engine for Smart History) do?",
+   "options": [
+    "Draws a family tree that marks relatives with chronic disease",
+    "Exchanges records between hospitals via EEC gateways",
+    "Generates teaching cases from de-identified patient data",
+    "Sorts and summarises past history by each specialty's needs"
+   ],
+   "answer": 3,
+   "explanation": "Notes: MESH organises and summarises history (labs, reports, images) by specialty - e.g. internists see HbA1c quickly, surgeons see imaging, biomarkers and medications - into one structured summary page. The family tree is the Family Health Atlas.",
+   "id": "infrastructure-050",
+   "lecture": "infrastructure"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 4, the 'Informatics' half of the word bioinformatics refers to:",
+   "options": [
+    "Technologies for information management",
+    "Statistical methods for clinical trials",
+    "Laboratory instruments for DNA sequencing",
+    "Hospital systems for patient billing and admissions"
+   ],
+   "answer": 0,
+   "explanation": "Slide 4: Bioinformatics = 'Bio' (biological) + 'Informatics' (technologies for information management).",
+   "star": true,
+   "id": "bioinformatics-001",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In the biomedical informatics spectrum (slide 5), bioinformatics corresponds to which level of study?",
+   "options": [
+    "Individual patients in clinical care settings",
+    "Tissues and organs",
+    "Molecular and cellular processes",
+    "Populations and society"
+   ],
+   "answer": 2,
+   "explanation": "Slide 5: Bioinformatics sits at the 'Molecular and Cellular Processes' end; imaging informatics = tissues and organs; clinical informatics = individuals; public health informatics = populations and society.",
+   "id": "bioinformatics-002",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which term–definition pairing matches slide 6?",
+   "options": [
+    "Chromosome – the complete set of all the genes in an organism",
+    "Genome – DNA that is tightly wound into a compact structure",
+    "Gene – a small section of DNA that codes for a particular trait",
+    "Nucleus – the very material that makes up genes and chromosomes"
+   ],
+   "answer": 2,
+   "explanation": "Slide 6: a GENOME is a complete set of genes; a CHROMOSOME is tightly wound DNA; the NUCLEUS is where DNA is stored in eukaryotic cells; a GENE is a small section of DNA coding for a trait (e.g., freckles).",
+   "id": "bioinformatics-003",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "On slide 7, the step that converts an mRNA sequence (e.g., UCA GAG GUG...) into a peptide chain (Ser-Glu-Val...) is called:",
+   "options": [
+    "Hybridization",
+    "Replication",
+    "Translation",
+    "Transcription"
+   ],
+   "answer": 2,
+   "explanation": "Slide 7: DNA → (transcription) → mRNA → (translation) → peptide chain/protein.",
+   "id": "bioinformatics-004",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 8 names two main developments that created opportunities for information technology in biology. Which is one of them?",
+   "options": [
+    "Nationwide adoption of electronic health records in hospitals",
+    "A sharp fall in the cost of running randomized clinical trials",
+    "Growing computing power for information storage and analysis",
+    "Legislation requiring all genomic data to be shared openly"
+   ],
+   "answer": 2,
+   "explanation": "Slide 8: 1st = progress in understanding how biological molecules are built and function (Sanger methods/Human Genome Project, NGS); 2nd = parallel increase in the availability of computing power for information storage, retrieval, and analysis.",
+   "star": true,
+   "id": "bioinformatics-005",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 9 (data from 2022), roughly how many sequences does GenBank contain?",
+   "options": [
+    "More than 500 million",
+    "More than 35 million",
+    "More than 200,000",
+    "More than 2,000 million"
+   ],
+   "answer": 0,
+   "explanation": "Slide 9: GenBank >500 million sequences; PubMed >35 million citations; PDB >200,000 structures; GEO >5,000,000 arrayed samples (2022).",
+   "id": "bioinformatics-006",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which database–content pairing is correct according to slide 9?",
+   "options": [
+    "PDB – over 500 million nucleotide sequences",
+    "GEO – over 200,000 three-dimensional structures",
+    "GenBank – over 5,000,000 arrayed samples",
+    "PubMed – over 35 million literature citations"
+   ],
+   "answer": 3,
+   "explanation": "Slide 9: PubMed >35 million citations; GenBank >500 million sequences; PDB 3D data for >200,000 protein sequences; GEO >5,000,000 arrayed samples.",
+   "id": "bioinformatics-007",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 10 says the massive volume of new biological information continues to do several things. Which is NOT one of them?",
+   "options": [
+    "Threaten to overwhelm current data analysis capabilities",
+    "Reduce the computational burden of biological research",
+    "Create significant challenges for computational processing",
+    "Revolutionize our understanding of human biology"
+   ],
+   "answer": 1,
+   "explanation": "Slide 10: the data volume revolutionizes understanding of human biology, creates challenges for computational processing, and threatens to overwhelm data analysis capabilities — so bioinformatics is becoming critical for 21st-century medicine.",
+   "id": "bioinformatics-008",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "On slide 11, biomarkers that give 'prognostic' information tell patients about:",
+   "options": [
+    "The pharmacological activity of a drug",
+    "Their future risk of developing cancer",
+    "The rapid identification of a disease",
+    "The probable outcome of a disease"
+   ],
+   "answer": 3,
+   "explanation": "Slide 11: biomarkers support diagnosis (identification), prognosis (probable outcome of a disease), risk prediction, targeted therapy (personalized medicine) and drug design/discovery.",
+   "id": "bioinformatics-009",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "An oncologist chooses a targeted drug because a patient's tumour carries a specific biomarker. Slide 11 labels this benefit as:",
+   "options": [
+    "Disease risk prediction",
+    "Personalized medicine",
+    "Prognostic information",
+    "Rapid diagnosis"
+   ],
+   "answer": 1,
+   "explanation": "Slide 11: 'For selection of targeted therapies based on individual responses: personalized medicine.'",
+   "id": "bioinformatics-010",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 13 associates ab initio gene identification with which approach?",
+   "options": [
+    "Generalized Hidden Markov Models (e.g., GeneScan)",
+    "Dynamic programming (Needleman & Wunsch)",
+    "K-means clustering of microarray expression profiles",
+    "Minimal RMSD superposition (MinRMS)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 13 (Computations in bioinformatics): Ab initio gene identification — Generalized Hidden Markov Model — GeneScan, etc.",
+   "id": "bioinformatics-011",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 14, the GOAL of sequence alignment is to:",
+   "options": [
+    "Map metabolites onto a reference pathway diagram",
+    "Measure how strongly a gene is expressed in a tissue",
+    "Determine the evolutionary relationship between two sequences",
+    "Predict the three-dimensional coordinates of every protein atom"
+   ],
+   "answer": 2,
+   "explanation": "Slide 14 Goal: sequence comparison to determine evolutionary relationship between the similarity of 2 sequences, to classify protein families and find orthologues that help identify protein functions.",
+   "star": true,
+   "id": "bioinformatics-012",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 14 states the PROBLEM in sequence alignment is that solving correct biological alignments requires:",
+   "options": [
+    "Knowledge about molecule evolution that we typically lack",
+    "Computing power that is not yet available to most labs",
+    "Crystals of the protein, which are often very hard to grow",
+    "Labelled training data for every protein family"
+   ],
+   "answer": 0,
+   "explanation": "Slide 14 Problem: solving correct biological alignments requires knowledge about molecule evolution that we typically do not have. Solution: well-established algorithms for the mathematically optimal alignment.",
+   "id": "bioinformatics-013",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "The well-established algorithms for optimal pairwise alignment (slide 14) require which inputs?",
+   "options": [
+    "Expression profiles and class labels",
+    "Sequences and a scoring system",
+    "3D structures and a reference genome",
+    "Pathway maps and drug labels"
+   ],
+   "answer": 1,
+   "explanation": "Slide 14 Solution: algorithms for finding the mathematically optimal alignment of two sequences; these require sequences and scoring system.",
+   "star": true,
+   "id": "bioinformatics-014",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In the 'Attack of the -logues' diagram (slide 15), species1:ftA and species2:ftA, which diverged through a speciation event, are:",
+   "options": [
+    "Orthologues",
+    "Pseudogenes",
+    "Out-paralogues",
+    "In-paralogues"
+   ],
+   "answer": 0,
+   "explanation": "Slide 15: genes separated by speciation (species1:ftA vs species2:ftA) are orthologues; copies created by duplication within a species (ftA vs ftA′) are in-paralogues.",
+   "id": "bioinformatics-015",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which pairing of alignment type and algorithm is correct (slide 16)?",
+   "options": [
+    "Local – Smith & Waterman (1981)",
+    "Global – Altschul et al. (1990)",
+    "Global – Smith & Waterman (1981)",
+    "Local – Needleman & Wunsch (1970)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 16: Dynamic programming → Global alignment (Needleman & Wunsch, 1970) and Local alignment (Smith & Waterman, 1981).",
+   "star": true,
+   "id": "bioinformatics-016",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Both the global and local pairwise alignment algorithms on slides 16 and 20 are based on:",
+   "options": [
+    "Hierarchical clustering",
+    "Supervised classification",
+    "Hidden Markov models",
+    "Dynamic programming"
+   ],
+   "answer": 3,
+   "explanation": "Slides 16 & 20: the algorithms for determining optimal sequence alignments are based on dynamic programming.",
+   "star": true,
+   "id": "bioinformatics-017",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about LOCAL alignment is correct according to slide 18?",
+   "options": [
+    "It suits only sequences of about equal length",
+    "It must contain all letters of both sequences",
+    "Any two sequences can be locally aligned",
+    "It always aligns sequences from end to end"
+   ],
+   "answer": 2,
+   "explanation": "Slide 18: local alignment aligns a substring of the query to a substring of the target; any 2 sequences can be locally aligned. Global alignment contains all letters, aligns end to end, and suits sequences of similar length.",
+   "star": true,
+   "id": "bioinformatics-018",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "A researcher wants to find a conserved motif shared by two distantly related proteins. Per slide 19, the best choice is:",
+   "options": [
+    "Hierarchical clustering of the two proteins",
+    "Local alignment, e.g., BLAST",
+    "Gene expression microarray comparison",
+    "Global alignment, e.g., FastA"
+   ],
+   "answer": 1,
+   "explanation": "Slide 19: local alignment suits more divergent/distantly related sequences and finding conserved patterns, domains or motifs (e.g., BLAST, still popular).",
+   "id": "bioinformatics-019",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 19, what is the lasting legacy of FastA, which is 'no more used'?",
+   "options": [
+    "The scoring matrix used inside every BLAST run",
+    "The flat-file record format used by GenBank",
+    "The dendrogram display used for hierarchical clustering",
+    "The FastA format, now ubiquitous in bioinformatics"
+   ],
+   "answer": 3,
+   "explanation": "Slide 19: FastA — no more used; its legacy is the FastA format, which is now ubiquitous in bioinformatics. BLAST is still popular.",
+   "id": "bioinformatics-020",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In the alignment scoring system (slide 20), a 'partial match' refers to amino acids that:",
+   "options": [
+    "Fall below the score threshold set by BLAST",
+    "Mark a place where one sequence had a deletion or insertion",
+    "Are not mutated and therefore align perfectly",
+    "Are mutated but keep overall biophysical properties"
+   ],
+   "answer": 3,
+   "explanation": "Slide 20: exact matches = not mutated, align perfectly; partial matches = mutated but preserved overall biophysical properties; gaps = deletion or insertion.",
+   "star": true,
+   "id": "bioinformatics-021",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the principle of the Smith-Waterman matrix (slide 21)?",
+   "options": [
+    "Repeatedly join the two closest sequences to build a guide tree",
+    "Scan a database for short words, then extend the hits",
+    "Superimpose two structures and minimize their RMSD",
+    "Build a similarity matrix, then find the highest-scoring path"
+   ],
+   "answer": 3,
+   "explanation": "Slide 21: Smith-Waterman — first described local alignment algorithm using dynamic programming; calculate a similarity matrix between 2 sequences, then find the optimal path that maximizes the similarity score.",
+   "star": true,
+   "id": "bioinformatics-022",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In the worked local-alignment example (slides 23–24: AAG vs GAAGGC, match = +2, gap penalty d = −5), what is the highest score in the matrix?",
+   "options": [
+    "6",
+    "10",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Slide 24: the traceback path goes 2 → 4 → 6 (A-A, A-A, G-G), giving the optimal local alignment -AAG-- / GAAGGC with maximum score 6.",
+   "id": "bioinformatics-023",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT a property of BLAST listed on slide 25?",
+   "options": [
+    "It is a very fast algorithm",
+    "It can search extremely large databases",
+    "It is sufficiently sensitive and selective for most purposes",
+    "It needs careful parameter tuning for each search"
+   ],
+   "answer": 3,
+   "explanation": "Slide 25: BLAST is very fast, can search extremely large databases, is sufficiently sensitive and selective for most purposes, and robust — the default parameters can usually be used.",
+   "star": true,
+   "id": "bioinformatics-024",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "BLAST (Basic Local Alignment Search Tool) was published by Altschul et al. in which year (slide 25)?",
+   "options": [
+    "1995",
+    "1990",
+    "1970",
+    "1981"
+   ],
+   "answer": 1,
+   "explanation": "Slide 25: Altschul et al., Basic local alignment search tool, J. Mol. Biol. 1990. (1970 = Needleman & Wunsch; 1981 = Smith & Waterman; 1995 = KEGG.)",
+   "id": "bioinformatics-025",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In the BLAST algorithm (slide 26), what is the FINAL step?",
+   "options": [
+    "Evaluate the significance of each remaining match",
+    "Scan the database for matches of the words",
+    "Extend the matches and filter by a score threshold",
+    "Perform Smith-Waterman to get an alignment"
+   ],
+   "answer": 3,
+   "explanation": "Slide 26: 1) list all words; 2) augment with similar words; 3) scan database; 4) extend and filter by score threshold; 5) evaluate significance; 6) perform Smith-Waterman to get an alignment.",
+   "star": true,
+   "id": "bioinformatics-026",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "You have a nucleotide query and want to search a PROTEIN database using its conceptual protein translations. Which BLAST program fits (slide 27)?",
+   "options": [
+    "blastn",
+    "blastp",
+    "blastx",
+    "tblastn"
+   ],
+   "answer": 2,
+   "explanation": "Slide 27: blastn = nucleotide vs nucleic acids; blastp = protein vs proteins; blastx = translated nucleotide query vs proteins; tblastn = protein query vs translated nucleotide database; tblastx = translated vs translated.",
+   "id": "bioinformatics-027",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about GenBank (slide 29) is correct?",
+   "options": [
+    "It was formed by Kanehisa Laboratories in 1995",
+    "It stores small molecules of fewer than 100 atoms",
+    "It is usually the first stop for a scientist",
+    "It is a curated database of pathway maps"
+   ],
+   "answer": 2,
+   "explanation": "Slide 29: GenBank by NCBI — one of the largest gene databases, formed since 1982, directly linked to the Human Genome Sequencing project, can be searched efficiently and is usually the first stop for a scientist.",
+   "id": "bioinformatics-028",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "A researcher wants to look up known SNPs and mutations around a gene on the human genome, with comparative maps to other organisms. Which resource fits slide 31?",
+   "options": [
+    "KEGG pathway maps",
+    "UCSC Genome Browser",
+    "Gene Expression Omnibus",
+    "Cambridge Structural Database"
+   ],
+   "answer": 1,
+   "explanation": "Slide 31: UCSC Genome Browser — search specific sequences in the UCSC version of the human genome; annotations include known variations (mutations and SNPs), genes, comparative maps with other organisms.",
+   "id": "bioinformatics-029",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Why are 3D structure models described as 'incredibly valuable resources' (slide 33)?",
+   "options": [
+    "Structures are cheaper to obtain than DNA sequences",
+    "Structures remove the need for experimental validation",
+    "Structure often yields detailed insight into biological function",
+    "Structures can now be predicted reliably for every known protein"
+   ],
+   "answer": 2,
+   "explanation": "Slide 33: an understanding of structure often yields detailed insights about biological function; physical interactions between molecules determine what happens in a cell; physical properties of therapeutic agents are key to how they interact with targets.",
+   "id": "bioinformatics-030",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "How does slide 34 compare sequence data with 3D structure data?",
+   "options": [
+    "Both data types are equally cheap and easy to obtain",
+    "Structures can now be experimentally solved for all macromolecules",
+    "Sequence data is now harder to store than structure data",
+    "Structure data is much more difficult and expensive to obtain"
+   ],
+   "answer": 3,
+   "explanation": "Slide 34: sequence information is becoming inexpensive and easy to store, whereas 3D structure information is much more difficult and expensive to obtain; not all 3D structures can be solved.",
+   "star": true,
+   "id": "bioinformatics-031",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the correct order of the X-ray crystallography workflow shown on slide 35?",
+   "options": [
+    "Crystal → diffraction pattern → electron density map → protein model",
+    "Solution sample → radio-frequency signal → NMR spectrum → protein model",
+    "Crystal → electron density map → diffraction pattern → protein model",
+    "Diffraction pattern → crystal → protein model → electron density map"
+   ],
+   "answer": 0,
+   "explanation": "Slide 35: X-ray crystallography — crystalline atoms diffract incident X-rays; the figure shows crystal → diffraction pattern → electron density map → protein model.",
+   "id": "bioinformatics-032",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which structural-biology technique is also routinely used in medical imaging, as in MRI (slide 36)?",
+   "options": [
+    "Nuclear magnetic resonance (NMR)",
+    "DNA microarray",
+    "Single-crystal X-ray crystallography",
+    "Structural alignment"
+   ],
+   "answer": 0,
+   "explanation": "Slide 36: NMR — solution NMR determines structures of molecules; solid-state NMR characterizes organic, inorganic and hybrid materials; NMR is routinely used in magnetic resonance imaging (MRI).",
+   "id": "bioinformatics-033",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is a DISADVANTAGE of NMR compared with X-ray crystallography (slide 37)?",
+   "options": [
+    "Limited maximum molecular weight (about 60 kD)",
+    "Crystals of the protein are needed",
+    "Artefacts can arise from the crystallization step",
+    "The structure is only a static average"
+   ],
+   "answer": 0,
+   "explanation": "Slide 37: NMR disadvantages — highly concentrated solution (≥1 mM), isotope substitution (13C, 15N), limited maximum weight (~60 kD). Crystals needed, crystallization artefacts and static average are X-ray disadvantages.",
+   "id": "bioinformatics-034",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "A team wants to study the dynamic conformations of a small protein in solution without growing crystals. Per slide 37, which method suits this?",
+   "options": [
+    "MinRMS structural alignment",
+    "BLAST homology search",
+    "X-ray crystallography",
+    "NMR spectroscopy"
+   ],
+   "answer": 3,
+   "explanation": "Slide 37: NMR advantages — no crystals needed, conformation of protein in solution, dynamic aspects (conformation ensemble view). X-ray advantages — high resolution (up to 0.5 Å), no protein mass limit.",
+   "id": "bioinformatics-035",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 38, a reliable structural model can be built by analogy when two proteins share what level of sequence identity (and one structure is known)?",
+   "options": [
+    "Exactly 25–40%",
+    "More than 40%",
+    "More than 90% only",
+    "Less than 25%"
+   ],
+   "answer": 1,
+   "explanation": "Slide 38: >40% sequence identity with one known structure → reliable model by analogy; when similarity is <25%, performance is much less reliable.",
+   "star": true,
+   "id": "bioinformatics-036",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT one of the three key questions for structural biology within bioinformatics (slides 39–41)?",
+   "options": [
+    "How can we extend limited structural data using sequences?",
+    "How can we sequence a whole genome more cheaply?",
+    "How should structures be grouped for classification?",
+    "How can we analyze structures to learn their function?"
+   ],
+   "answer": 1,
+   "explanation": "Slides 39–41: (1) analyze structures to learn associated function; (2) extend limited structural data using sequence databases of related proteins; (3) group structures for classification.",
+   "star": true,
+   "id": "bioinformatics-037",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which resource classifies proteins based on shape and function (slide 41)?",
+   "options": [
+    "Comparative map tracks of the UCSC Genome Browser",
+    "KEGG BRITE hierarchies",
+    "SCOP (Structural Classification of Proteins)",
+    "GEO Profiles"
+   ],
+   "answer": 2,
+   "explanation": "Slide 41: one interesting resource is the Structural Classification of Proteins (SCOP), which classifies proteins based on shape and function; choices range from purely functional to purely structural criteria.",
+   "id": "bioinformatics-038",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Structural alignment (slide 42) is used mainly to:",
+   "options": [
+    "Judge whether two structures share common ancestry",
+    "Translate mRNA codons into amino acids",
+    "Assign drugs to disease pathway maps",
+    "Count how many sequencing reads map to each gene in a sample"
+   ],
+   "answer": 0,
+   "explanation": "Slide 42: structural alignment computationally analyzes similarities and differences between 2 structures, determines whether they share a common ancestry, and shows how their functions were refined during evolution.",
+   "id": "bioinformatics-039",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about MinRMS is correct (slide 43)?",
+   "options": [
+    "It yields a family of alignments with different residue match counts",
+    "It aligns two DNA sequences using a hidden Markov model",
+    "It clusters genes into k groups based on their expression profiles over time",
+    "It is a database of small molecules under 100 atoms"
+   ],
+   "answer": 0,
+   "explanation": "Slide 43: MinRMS finds minimal RMSD alignments of 2 protein structures; it generates a family of alignments, each with a different number of residue matches, useful for local regions of similarity in multi-domain proteins.",
+   "id": "bioinformatics-040",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In MinRMS (slide 44), what is used as the overall score for an alignment?",
+   "options": [
+    "The E-value of the best database hit",
+    "The number of exact amino acid matches",
+    "The height of the node where the dendrogram joins",
+    "The minimum average RMSD for all matched atoms"
+   ],
+   "answer": 3,
+   "explanation": "Slide 44: residues are aligned if their C-alpha carbons are less than a threshold apart; the minimum average RMSD for all matched atoms is the overall score. Steps: limits superpositions → determines potential matched superpositions → evaluates alignment.",
+   "id": "bioinformatics-041",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Compared with experimental methods, computational methods for assigning structure-based function (slide 45) are:",
+   "options": [
+    "Fully certain about precise functional details",
+    "More expensive, but publishable in a journal",
+    "More reliable, but more expensive to carry out in the laboratory",
+    "Cheaper, but not enough evidence to publish in a journal"
+   ],
+   "answer": 3,
+   "explanation": "Slide 45: Experimental — more reliable, more expensive, can be published. Computational — guess general function of 60–80% of genes, uncertain about precise details, cheaper, not enough evidence to be published.",
+   "star": true,
+   "id": "bioinformatics-042",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Computational structural-similarity methods can guess the general function of what share of all genes (slide 45)?",
+   "options": [
+    "10–20%",
+    "60–80%",
+    "Over 95%",
+    "25–40%"
+   ],
+   "answer": 1,
+   "explanation": "Slide 45: computational methods (structural similarity metrics and assignment of function by similarity to known molecules) can guess general function of 60–80% of all genes.",
+   "id": "bioinformatics-043",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "A chemist needs the 3D structure of a small drug-like compound of about 40 atoms. Which database fits (slide 47)?",
+   "options": [
+    "Protein Data Bank (PDB)",
+    "Cambridge Structural Database",
+    "GenBank",
+    "Gene Expression Omnibus (GEO) at NCBI"
+   ],
+   "answer": 1,
+   "explanation": "Slide 47: Cambridge Structural Database = small molecules, usually <100 atoms; PDB = macromolecules (lipid, protein, nucleic acid) and micro+macro combinations.",
+   "star": true,
+   "id": "bioinformatics-044",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Gene expression is defined on slide 49 as the process by which:",
+   "options": [
+    "Genes are permanently removed from a cell's genome",
+    "DNA is copied so that a cell can divide into two daughter cells",
+    "Two protein structures are superimposed and scored",
+    "Gene information is converted into a functional protein or RNA"
+   ],
+   "answer": 3,
+   "explanation": "Slide 49: gene expression is the process by which the information stored within a gene is converted into a functional gene product such as protein or RNA.",
+   "star": true,
+   "id": "bioinformatics-045",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "All your cells contain the same DNA, yet a muscle cell differs from a nerve cell. Slide 50 explains this by:",
+   "options": [
+    "Each cell type carrying its own different genome and set of DNA",
+    "Proteins being made without any mRNA step",
+    "Gene regulation – different genes are turned on in each cell",
+    "Mutations that occur only in muscle cells"
+   ],
+   "answer": 2,
+   "explanation": "Slide 50: only a fraction of genes are expressed (turned on) in each cell; the rest are repressed. The process of turning genes on and off is gene regulation.",
+   "star": true,
+   "id": "bioinformatics-046",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which feature belongs to the cDNA microarray rather than the oligonucleotide microarray (slide 53)?",
+   "options": [
+    "One sample on one chip",
+    "Chemically synthesized probes of equal length and density",
+    "Two samples on one chip with competitive hybridization",
+    "Absolute data comparable across arrays"
+   ],
+   "answer": 2,
+   "explanation": "Slide 53: oligo array — chemical synthetic probes of equal length/density, one sample per chip, absolute and cross-comparable data. cDNA array — PCR-made probes of uneven length, two samples per chip (red/green), competitive hybridization, ratio data not easily comparable.",
+   "id": "bioinformatics-047",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the GOAL of applying machine learning to gene expression data (slide 55)?",
+   "options": [
+    "Find genes expressed similarly, as they are often functionally linked",
+    "Determine the 3D structure of each expressed protein from its sequence",
+    "Store raw microarray images for free public download",
+    "Identify which reads come from orthologues versus paralogues"
+   ],
+   "answer": 0,
+   "explanation": "Slide 55: Background — differential expression under conditions/time points is the focus. Goal — determine which genes are expressed similarly; genes with similar profiles are often functionally associated. Methods — supervised and unsupervised.",
+   "star": true,
+   "id": "bioinformatics-048",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Using gene expression data to predict a patient's age as a continuous number is an example of (slide 56):",
+   "options": [
+    "Classification",
+    "Regression",
+    "Hierarchical clustering",
+    "K-means clustering"
+   ],
+   "answer": 1,
+   "explanation": "Slide 56: supervised methods require preconceived knowledge; classification predicts discrete values (male/female, disease/non-disease), regression predicts continuous values (price, salary, age).",
+   "star": true,
+   "id": "bioinformatics-049",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Unsupervised learning (slide 57) is best described as:",
+   "options": [
+    "Aligning two sequences with a gap penalty and scoring matrix",
+    "Finding hidden patterns in unlabeled data without human input",
+    "Predicting known disease labels from a labelled training data set",
+    "Fitting a line to predict continuous values such as salary"
+   ],
+   "answer": 1,
+   "explanation": "Slide 57: unsupervised learning analyzes and clusters unlabeled data sets, discovering hidden patterns without the need for human intervention; methods are hierarchical and K-means clustering.",
+   "id": "bioinformatics-050",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Hierarchical clustering of genes (slide 58) is described as:",
+   "options": [
+    "Agglomerative (bottom-up), joining close neighbours into a dendrogram",
+    "Divisive (top-down), repeatedly splitting all genes into k random groups",
+    "Supervised, using disease labels to train a classifier",
+    "Iterative, moving k centroids until they converge"
+   ],
+   "answer": 0,
+   "explanation": "Slide 58: hierarchical clustering builds a dendrogram based on expression profiles; agglomerative (bottom-up): connect closest profiles → build an average profile of the joined profiles → join close neighbours → repeat until the tree is built.",
+   "star": true,
+   "id": "bioinformatics-051",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is a drawback of K-means clustering listed on slide 59?",
+   "options": [
+    "It always produces a full dendrogram covering every gene",
+    "Different initial conditions can give different results",
+    "It needs labelled training data for each gene",
+    "It can only be applied to protein structures"
+   ],
+   "answer": 1,
+   "explanation": "Slide 59: K-means drawbacks — (1) we need to choose k; (2) different initial conditions can give different results. Result: k groups of genes that are regulated similarly.",
+   "star": true,
+   "id": "bioinformatics-052",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which description of GEO matches slide 61?",
+   "options": [
+    "A curated database of 3D coordinates for biological macromolecules",
+    "A browser for the UCSC version of the human genome with SNP tracks",
+    "A Kanehisa Laboratories knowledge base of pathway maps, modules and drug labels",
+    "NCBI-supported public repository freely sharing high-throughput genomic data"
+   ],
+   "answer": 3,
+   "explanation": "Slide 61: GEO is an international public repository supported by NCBI that archives and freely distributes microarray, NGS and other high-throughput functional genomic data, with tools (GEO DataSets, GEO Profiles) to query and download.",
+   "star": true,
+   "id": "bioinformatics-053",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 64, why is analysis of biological pathways becoming important for human disease?",
+   "options": [
+    "Comparing healthy vs diseased pathways reveals a disorder's roots",
+    "Pathways allow 3D structures to be solved without crystals",
+    "Pathway maps replace the need for any sequence or expression data",
+    "Pathway analysis is the cheapest way to sequence a genome"
+   ],
+   "answer": 0,
+   "explanation": "Slide 64: Human diseases — compare pathways in a healthy person to the same pathways in a diseased person to discover the roots of the disorder; Health improvement — develop new and more effective drugs.",
+   "id": "bioinformatics-054",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about KEGG matches slide 65?",
+   "options": [
+    "Developed by Kanehisa Laboratories since 1995",
+    "Developed at Cambridge to store small molecules",
+    "Hosted at UC Santa Cruz as a genome browser",
+    "Supported by NCBI and formed since 1982"
+   ],
+   "answer": 0,
+   "explanation": "Slide 65: KEGG (Kyoto Encyclopedia of Genes and Genomes) has been developed by Kanehisa Laboratories since 1995; a reference knowledge base for integrating and interpreting large-scale molecular data sets.",
+   "star": true,
+   "id": "bioinformatics-055",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In KEGG (slide 66), pathway maps, pathway modules and reaction modules belong to which category?",
+   "options": [
+    "Chemical information",
+    "Systems information",
+    "Genomic information",
+    "Health information"
+   ],
+   "answer": 1,
+   "explanation": "Slide 66: Systems information = pathway maps, pathway modules, reaction modules; Genomic = organisms (807 eukaryotes, 7267 bacteria, 400 archaea, viruses); Health = disease-related network elements; Chemical = metabolites and other chemicals.",
+   "id": "bioinformatics-056",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In KEGG, the Chemical information category is collectively called ____, and the Health information category integrated with drug labels is called ____ (slide 67).",
+   "options": [
+    "KEGG COMPOUND; KEGG DISEASE",
+    "KEGG GENES; KEGG DRUG",
+    "KEGG LIGAND; KEGG MEDICUS",
+    "KEGG MEDICUS; KEGG LIGAND"
+   ],
+   "answer": 2,
+   "explanation": "Slide 67: the Chemical information category is collectively called KEGG LIGAND; the Health information category integrated with drug labels is called KEGG MEDICUS.",
+   "id": "bioinformatics-057",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "In the summary table (slide 71), which data type is described as the 'ultimate integrated map'?",
+   "options": [
+    "Sequence (genomics)",
+    "Gene expression (transcriptomics)",
+    "Structure (proteomics)",
+    "Biological pathway"
+   ],
+   "answer": 3,
+   "explanation": "Slide 71: significance — sequence = 'the secret code'; structure = 'implies function'; gene expression = transcriptomics (differentiation); biological pathway = 'ultimate integrated map'.",
+   "star": true,
+   "id": "bioinformatics-058",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the summary table (slide 71), PyMol, VMD, DeepView and RasMol are visualization tools for which data type?",
+   "options": [
+    "Biological pathway",
+    "Structure (proteomics)",
+    "Gene expression (transcriptomics)",
+    "Sequence (genomics)"
+   ],
+   "answer": 1,
+   "explanation": "Slide 71: structure algorithms — visualization: PyMol, VMD, DeepView, RasMol; prediction: IntFOLD, RaptorX, minRMS.",
+   "id": "bioinformatics-059",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which set of databases does slide 71 list for gene expression (transcriptomics) data?",
+   "options": [
+    "GenBank (or ENA), genome browser",
+    "PDB, Cambridge Structural Database",
+    "GEO, ArrayExpress, TCGA, dbGaP",
+    "KEGG, BioCarta, Reactome"
+   ],
+   "answer": 2,
+   "explanation": "Slide 71: databases — sequence: GenBank (or ENA), genome browser; structure: PDB, Cambridge structural database; gene expression: GEO, arrayExpress, TCGA, dbGaP; pathway: KEGG, BioCarta, Reactome.",
+   "id": "bioinformatics-060",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which algorithms does slide 71 associate with biological pathway data?",
+   "options": [
+    "IntFOLD, RaptorX and minRMS prediction",
+    "Shortest pathway calculation, network analysis, graph theory",
+    "Global and local alignment algorithms such as BLAST and FastA",
+    "Hierarchical clustering and K-means"
+   ],
+   "answer": 1,
+   "explanation": "Slide 71: pathway algorithms — shortest pathway calculation, network analysis, graph theory. Alignment = sequence; clustering = expression; IntFOLD/RaptorX/minRMS = structure.",
+   "id": "bioinformatics-061",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT one of the future challenges in bioinformatics listed on slide 73?",
+   "options": [
+    "Personalized genome sequences",
+    "Non-coding RNA",
+    "Sequencing the first human genome",
+    "Linkage between molecules, genes and proteins"
+   ],
+   "answer": 2,
+   "explanation": "Slide 73: challenges ahead — non-coding RNA, epigenetics, personalized genome sequences, linkage between molecules/genes/proteins (metabolism), computing power (AI). The completion of the first human genome sequence is 'only the beginning'.",
+   "star": true,
+   "id": "bioinformatics-062",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the 'Vision: The Core of Precision Medicine' slide, which four data inputs converge on the individual patient?",
+   "options": [
+    "Genotype, deep clinical phenotypes, behavior/environment, multi-omics",
+    "Family history, imaging archives, pharmacy sales, wearable devices",
+    "Genotype, insurance claims, hospital billing codes, multi-omics",
+    "Deep clinical phenotypes, cost data, survey panels, proteomics only"
+   ],
+   "answer": 0,
+   "explanation": "Slide 3: Genotype (基因型), Deep Clinical Phenotypes (深度臨床表型), Behavior/Environment (行為/環境) and Multi-Omics (多體學) feed into the individual; precision medicine integrates an individual's data for more accurate, tailored healthcare.",
+   "star": true,
+   "id": "data_analysis-001",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "How does the lecture distinguish precision medicine from personalized medicine?",
+   "options": [
+    "They are synonyms; the slide uses both terms for the same population approach",
+    "Personalized targets subgroups with similar biology; precision plans for one individual",
+    "Precision targets subgroups with similar biology; personalized plans for one individual",
+    "Precision relies only on lifestyle data; personalized relies only on genomic sequencing"
+   ],
+   "answer": 2,
+   "explanation": "Slide 4: Precision medicine focus = identifying subgroups with similar biological features for tailored treatments (targeted therapy based on group characteristics); personalized medicine focus = designing a comprehensive treatment strategy for a single individual.",
+   "star": true,
+   "id": "data_analysis-002",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In TMU's precision medicine framework (北醫精準醫療面向), hospital HIS data/TMUCRD and NHI data/NHIRD supply which dimension?",
+   "options": [
+    "Microbiome and metagenomics",
+    "Behavior / environment data",
+    "Deep clinical phenotypes",
+    "Genotype and multi-omics data"
+   ],
+   "answer": 2,
+   "explanation": "Slide 5: Deep Clinical Phenotypes come from affiliated-hospital HIS data/TMUCRD and NHI data/NHIRD, handled by the Clinical Research Center; genotype comes from wet lab/NGS core; behavior/environment from project enrolment and public data.",
+   "id": "data_analysis-003",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "The All of Us slides criticise past genomic research. Nearly what share of participants in major genome-wide association studies were of European ancestry?",
+   "options": [
+    "About 90%",
+    "About 50%",
+    "About 30%",
+    "About 77%"
+   ],
+   "answer": 0,
+   "explanation": "Slide 7 ('The Limits of Our Past Knowledge'): nearly 90% of participants in major GWAS were of European ancestry, limiting applicability of findings to all populations.",
+   "id": "data_analysis-004",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "When was the U.S. Precision Medicine Initiative launched, of which All of Us is the central component?",
+   "options": [
+    "2003",
+    "2024",
+    "2013",
+    "2015"
+   ],
+   "answer": 3,
+   "explanation": "Slide 8 / Slide 15: The U.S. Precision Medicine Initiative was launched in 2015; All of Us is its core element.",
+   "star": true,
+   "id": "data_analysis-005",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which organization runs the All of Us Research Program, according to the slides?",
+   "options": [
+    "U.S. Food and Drug Administration (FDA)",
+    "U.S. Centers for Disease Control and Prevention (CDC)",
+    "World Health Organization (WHO)",
+    "U.S. National Institutes of Health (NIH)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 9: All of Us is a national longitudinal research initiative by the U.S. National Institutes of Health (NIH).",
+   "id": "data_analysis-006",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which pair of figures for All of Us enrolment is given on the slides?",
+   "options": [
+    "Over 250,000,000 enrolled; target 300,000,000+",
+    "Over 810,000 enrolled; target 1,000,000+",
+    "Over 245,000 enrolled; target 500,000+",
+    "Over 4,000,000 enrolled; target 10,000,000+"
+   ],
+   "answer": 1,
+   "explanation": "Slide 9: Over 810,000 participants enrolled; target 1,000,000+ participants (one million or more from across the U.S.).",
+   "id": "data_analysis-007",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "What percentage of All of Us participants come from groups historically underrepresented in biomedical research?",
+   "options": [
+    "50%",
+    "90%",
+    "77%",
+    "25%"
+   ],
+   "answer": 2,
+   "explanation": "Slide 10: 77% of participants are from groups historically underrepresented in biomedical research; approximately 50% are from underrepresented racial and ethnic groups.",
+   "star": true,
+   "id": "data_analysis-008",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the 'Comparative Advantage' section, what is the main shortcoming of the 1000 Genomes Project relative to All of Us?",
+   "options": [
+    "No genomic sequence data at all for its participants",
+    "Cohort concentrated mainly within the UK population",
+    "Less extensive corresponding health and lifestyle data",
+    "Recruitment limited to people of European ancestry"
+   ],
+   "answer": 2,
+   "explanation": "Slide 10: vs. 1000 Genomes Project - diverse, but focused primarily on genomic diversity with less extensive health and lifestyle data. (The UK-population concentration is the UK Biobank critique.)",
+   "id": "data_analysis-009",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the 2024 analysis of ~245,000 All of Us whole genomes, roughly how many newly discovered variants were in coding regions?",
+   "options": [
+    "More than 1 billion",
+    "About 3.9 million",
+    "About 275 million",
+    "About 3,724"
+   ],
+   "answer": 1,
+   "explanation": "Slide 11: >1 billion variants identified; >275 million previously unreported; ~3.9 million of the new variants were in coding regions; EHR linkage tied 3,724 variants to 117 diseases.",
+   "id": "data_analysis-010",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which data type is NOT listed among the All of Us 'multi-dimensional view of human health'?",
+   "options": [
+    "Insurance reimbursement claims",
+    "Physical measurements such as blood pressure",
+    "Survey responses on lifestyle and history",
+    "Wearable device records (e.g., Fitbit)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 12: Survey responses, physical measurements, genomic data (WGS and genotyping arrays), EHR (diagnoses, prescriptions, labs) and wearable device records. Claims data are not listed.",
+   "id": "data_analysis-011",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the All of Us Researcher Hub, which component is the secure, cloud-based environment for individual-level data analysis?",
+   "options": [
+    "Data Snapshots",
+    "Research Project Directory",
+    "Data Browser",
+    "Researcher Workbench"
+   ],
+   "answer": 3,
+   "explanation": "Slide 13: Registered Access = Researcher Workbench, the secure, cloud-based platform for individual-level analysis and collaboration. Data Browser/Snapshots are public exploration; Project Directory is public transparency.",
+   "star": true,
+   "id": "data_analysis-012",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which All of Us access tier requires additional approval and holds granular individual-level data such as genomics?",
+   "options": [
+    "Registered Tier",
+    "Open Research Tier",
+    "Controlled Tier",
+    "Public Tier"
+   ],
+   "answer": 2,
+   "explanation": "Slide 14: Controlled Tier - requires additional approval; more granular individual-level data (e.g., genomics) with higher re-identification risk.",
+   "star": true,
+   "id": "data_analysis-013",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "What characterises the All of Us Registered Tier?",
+   "options": [
+    "Only available to staff of the U.S. NIH itself",
+    "No login required; only aggregate data and summary statistics shown",
+    "Registration + training; de-identified individual-level data",
+    "Extra approval; granular genomic data, higher risk"
+   ],
+   "answer": 2,
+   "explanation": "Slide 14: Registered Tier requires user registration and training; contains de-identified, individual-level data with a low risk of re-identification.",
+   "id": "data_analysis-014",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "How is the All of Us Public Tier accessed, and what does it contain?",
+   "options": [
+    "Through the Researcher Workbench; individual-level EHR records",
+    "Via Jupyter notebooks in the TRE; raw genome files",
+    "Data Snapshots & Data Browser; de-identified statistics",
+    "Via written request to NIH; identifiable survey data"
+   ],
+   "answer": 2,
+   "explanation": "Slide 16 (and Slide 14): Public tier contains only statistical data, de-identified, open access through Data Snapshots & Data Browser; no login required.",
+   "id": "data_analysis-015",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "When did TMU become Taiwan's first gateway to All of Us?",
+   "options": [
+    "May 2024",
+    "December 2022",
+    "March 2018",
+    "October 2015"
+   ],
+   "answer": 0,
+   "explanation": "Slide 15: 'A Pioneering Moment: TMU is Taiwan's First Gateway to All of Us' - May 2024 (timeline from 2015 Precision Medicine Initiative launch).",
+   "id": "data_analysis-016",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "A student types 'lung cancer' into the All of Us Data Browser and wants to see which related diseases have the most cases. What should she do next?",
+   "options": [
+    "Click the 'Conditions' category to view charts",
+    "Write SQL in a Jupyter notebook in the TRE",
+    "Request Controlled Tier approval from NIH",
+    "Open the Cohort Builder and add exclusion groups"
+   ],
+   "answer": 0,
+   "explanation": "Slides 17-19: Keyword search for a specific disease; clicking 'Conditions' displays charts of diseases related to lung cancer and their case counts.",
+   "id": "data_analysis-017",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the All of Us Researcher Workbench, how is online analysis performed?",
+   "options": [
+    "By downloading individual records to a personal laptop for SAS",
+    "Through the Trusted Research Environment (TRE) with Jupyter notebooks",
+    "Inside the offline Data Clean Room on the Shuang-Ho campus",
+    "Only through pre-made charts in the public Data Browser"
+   ],
+   "answer": 1,
+   "explanation": "Slide 21: 'Online analysis through Trusted Research Environment (TRE)' - screenshot shows Jupyter notebooks in the Workbench. Slide 20 shows the Cohort Builder (include/exclude participant groups).",
+   "id": "data_analysis-018",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT one of the Stage 2 'Data Passport' steps in the TMU researcher onboarding for All of Us?",
+   "options": [
+    "Register on the All of Us Research Hub",
+    "Complete Responsible Conduct of Research training",
+    "Sign the Data User Code of Conduct",
+    "Obtain IRB approval through TMU-JIRB"
+   ],
+   "answer": 3,
+   "explanation": "Slide 22: Stage 2 (Individual Authorization) = Register, Verify Identity, Complete the All of Us Responsible Conduct of Research training, Agree to Terms (sign the Data User Code of Conduct). IRB/TMU-JIRB belongs to the TMUCRD process.",
+   "id": "data_analysis-019",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is NOT on the slide listing datasets the TMU Office of Data Science can provide (數據處可提供之相關資料)?",
+   "options": [
+    "NHANES",
+    "Taiwan Biobank",
+    "MIMIC-IV",
+    "SEER registry"
+   ],
+   "answer": 3,
+   "explanation": "Slide 25: TMUCRD, NHIRDB, Taiwan Biobank, TPMI, NAHSIT, Cancer Registry, TriNetX, OHDSI, All of US, TCGA, UK Biobank, NHANES, Meta-analysis, MIMIC-III, MIMIC-IV, MOVER, GBD. SEER is not listed.",
+   "id": "data_analysis-020",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Why, according to the slides, does the rise of real-world evidence (RWE) demand deeper data such as TMUCRD?",
+   "options": [
+    "Clinical trials are no longer accepted by regulators",
+    "EHR data are too small to answer most questions",
+    "Genomic data alone can now replace clinical records",
+    "Claims databases often lack the clinical depth needed"
+   ],
+   "answer": 3,
+   "explanation": "Slide 27: Traditional data sources like claims databases often lack the clinical depth needed; TMU integrates rich, longitudinal EHRs from three affiliated hospitals to generate high-impact RWE.",
+   "star": true,
+   "id": "data_analysis-021",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which set of figures correctly describes TMUCRD?",
+   "options": [
+    "810K+ patients, 245K+ genomes, 20+ years, 117K+ cancer patients",
+    "1M+ patients, 4M+ hospitalizations, 10+ years, 27K+ cancer patients",
+    "4M+ patients, 1M+ hospitalizations, 16+ years, 72K+ cancer patients",
+    "250M+ patients, 170+ organizations, 30+ countries, 12 Taiwan hospitals"
+   ],
+   "answer": 2,
+   "explanation": "Slide 28: TMUCRD - 4M+ patients, 1M+ hospitalizations, 16+ years of longitudinal data (up to 2023), 72K+ cancer patients (up to 2021).",
+   "star": true,
+   "id": "data_analysis-022",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "TMUCRD is linked with which two external registries, and which certification covers its privacy management?",
+   "options": [
+    "Cancer Registry and Death Registry; ISO 29100",
+    "Birth Registry and Taiwan Biobank; ISO/IEC 27001",
+    "NHIRD and Taiwan Biobank; HIPAA",
+    "Death Registry and Biobank; ISO 9001"
+   ],
+   "answer": 0,
+   "explanation": "Slide 28: Links to the Taiwan Cancer Registry and National Death Registry; ISO 29100 certified - privacy information management meets international standards for protecting PII.",
+   "id": "data_analysis-023",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which TMUCRD data category covers services not paid by national insurance, such as long-term health check-ups?",
+   "options": [
+    "Vital signs & more",
+    "Structured reports",
+    "Unstructured text",
+    "Self-pay items"
+   ],
+   "answer": 3,
+   "explanation": "Slide 29: Self-Pay Items - access to data not covered by national insurance, like long-term health check-ups.",
+   "id": "data_analysis-024",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "TMUCRD has been converted to which common data model, and what institutional status does TMU hold?",
+   "options": [
+    "CDISC SDTM; Asia's first All of Us data partner",
+    "HL7 FHIR; Taiwan's only TriNetX founding member",
+    "openEHR; Taiwan's sole UK Biobank access hub",
+    "OMOP CDM; Taiwan's exclusive official OHDSI member"
+   ],
+   "answer": 3,
+   "explanation": "Slide 30: TMUCRD is converted to the Observational Medical Outcomes Partnership (OMOP) Common Data Model; TMU is Taiwan's exclusive official member of the OHDSI initiative.",
+   "star": true,
+   "id": "data_analysis-025",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "A researcher wants an instant check of how many TMU patients have a specific diagnosis before writing a proposal. Which tool fits best?",
+   "options": [
+    "TMUCRD Catalog (data dictionary tool)",
+    "TMUCRD Disease-BI (dBI) dashboard",
+    "Confidentiality Agreement (APP05)",
+    "Report to go (Data Clean Room)"
+   ],
+   "answer": 1,
+   "explanation": "Slide 31: TMUCRD Disease-BI (dBI) is a self-service dashboard for instant cohort sizing (patient counts for diagnoses, procedures, medications). The Catalog is the data dictionary; PICOTS (APP01) is for complex custom queries.",
+   "star": true,
+   "id": "data_analysis-026",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "For a complex custom query, the PICOTS consultation (APP01) returns a preliminary sample count for the IRB in about how long?",
+   "options": [
+    "About 1 month",
+    "3-6 months",
+    "Within 1-2 working days",
+    "7-10 working days"
+   ],
+   "answer": 3,
+   "explanation": "Slide 31 & Slide 41: Submit your criteria and the team provides a preliminary sample count for the IRB (近一年三院樣本數) in 7-10 working days.",
+   "id": "data_analysis-027",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "A team plans an NLP project on pathology, radiology and discharge-summary text in TMUCRD. Which access model must they use?",
+   "options": [
+    "Report to go (Data Clean Room)",
+    "Linked my data (own data linkage)",
+    "Data to go (de-identified dataset)",
+    "Public Data Browser"
+   ],
+   "answer": 0,
+   "explanation": "Slide 32: Report to go (Data Clean Room) is the ONLY model for analyzing unstructured text (Pathology, Radiology, Discharge Summaries) - ideal for NLP projects.",
+   "star": true,
+   "id": "data_analysis-028",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the key restriction of the TMUCRD 'Data to go' access model?",
+   "options": [
+    "Only aggregated results may ever be taken out of TMU",
+    "Not for datasets with free-text or highly sensitive columns",
+    "Available only to registered All of Us researchers",
+    "Requires linking your own data with TMUCRD first"
+   ],
+   "answer": 1,
+   "explanation": "Slide 32: Data to go - receive a de-identified, restricted dataset to analyze in your own environment; best for structured data; key restriction: cannot be used for datasets containing free-text or highly sensitive columns (e.g., pathology reports).",
+   "id": "data_analysis-029",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "A researcher has collected her own questionnaire data and wants to combine it with TMUCRD records. Which access model fits?",
+   "options": [
+    "Disease-BI (dBI)",
+    "Linked my data",
+    "Report to go",
+    "Data to go"
+   ],
+   "answer": 1,
+   "explanation": "Slide 32: Linked my data - securely link your own collected data with TMUCRD data within the Data Clean Room; best for integrating external datasets.",
+   "id": "data_analysis-030",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about the TMU Data Clean Room is FALSE?",
+   "options": [
+    "Individual-level records may be exported after a review",
+    "Phones, laptops and USB drives are not allowed inside",
+    "The network is fully enclosed with no internet access",
+    "It is located at the Shuang-Ho campus with access control"
+   ],
+   "answer": 0,
+   "explanation": "Slide 33: Physical security at Shuang-Ho campus; no personal electronic devices; offline; workstations with SAS, R, Python, MATLAB, Office; only aggregated statistical results and reports can be exported after review to prevent re-identification.",
+   "id": "data_analysis-031",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the correct order of the roadmap to access TMUCRD data?",
+   "options": [
+    "Campus review -> consult & explore -> submit full application -> access data",
+    "Consult & explore -> submit application -> campus review -> access data",
+    "Submit application -> consult & explore -> access data -> campus review",
+    "Consult & explore -> campus review -> access data -> submit application"
+   ],
+   "answer": 1,
+   "explanation": "Slide 34: 1 Consult & Explore (dBI, Catalog, PICOTS APP01) -> 2 Submit Application (APP02 + protocol to TMU-JIRB) -> 3 Campus Review (after IRB approval) -> 4 Access Your Data. Campus review to data access typically takes about 1 month.",
+   "star": true,
+   "id": "data_analysis-032",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the TMU-eJIRB system, which action is the trigger for the TMUCRD campus review?",
+   "options": [
+    "Signing the Confidentiality Agreement form",
+    "Entering the PICOTS criteria on APP01",
+    "Selecting 'Use of TMU Research Database'",
+    "Listing OPD_BASIC and LABRESULT datasets"
+   ],
+   "answer": 2,
+   "explanation": "Slide 35: 'Check the Right Box' - in TMU-eJIRB you MUST select 'Use of TMU Research Database'; this is the trigger for campus review.",
+   "id": "data_analysis-033",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which TMUCRD form must all personnel (PI, contacts, analysts) sign before data access?",
+   "options": [
+    "IRB project title form",
+    "Confidentiality Agreement (APP05)",
+    "PICOTS consultation request (APP01)",
+    "Main application (APP02)"
+   ],
+   "answer": 1,
+   "explanation": "Slide 35: 'Sign the Pledge' - all personnel must sign the Confidentiality Agreement (APP05). APP01 = PICOTS consultation; APP02 = main application whose research theme must match the IRB project title.",
+   "id": "data_analysis-034",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "On the TMU Disease-BI slide, retrospective real-world evidence (回朔性真實世界證據) is said to be closely related to what?",
+   "options": [
+    "Health technology assessment (relative efficacy, cost-effectiveness)",
+    "Genome sequencing and variant discovery",
+    "Traditional prospective randomized controlled clinical trials",
+    "Pharmacovigilance reporting to the FDA"
+   ],
+   "answer": 0,
+   "explanation": "Slide 37: dBI = Query Sandbox for quick screening & pre-view; prospective RWE relates to traditional clinical trials; retrospective RWE relates to health technology assessment (相對療效、成本效益).",
+   "id": "data_analysis-035",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT one of the five query tables in TMU dBI?",
+   "options": [
+    "Surgery",
+    "Lab",
+    "Cancer Registry",
+    "Imaging"
+   ],
+   "answer": 3,
+   "explanation": "Slide 39: Five query tables - 1) Dx, 2) Surgery, 3) Drug, 4) Lab, 5) Cancer Registry.",
+   "star": true,
+   "id": "data_analysis-036",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "What are the stated design principles (設計原則) of TMU dBI?",
+   "options": [
+    "Findable, accessible, reusable (可查、可取、可用)",
+    "Secure, offline, aggregated (安全、離線、彙總)",
+    "Global, federated, tokenized (全球、聯邦、代碼化)",
+    "Simple, fast, sample size (簡單、快速、樣本數)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 39: TMU dBI design principles: 簡單 simple, 快速 fast, 樣本數 (sample size). Advanced queries can use regular expressions; typing 'I50' or '428' lists matching ICD-10/ICD-9 codes.",
+   "id": "data_analysis-037",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "What does the dBI Cancer Registry module add beyond diagnosis codes?",
+   "options": [
+    "Free-text pathology reports for NLP processing",
+    "Stage and treatment (e.g., targeted, immunotherapy)",
+    "Genotype calls from whole-genome sequencing of tumors",
+    "Linked insurance claims from the NHIRD"
+   ],
+   "answer": 1,
+   "explanation": "Slide 40: dBI Cancer Registry defaults to breast cancer (ICD-O-3) and adds stage and treatment, including targeted therapy, immunotherapy and minimally invasive surgery.",
+   "id": "data_analysis-038",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which description of TriNetX matches the slides?",
+   "options": [
+    "TMU hospital database founded in 2007; 4M+ patients",
+    "Global federated network, founded 2013; 250M+ patients",
+    "Taiwan claims database founded in 1995; 23M+ insured people",
+    "U.S. NIH cohort founded in 2015; 810K+ participants"
+   ],
+   "answer": 1,
+   "explanation": "Slide 47: TriNetX - global federated health research network founded in 2013; 250M+ patient lives, 170+ healthcare organizations, 30+ countries; in Taiwan 12 hospitals joined with support from partners like AstraZeneca.",
+   "star": true,
+   "id": "data_analysis-039",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In TriNetX's federated network model, what happens to patients' personal information?",
+   "options": [
+    "It is copied to each researcher's computer",
+    "It never leaves the original institution",
+    "It is sold to partners after de-identification",
+    "It is pooled in a central U.S. data warehouse"
+   ],
+   "answer": 1,
+   "explanation": "Slide 48: Data are standardized (FHIR), de-identified and tokenized, compliant with HIPAA and GDPR; patients' personal information never leaves the original institution.",
+   "star": true,
+   "id": "data_analysis-040",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the TriNetX case study (female LUTS patients), why is temporal logic applied in Step 2?",
+   "options": [
+    "To restrict the cohort to patients seen within the last calendar year",
+    "To ensure LUTS diagnoses were made only by urology specialists",
+    "To make sure ACS was not diagnosed before the first LUTS diagnosis",
+    "To match each LUTS patient with a male control of the same age"
+   ],
+   "answer": 2,
+   "explanation": "Slide 52: The exclusion criterion must ensure the ACS diagnosis did not occur before the first LUTS diagnosis (index event). Slide 50: retrospective cohort, 2011/01/01-2021/12/31, ACS within 1-5 years after LUTS.",
+   "id": "data_analysis-041",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In Step 1 of the TriNetX case study, which criterion was placed under 'CANNOT HAVE'?",
+   "options": [
+    "Pre-existing ACS (I20, I21, I24)",
+    "LUTS codes ICD-10-CM R30-R39",
+    "Female sex and age 20 years or older",
+    "Three or more clinic visits"
+   ],
+   "answer": 0,
+   "explanation": "Slide 51: MUST HAVE - female, age >= 20; ICD-10-CM R30-R39; visits >= 3. CANNOT HAVE - I20, I21, I24 (ACS before LUTS).",
+   "id": "data_analysis-042",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the TriNetX logistic regression for ACS risk among female LUTS patients, which covariate had the highest odds ratio?",
+   "options": [
+    "Hypertension (OR 2.281)",
+    "Diabetes mellitus (OR 1.321)",
+    "Creatinine (OR 4.184)",
+    "Hyperlipidemia (OR 1.343)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 54: Logistic regression - hypertension OR 2.281 (2.222-2.341), diabetes 1.321, hyperlipidemia 1.343, all p < 0.00001. (4.184 is the hazard ratio in the Kaplan-Meier extension on Slide 55.)",
+   "id": "data_analysis-043",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the extended Kaplan-Meier analysis, what was the hazard ratio for death in LUTS patients who developed ACS versus those who did not?",
+   "options": [
+    "1.343",
+    "0.704",
+    "4.184",
+    "2.281"
+   ],
+   "answer": 2,
+   "explanation": "Slide 55: Kaplan-Meier survival - LUTS with subsequent ACS (n=75,280) vs without (n=824,712); HR = 4.184 (95% CI 4.109-4.261), p < 0.0001.",
+   "id": "data_analysis-044",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is listed as a LIMITATION of the TriNetX platform?",
+   "options": [
+    "Its data come from only one country, limiting global comparison",
+    "It mainly supports cohort designs; advanced models need data export",
+    "It cannot be used for rare disease studies because of small size",
+    "Its interface requires heavy manual coding and pre-processing"
+   ],
+   "answer": 1,
+   "explanation": "Slide 56: Strengths - massive global database (international comparison, rare disease), highly efficient point-and-click workflow, integrated analytics. Limitations - specific study design (primarily cohort) and curated statistical methods (advanced/custom models may require export).",
+   "star": true,
+   "id": "data_analysis-045",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "A team wants nationwide Taiwanese epidemiology for health policy with a very low loss-to-follow-up rate. Which resource do the slides recommend?",
+   "options": [
+    "NHIRD (健保資料庫)",
+    "MIMIC-IV",
+    "All of Us",
+    "TriNetX (global network)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 57: NHIRD - nationwide, comprehensive for Taiwan; primarily claims data with longitudinal tracking of the entire population; ideal for nationwide epidemiology, health policy research, low loss-to-follow-up.",
+   "star": true,
+   "id": "data_analysis-046",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "In the PICO framework, what does the 'C' stand for?",
+   "options": [
+    "Cohort or case",
+    "Comparison or control",
+    "Covariate or confounder",
+    "Cost or coverage"
+   ],
+   "answer": 1,
+   "explanation": "Slide 60: P = Patient/Population/Problem; I = Intervention (or exposure); C = Comparison or Control (main alternative to compare); O = Outcome. Summary (Slide 65) also lists Comparator.",
+   "star": true,
+   "id": "data_analysis-047",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the PICO slide, why is a well-formed PICO question important?",
+   "options": [
+    "It guarantees statistically significant results",
+    "It is needed only for randomized controlled trials",
+    "It is the foundation of an efficient EBM literature search",
+    "It replaces the need for IRB review of the study"
+   ],
+   "answer": 2,
+   "explanation": "Slide 60: PICO helps structure a clinical question to make it searchable and answerable; a well-formed PICO question is the foundation of an efficient EBM search.",
+   "id": "data_analysis-048",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "On the 'Start with why - PICOTS' slide, what is the step immediately after '1. Question (PICO)'?",
+   "options": [
+    "Setting (S)",
+    "Patient / Population (P)",
+    "Hypothesis",
+    "Timing (T)"
+   ],
+   "answer": 2,
+   "explanation": "Slide 61: Ask an answerable clinical question - 1. Question (PICO), 2. Hypothesis, 3. Patient/Population (inclusion & exclusion criteria), 4. Intervention/Exposure, 5. Comparator, 6. Outcome, 7. Timing, 8. Setting; then 'What is your title for journal article?'",
+   "id": "data_analysis-049",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "The 'Start with why' slide borrows the Golden Circle concept. Who is it attributed to, and what is its order?",
+   "options": [
+    "David Sackett; How -> Why -> What",
+    "Simon Sinek; Why -> How -> What",
+    "Simon Sinek; What -> How -> Why",
+    "David Sackett; Why -> What -> How"
+   ],
+   "answer": 1,
+   "explanation": "Slide 61: Golden Circle (Simon Sinek) - WHY -> HOW -> WHAT, linked to 'Providing evidence to improve practice' (evidence gap).",
+   "id": "data_analysis-050",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the FDA-based PICOTS definitions, which element defines the duration of treatment and the follow-up schedule that matter to patients?",
+   "options": [
+    "Outcome (O)",
+    "Setting (S)",
+    "Intervention (I)",
+    "Timing (T)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 62: T: Timing - define the duration of treatment and the follow-up schedule that matter to patients; consider both long- and short-term outcomes.",
+   "star": true,
+   "id": "data_analysis-051",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which recommendation is given for the Comparator (C) in the FDA-based PICOTS definitions?",
+   "options": [
+    "Avoid an active comparator with known poor effectiveness in subgroups",
+    "Always use a placebo, since active comparators always bias the results",
+    "Choose the comparator after seeing the outcome data",
+    "Never define 'usual care', as it varies across settings"
+   ],
+   "answer": 0,
+   "explanation": "Slide 62: C: Comparator - define placebo or active control; consider blinding; if 'usual care', define its components clearly; do not select an active comparator that has known poor effectiveness in specific subgroup populations.",
+   "id": "data_analysis-052",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Per the FDA-based PICOTS definitions, what does the Outcome (O) guidance say?",
+   "options": [
+    "Prefer surrogate outcomes even when not clinically relevant",
+    "Report only significant findings; drop subgroup analyses afterwards",
+    "Define outcomes after data collection to keep flexibility",
+    "Report all findings as defined in the protocol; note post hoc analyses"
+   ],
+   "answer": 3,
+   "explanation": "Slide 62: O: Outcome - safety and effectiveness outcomes that matter to patients; surrogate outcomes must be clinically relevant; define planned outcomes and analyses in the protocol; pre-specify subgroups; report all findings as defined in the protocol; note any post hoc analyses.",
+   "id": "data_analysis-053",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Clinical scenario: in patients after abdominal surgery, does chewing gum, compared with no chewing gum, affect post-operative ileus? What is the 'O' in this PICO?",
+   "options": [
+    "Patients after abdominal surgery (腹部手術後病人)",
+    "No chewing gum / standard care",
+    "Incidence of post-operative ileus",
+    "Chewing gum after the operation"
+   ],
+   "answer": 2,
+   "explanation": "Slides 63-64: P = post-abdominal surgery patients; I = chewing gum; C = no chewing gum / standard care; O = incidence of post-operative ileus.",
+   "star": true,
+   "id": "data_analysis-054",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which three resources does the lecture summary list under 'Biomedical Data Resources'?",
+   "options": [
+    "All of Us, TMUCRD, TriNetX",
+    "TCGA, Taiwan Biobank, OHDSI",
+    "UK Biobank, NHIRD, MIMIC-IV",
+    "NHANES, GBD, Cancer Registry"
+   ],
+   "answer": 0,
+   "explanation": "Slide 65 (Summary) / Slide 2 (Agenda): Precision Medicine Orientation (phenotypes, genotypes, behaviors, environments); Biomedical Data Resources: 1. All of Us, 2. TMUCRD, 3. TriNetX; PICOTS process.",
+   "star": true,
+   "id": "data_analysis-055",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the lecture, DNA sequencing (定序) is defined as:",
+   "options": [
+    "Measuring the total amount of DNA extracted from a tissue sample",
+    "Counting the number of chromosomes present in a cell",
+    "Identifying which proteins bind to a stretch of DNA",
+    "Finding the order of nucleotides in a fragment of DNA"
+   ],
+   "answer": 3,
+   "explanation": "Slide 3: 'DNA Sequencing is finding the order of nucleotides in a fragment of DNA' (cytosine, guanine, adenine, or thymine).",
+   "star": true,
+   "id": "sequencing-001",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Roughly how many base pairs make up one copy of the human genome, per the slides?",
+   "options": [
+    "~3 million base pairs",
+    "~300 million base pairs",
+    "~3 billion base pairs",
+    "~30 billion base pairs"
+   ],
+   "answer": 2,
+   "explanation": "Slide 3: 'One copy of the human genome consists of ~3 billion base pairs of DNA' (23 pairs of chromosomes).",
+   "star": true,
+   "id": "sequencing-002",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "The slide 'Cancer is a disease of the genome' summarises tumour development with which message?",
+   "options": [
+    "It takes several mutations to make a cell malignant",
+    "A single mutation in any cell makes it malignant",
+    "Malignancy arises only from inherited germline variants",
+    "Tumour cells develop without any change to the genome"
+   ],
+   "answer": 0,
+   "explanation": "Slide 4: a normal cell accumulates mutations over successive divisions until a tumour forms - 'It Takes Several Mutations to Make a Cell Malignant'.",
+   "star": true,
+   "id": "sequencing-003",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the Nature feature 'When disease strikes from nowhere', when healthy parents have a child with a genetic disorder, the cause is sometimes:",
+   "options": [
+    "A recessive allele that both parents are known to carry",
+    "An infection acquired by the mother during pregnancy",
+    "A chromosome lost from the father's sperm after birth",
+    "A new (de novo) mutation not carried by either parent"
+   ],
+   "answer": 3,
+   "explanation": "Slide 5: 'When healthy parents have a child with a genetic disorder, the cause is sometimes a new mutation'; such children can sometimes be diagnosed through genome sequencing and analysis.",
+   "id": "sequencing-004",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the 'Fast sequencing saves newborns' example on slide 5 stress speed?",
+   "options": [
+    "Fast sequencing is required by law for every newborn in intensive care",
+    "Slow sequencing introduces more mutations into the newborn's DNA sample",
+    "A conventional test could take over a month, too late for the baby",
+    "Newborn DNA degrades within a day, so it must be sequenced immediately"
+   ],
+   "answer": 2,
+   "explanation": "Slide 5: ill newborns' genomes can be sequenced in under 24 hours; 'for a conventional genomic test, the diagnosis could have taken more than a month - by which time he would probably have died.'",
+   "id": "sequencing-005",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which sequencing method is classified as 1st generation sequencing in the lecture?",
+   "options": [
+    "Sanger sequencing",
+    "Illumina/Solexa",
+    "Ion Torrent",
+    "Oxford Nanopore"
+   ],
+   "answer": 0,
+   "explanation": "Slide 6/11: 1st generation = Sanger sequencing (1977 - present); Illumina and Ion Torrent are 2nd generation; Oxford Nanopore is 3rd generation.",
+   "id": "sequencing-006",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which pair of platforms belongs to 3rd generation sequencing according to the slides?",
+   "options": [
+    "Roche 454 and Illumina/Solexa",
+    "Pacific Biosciences (PacBio) and Oxford Nanopore",
+    "Thermo Fisher SOLiD and Thermo Fisher Ion Torrent",
+    "Sanger ABI and Illumina HiSeq"
+   ],
+   "answer": 1,
+   "explanation": "Slide 6/11: 3rd generation sequencing (2012 - present) = Pacific Biosciences (PacBio) and Oxford Nanopore (2014).",
+   "star": true,
+   "id": "sequencing-007",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which platform-year pairing matches the sequencing technology timeline in the slides?",
+   "options": [
+    "Roche 454 - 2012",
+    "Illumina/Solexa - 2007",
+    "Oxford Nanopore MinION - 2007",
+    "Ion Torrent - 2014"
+   ],
+   "answer": 1,
+   "explanation": "Slide 6/11: Roche 454 (2005), Illumina/Solexa (2007), Thermo Fisher SOLiD & Ion Torrent (2010), Oxford Nanopore (2014).",
+   "id": "sequencing-008",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Frederick Sanger and colleagues introduced the Sanger (chain-termination) DNA sequencing method in:",
+   "options": [
+    "1977",
+    "1953",
+    "1990",
+    "2005"
+   ],
+   "answer": 0,
+   "explanation": "Slides 6 and 9: Sanger sequencing (chain termination) dates from 1977. Slide 7 prints 1975, but the method was published in 1977 (Sanger himself was born in 1918). Don't confuse with 1953 (DNA double helix) or 1990 (start of the Human Genome Project).",
+   "id": "sequencing-009",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement correctly gives the base-pair rule shown on the 'How is DNA synthesized?' slide?",
+   "options": [
+    "Adenine pairs with guanine; thymine pairs with cytosine",
+    "Adenine pairs with cytosine; guanine pairs with thymine",
+    "Adenine pairs with uracil; guanine pairs with thymine",
+    "Adenine pairs with thymine; guanine pairs with cytosine"
+   ],
+   "answer": 3,
+   "explanation": "Slide 8: Base-Pair Rule - Adenine <==> Thymine, Guanine <==> Cytosine.",
+   "id": "sequencing-010",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Sanger sequencing (1977) is based on which principle?",
+   "options": [
+    "Bridge amplification",
+    "Chain termination",
+    "Ionic current sensing",
+    "Cyclic reversible termination"
+   ],
+   "answer": 1,
+   "explanation": "Slide 9: 'Sanger sequencing (1977) chain termination' - each reaction proceeds until a replication-terminating nucleotide is added.",
+   "star": true,
+   "id": "sequencing-011",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is NOT one of the reaction components shown for Sanger sequencing?",
+   "options": [
+    "A DNA primer",
+    "Terminator bases",
+    "A protein nanopore",
+    "DNA polymerase"
+   ],
+   "answer": 2,
+   "explanation": "Slide 9 shows DNA primer, terminator bases, free DNA bases (A, C, G, T) and DNA polymerase. A protein nanopore belongs to Oxford Nanopore (slide 39).",
+   "id": "sequencing-012",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the classic Sanger method on slide 9, how are the terminated DNA fragments separated so the sequence can be read?",
+   "options": [
+    "By electrophoresis in separate lanes of a gel",
+    "By passing them through a protein nanopore",
+    "By imaging clusters on a flowcell after each cycle",
+    "By recording light pulses in zero-mode waveguides"
+   ],
+   "answer": 0,
+   "explanation": "Slide 9: DNA is split into four aliquots (each with polymerase, four dNTPs and a terminator); the mixtures are loaded into separate lanes of a gel and electrophoresis separates the fragments.",
+   "id": "sequencing-013",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "The Human Genome Project ran during which period?",
+   "options": [
+    "1977-1990",
+    "1990-2003",
+    "2000-2010",
+    "2005-2015"
+   ],
+   "answer": 1,
+   "explanation": "Slide 10: Human Genome Project 1990-2003 (first draft 1990-2000; finished draft 2000-2003).",
+   "id": "sequencing-014",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 10, roughly how much did the Human Genome Project's first draft (1990-2000) cost?",
+   "options": [
+    "~US$150 million",
+    "~US$30 million",
+    "~US$3 billion",
+    "~US$300 million"
+   ],
+   "answer": 3,
+   "explanation": "Slide 10: First draft 1990-2000 ~$300 million; finished draft 2000-2003 ~$150 million; total ~140億台幣.",
+   "id": "sequencing-015",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "What do the NHGRI 'cost per raw megabase' and 'cost per human genome' charts (2001-2019) show?",
+   "options": [
+    "Sanger sequencing became cheaper than NGS after about 2015",
+    "Sequencing costs followed Moore's Law closely throughout 2001 to 2019",
+    "After NGS arrived (~2008), costs fell far faster than Moore's Law",
+    "Costs stayed flat until 2015 and then rose with 3rd generation"
+   ],
+   "answer": 2,
+   "explanation": "Slides 13-14: Sanger-era costs tracked roughly with Moore's Law, then from ~2007-2008 the NGS curve dropped steeply, far below the Moore's Law line.",
+   "star": true,
+   "id": "sequencing-016",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 15 compares sequencing a human genome during the Human Genome Project with 'Today'. Which comparison is correct?",
+   "options": [
+    "~13 years then versus ~1-3 hours today",
+    "~1-3 years then versus ~6-8 days today",
+    "~6-8 months then versus ~1-3 days today",
+    "~6-8 years then versus ~1-3 days today"
+   ],
+   "answer": 3,
+   "explanation": "Slide 15: Human Genome Project (1st sequence) ~6-8 years; Today ~1-3 days.",
+   "star": true,
+   "id": "sequencing-017",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "The 1000 Genomes Project, described as 'A Deep Catalog of Human Genetic Variation', ultimately covered:",
+   "options": [
+    "1,000 humans from 10 populations",
+    "20,343 donors from 50 tumour types",
+    "2,535 humans from 26 populations",
+    "11,000 patients from 33 tumour types"
+   ],
+   "answer": 2,
+   "explanation": "Slide 16: 1000 Genomes Project (Nature 2010) - 2535 Humans, 26 Populations.",
+   "id": "sequencing-018",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Obama's Precision Medicine Initiative (announced January 2015) sought how much funding, per the Nature news item on slide 17?",
+   "options": [
+    "US$215 million",
+    "US$300 million",
+    "US$150 million",
+    "US$2.5 billion"
+   ],
+   "answer": 0,
+   "explanation": "Slide 17: 'Obama to seek $215 million for precision-medicine plan' (30 January 2015).",
+   "id": "sequencing-019",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Under the Precision Medicine Initiative (slide 17), what was the NIH's National Cancer Institute tasked with?",
+   "options": [
+    "Studying cancer markers in individual genomes for targeted treatment",
+    "Building databases to support precision-medicine research and regulation",
+    "Revamping the regulatory review process for personalised therapies",
+    "Reviewing advanced genetic-sequencing technologies before approval"
+   ],
+   "answer": 0,
+   "explanation": "Slide 17: NCI - cancer-related markers in individuals' genomes, which could lead to more-targeted treatments. The other three are listed as FDA tasks.",
+   "id": "sequencing-020",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "At the individual-patient level (slide 18), cancer genome projects aim to identify all genome variants of a cancer. Which variant classes are listed?",
+   "options": [
+    "Somatic + germline: point mutations, indels, CNVs, rearrangements",
+    "Germline only: point mutations, indels and copy number changes",
+    "Somatic only: point mutations and transcript expression changes",
+    "Somatic only: DNA methylation changes and histone modification changes"
+   ],
+   "answer": 0,
+   "explanation": "Slide 18: 'Identify all genome variants associated with an individual cancer (somatic and germline) including point mutations, insertions and deletions, copy number changes, structural rearrangements.'",
+   "id": "sequencing-021",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which description matches The Cancer Genome Atlas (TCGA) as shown on slide 19?",
+   "options": [
+    "Started 2005; 33 tumour types, ~11,000 patients, 2.5 PB of data",
+    "Started 2008; more than 50 tumour types, 20,343 donors, 25 PB",
+    "Started 2010; 26 populations, 2,535 people, 7 data types",
+    "Started 1990; 23 chromosomes, 3 billion bp, 20 institutions"
+   ],
+   "answer": 0,
+   "explanation": "Slide 19: NCI's TCGA (2005) - 2.5 petabytes of data, 33 different tumour types (10 rare), 11,000 patients, 7 data types, 20 collaborating institutions.",
+   "star": true,
+   "id": "sequencing-022",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "The International Cancer Genome Consortium (ICGC), shown on slide 19, was launched in which year and at what scale?",
+   "options": [
+    "2005; 11,000 patients, 33 tumour types",
+    "2008; 20,343 donors, >50 tumour types",
+    "2010; 2,535 humans, 26 populations",
+    "2015; 215 donors, 10 rare cancers"
+   ],
+   "answer": 1,
+   "explanation": "Slide 19: ICGC (2008) - international network of cancer genome projects; 20,343 donors, >50 tumour types.",
+   "id": "sequencing-023",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Shotgun sequencing is best described as:",
+   "options": [
+    "Sequencing one chromosome at a time from one end to the other end",
+    "Reading a single long molecule continuously through a protein pore",
+    "Randomly breaking DNA into pieces, then reassembling by overlaps",
+    "Capturing only the exons and then sequencing them at very high depth"
+   ],
+   "answer": 2,
+   "explanation": "Slide 20: Shotgun sequencing - 'Randomly breaking up DNA sequences into small pieces; Reassembling the sequence by looking for regions of overlap.'",
+   "star": true,
+   "id": "sequencing-024",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Slide 21 compares short read alignment to 'a jigsaw puzzle where they give you the cover on the box'. In sequencing terms, the box cover is:",
+   "options": [
+    "The flowcell that holds the DNA library clusters",
+    "A reference genome that reads are aligned against",
+    "The adapter sequence attached to both ends of each fragment",
+    "The quality string stored in each FASTQ record"
+   ],
+   "answer": 1,
+   "explanation": "Slide 21 (Short Read Alignment): reads are puzzle pieces; the 'cover on the box' is the known picture - i.e., the reference sequence used to place short reads, unlike de novo assembly by overlaps (slide 20).",
+   "id": "sequencing-025",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "What are the three main stages of an NGS experiment (slide 22)?",
+   "options": [
+    "DNA extraction -> gel electrophoresis -> base calling",
+    "Sequencing -> library preparation -> data analysis",
+    "Bridge amplification -> alignment -> library preparation",
+    "Library preparation -> sequencing -> data analysis"
+   ],
+   "answer": 3,
+   "explanation": "Slide 22: NGS experiment setup - DNA sample -> Library Preparation -> NGS instrument (Sequencing) -> Data (Data Analysis).",
+   "star": true,
+   "id": "sequencing-026",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which sequence of steps matches library preparation as shown on the GATK slide?",
+   "options": [
+    "Attach adapters -> extract nucleic acids -> shear dsDNA into fragments",
+    "Shear dsDNA into fragments -> amplify clusters -> extract nucleic acids",
+    "Extract nucleic acids -> attach barcodes to flowcell -> image clusters",
+    "Extract nucleic acids -> shear dsDNA into fragments -> attach adapters"
+   ],
+   "answer": 3,
+   "explanation": "Slide 24: 1) Extract nucleic acids from blood, tissue, saliva, etc. 2) Shear dsDNA into fragments 3) Attach adapters to fragments -> Library.",
+   "star": true,
+   "id": "sequencing-027",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "During library preparation, what must be done if the starting material is RNA?",
+   "options": [
+    "Sequence it directly without change",
+    "Make cDNA from it by RT-PCR",
+    "Shear it into 300 bp RNA fragments",
+    "Attach P5/P7 adapters to the RNA"
+   ],
+   "answer": 1,
+   "explanation": "Slide 24: 'If RNA: make cDNA' (RNA -> DNA via RT-PCR) before purifying fragments.",
+   "id": "sequencing-028",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "On an Illumina flowcell, how can multiple samples share a single lane?",
+   "options": [
+    "Each sample is loaded at a different time",
+    "Each sample uses a different dye colour",
+    "Each sample is indexed with a DNA barcode",
+    "Each sample is given its own nanopore"
+   ],
+   "answer": 2,
+   "explanation": "Slide 25: 'HTS machine processes a flowcell containing lanes; Each lane may contain multiple samples (indexed with a DNA barcode).'",
+   "star": true,
+   "id": "sequencing-029",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the GATK 'Sequencing the library' slide, a Read group (RG) specifies:",
+   "options": [
+    "A combination of chromosome and position",
+    "A combination of sample and flowcell",
+    "The set of reads sharing one adapter type",
+    "The quality scores of one sequencing cycle"
+   ],
+   "answer": 1,
+   "explanation": "Slide 25: 'Read group (RG) specifies a combination of sample and flowcell.'",
+   "id": "sequencing-030",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "What happens during Illumina bridge amplification?",
+   "options": [
+    "Each DNA molecule is amplified on a bead inside an oil droplet",
+    "The polymerase is fixed at the bottom of a zero-mode waveguide",
+    "Fragments are separated by size in lanes of an agarose gel",
+    "Library molecules on the flowcell are amplified into clusters"
+   ],
+   "answer": 3,
+   "explanation": "Slides 25-26: Bridge amplification - 'DNA libraries deposited on flowcell -> amplified to form clusters'; solid-phase amplification, one DNA molecule per cluster.",
+   "star": true,
+   "id": "sequencing-031",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Per the Metzker (2010) figure on slide 26, Illumina solid-phase bridge amplification produces roughly how many molecular clusters?",
+   "options": [
+    "10-20 thousand",
+    "1-2 million",
+    "100-200 billion",
+    "100-200 million"
+   ],
+   "answer": 3,
+   "explanation": "Slide 26: solid-phase amplification, one DNA molecule per cluster -> cluster growth -> '100-200 million molecular clusters'.",
+   "id": "sequencing-032",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which order correctly describes one cycle of Illumina sequencing by cyclic reversible termination?",
+   "options": [
+    "Cleave dye and terminator -> add four dye-labelled nucleotides -> image",
+    "Add one unlabelled nucleotide -> measure light pulse -> remove polymerase",
+    "Add four dye-labelled nucleotides -> wash, image -> cleave dye and terminator",
+    "Image the flowcell first -> add four dye-labelled nucleotides -> wash and repeat"
+   ],
+   "answer": 2,
+   "explanation": "Slide 27: incorporate all four nucleotides, each labelled with a different dye -> wash, four-colour imaging -> cleave dye and terminating groups, wash -> repeat cycles.",
+   "star": true,
+   "id": "sequencing-033",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "How does Illumina determine the full read sequence (base calling), per slide 28?",
+   "options": [
+    "Each cycle's image shows which of A/C/G/T was incorporated",
+    "The ionic current shift in each pore identifies a k-mer",
+    "The length of each gel band reveals the terminal base",
+    "The duration of each light pulse in a well reveals the base type"
+   ],
+   "answer": 0,
+   "explanation": "Slide 28: 'Determine the full sequence by base calling - each PCR cycle: image tells you if A/C/G/T was incorporated in that cycle'; done by Illumina software on the instrument, for fragments up to 150 nucleotides.",
+   "id": "sequencing-034",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is listed as a DISADVANTAGE (con) of Illumina sequencing on slide 30?",
+   "options": [
+    "Throughput is very low compared with first-generation Sanger",
+    "Price per base pair is the highest of all platforms",
+    "Sequence quality decreases towards the end of the read",
+    "Reads are too long to align to a reference genome"
+   ],
+   "answer": 2,
+   "explanation": "Slide 30: Illumina pros - very high throughput, best price/bp; con - sequence quality decreases towards the end; read length 2 x 150/250 bp.",
+   "star": true,
+   "id": "sequencing-035",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "What read length does slide 30 give for Illumina sequencing?",
+   "options": [
+    "600-1,000 bp",
+    "2 x 150/250 bp",
+    "10-100 kb",
+    "1.5 x 10^4 bp (average)"
+   ],
+   "answer": 1,
+   "explanation": "Slide 30: Illumina read length 2* 150/250 bp. 600-1000 bp = Sanger; 10-100 kb = Nanopore long reads; 1.5x10^4 avg = PacBio RSII.",
+   "id": "sequencing-036",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the slide 31 comparison, how many reads per run does the Sanger ABI 3730xl produce, and at what cost per million bases?",
+   "options": [
+    "10^9 reads; US$0.03 per million bases",
+    "8.2 x 10^7 reads; US$0.1 per million bases",
+    "1 x 10^6 reads; US$8.57 per million bases",
+    "96 reads; US$500 per million bases"
+   ],
+   "answer": 3,
+   "explanation": "Slide 31: Sanger ABI 3730xl - 96 reads per run, 0.5-3 h, US$500 per million bases. The others are Illumina, Ion Torrent and 454.",
+   "id": "sequencing-037",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In PacBio Single Molecule Real Time (SMRT) sequencing, what are the ZMW wells?",
+   "options": [
+    "The hairpin adapters on each template",
+    "The pores that sense ionic current",
+    "The sites where sequencing takes place",
+    "The lanes that hold barcoded samples"
+   ],
+   "answer": 2,
+   "explanation": "Slide 33: 'ZMW wells - sites where sequencing takes place'; all four dNTPs are labelled; a modified polymerase incorporates them while a camera records the emitted light.",
+   "star": true,
+   "id": "sequencing-038",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the purpose of the PacBio SMRTbell template?",
+   "options": [
+    "A leader sequence guides DNA into a motor protein",
+    "Two hairpin adapters allow continuous circular sequencing",
+    "Barcodes let multiple samples share one flowcell lane",
+    "Terminator bases stop the polymerase after each incorporated base"
+   ],
+   "answer": 1,
+   "explanation": "Slides 33-34: 'SMRTbell template - two hairpin adapters allow continuous circular sequencing'; adaptors are ligated to the amplicon before sequencing.",
+   "id": "sequencing-039",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "How is each base detected in PacBio SMRT sequencing?",
+   "options": [
+    "A change in ionic current is measured as the DNA moves through a nanopore",
+    "A camera records the colour of light as each labelled base is added",
+    "A gel band is read after the chain is terminated by a labelled base",
+    "Four-colour images of clusters are captured after each wash cycle"
+   ],
+   "answer": 1,
+   "explanation": "Slide 33: modified polymerase - 'as a nucleotide is incorporated, a camera records the emitted light'; PacBio output - each colour change from the ZMWs corresponds to one base (e.g., 'C' pulse, 'A' pulse).",
+   "id": "sequencing-040",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the PacBio SMRT workflow (slide 34), what is the final output of the primary analysis of a circular template?",
+   "options": [
+    "A FASTQ file of 2 x 150 bp paired reads",
+    "A squiggle of ionic current over time",
+    "A coverage plot across the genome",
+    "A circular consensus sequence (CCS)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 34: 1) generate amplicon 2) ligate SMRTbell adaptors 3) sequence 4) data analysis: raw long read -> processed long read -> single-molecule fragments -> circular consensus sequence (ccs).",
+   "id": "sequencing-041",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "For the PacBio Sequel System run shown on slide 37 (30 kb size-selected human library), which statement is correct?",
+   "options": [
+    "Half of the data were in reads >20 kb",
+    "Half of the data were in reads >60 kb",
+    "The longest read reached about 4 Mb in length",
+    "Each SMRT Cell produced ~10^9 reads"
+   ],
+   "answer": 0,
+   "explanation": "Slide 37: read lengths >20 kb; data per SMRT Cell 5-8 Gb; half of data in reads >20 kb; top 5% >35 kb; maximum >60 kb; each SMRT Cell 1M ~365,000 reads. 4 Mb is the Nanopore record (slide 39).",
+   "id": "sequencing-042",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Oxford Nanopore sequencing identifies bases by detecting:",
+   "options": [
+    "Light emitted when a labelled base is added in a zero-mode waveguide",
+    "Fluorescent dyes imaged on amplified clusters after each wash cycle",
+    "Ionic current change as the molecule passes through a protein pore",
+    "Fragment sizes separated by electrophoresis after chain termination"
+   ],
+   "answer": 2,
+   "explanation": "Slide 39 (red text): 'ionic current change when the molecule passes through a protein nanopore'.",
+   "star": true,
+   "id": "sequencing-043",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which read-length figures does slide 39 give for Oxford Nanopore?",
+   "options": [
+    "10-100 kb long reads; 100-300 kb ultra-long; longest 4 Mb",
+    "1-10 kb long reads; 10-30 kb ultra-long; longest 60 kb",
+    "600-1,000 bp long reads; 2 x 250 bp ultra-long; longest 1 Mb",
+    "20-35 kb long reads; 35-60 kb ultra-long; longest 400 kb"
+   ],
+   "answer": 0,
+   "explanation": "Slide 39: 10-100 kb for long reads sequencing; 100-300 kb for ultra-long reads sequencing; the longest read so far is 4 Mb.",
+   "star": true,
+   "id": "sequencing-044",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the Oxford Nanopore diagram on slide 39, each current shift in the 'squiggle' output corresponds to:",
+   "options": [
+    "One labelled nucleotide added by the immobilised polymerase",
+    "One cluster imaged on the flowcell surface",
+    "A particular k-mer translocating through the pore",
+    "One chain-terminated fragment on the gel"
+   ],
+   "answer": 2,
+   "explanation": "Slide 39: 'ONT output (squiggles) - each current shift as DNA translocates through the pore corresponds to a particular k-mer.'",
+   "id": "sequencing-045",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the four-platform comparison table (slide 40), which platform has the highest error rate?",
+   "options": [
+    "Oxford Nanopore (2-13%)",
+    "PacBio RSII (0.1-1%)",
+    "Illumina HiSeq 2500 (0.1%)",
+    "Sanger ABI (10^-3 %)"
+   ],
+   "answer": 0,
+   "explanation": "Slide 40: error rate (%) - Sanger 10^-3; Illumina 0.1; PacBio RSII 0.1-1; Oxford Nanopore 2-13.",
+   "star": true,
+   "id": "sequencing-046",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "A lab needs to sequence many samples as cheaply as possible per base and only needs short reads. Based on slide 40, which platform fits best?",
+   "options": [
+    "Sanger ABI",
+    "Illumina HiSeq 2500",
+    "PacBio RSII",
+    "Oxford Nanopore"
+   ],
+   "answer": 1,
+   "explanation": "Slide 40: cost per million bases - Sanger $500, Illumina $0.03, PacBio $0.4-0.8, Nanopore $6.44-17.9; Illumina also has ~10^9 reads per run (and slide 30: best price/bp).",
+   "id": "sequencing-047",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 40, which platform gives the longest average read length?",
+   "options": [
+    "PacBio RSII (1.5 x 10^4)",
+    "Sanger ABI (600-1,000)",
+    "Illumina HiSeq 2500 (2 x 125-250)",
+    "Oxford Nanopore (2.5 x 10^4)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 40: read length - Sanger 600-1000; Illumina 2x125-250; PacBio RSII 1.5x10^4 (avg); Oxford Nanopore 2.5x10^4 (avg).",
+   "id": "sequencing-048",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which recommended sequencing depth matches each sequencing type on the 'Types of DNA Sequencing' slide?",
+   "options": [
+    "WGS >500X; whole exome >50-100X; targeted >30X",
+    "WGS >30X; whole exome >50-100X; targeted >500X",
+    "WGS >30X; whole exome >500X; targeted >50-100X",
+    "WGS >100X; whole exome >30X; targeted >1,000X or more"
+   ],
+   "answer": 1,
+   "explanation": "Slide 41: Whole genome sequencing depth >30X; whole exome sequencing >50X~100X; targeted sequencing >500X.",
+   "star": true,
+   "id": "sequencing-049",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "According to slide 41, the whole exome represents about what fraction of the genome?",
+   "options": [
+    "About 20%",
+    "About 2%",
+    "About 50%",
+    "About 0.02%"
+   ],
+   "answer": 1,
+   "explanation": "Slide 41: '2% of the genome' is shown under whole exome sequencing (sequencing region: whole exome; variants in coding regions).",
+   "star": true,
+   "id": "sequencing-050",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "A clinic wants to check known variants in a small customised gene panel at very high depth and at the lowest cost. Which approach from slide 41 fits best?",
+   "options": [
+    "Targeted sequencing",
+    "Whole genome sequencing",
+    "Whole exome sequencing",
+    "Shotgun de novo assembly"
+   ],
+   "answer": 0,
+   "explanation": "Slide 41: targeted sequencing - specific regions (could be customized), depth >500X, identifies SNPs/INDELs in specific regions, 'Most Cost effective'.",
+   "id": "sequencing-051",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "On the 'NGS applications' map (slide 42), ChIP-seq and DNA methylation belong to which level?",
+   "options": [
+    "Epigenetic level",
+    "DNA level",
+    "RNA level",
+    "Protein level"
+   ],
+   "answer": 0,
+   "explanation": "Slide 42: NGS applications - DNA level (whole genome, exome seq, genotyping, target region seq); RNA level (small RNA seq, non-coding RNA seq, transcriptome seq); Epigenetic level (DNA methylation, ChIP seq).",
+   "star": true,
+   "id": "sequencing-052",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which order correctly shows the information flow of sequencing data on slide 43?",
+   "options": [
+    "FASTQ -> image analysis -> coverage -> SAM/BAM",
+    "SAM/BAM -> FASTQ -> image analysis -> coverage",
+    "Image analysis -> SAM/BAM -> FASTQ -> coverage",
+    "Image analysis -> FASTQ -> SAM/BAM -> coverage"
+   ],
+   "answer": 3,
+   "explanation": "Slide 43: Information flow of sequencing data - sequencer image analysis -> fastq -> SAM/BAM -> coverage.",
+   "star": true,
+   "id": "sequencing-053",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "In the slide 43 data flow, which file type holds reads already placed at reference positions (e.g., 'chr10 3000101 ... 51M')?",
+   "options": [
+    "FASTQ",
+    "Coverage track",
+    "SAM/BAM",
+    "Raw image file"
+   ],
+   "answer": 2,
+   "explanation": "Slide 43: the SAM/BAM example lists each read with chromosome (chr10), position and alignment fields, after FASTQ and before coverage.",
+   "id": "sequencing-054",
+   "lecture": "sequencing"
   }
  ]
 };

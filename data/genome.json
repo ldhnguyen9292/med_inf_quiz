@@ -1,0 +1,623 @@
+[
+ {
+  "type": "mcq",
+  "q": "Which of the following was NOT one of the four outline topics of the Week 10 lecture 'Genomics & Biomedicine' (Slide 2)?",
+  "options": [
+   "Genome and genomics",
+   "Human genome project",
+   "How to sequence a human genome",
+   "Impact of genomics on clinical practice"
+  ],
+  "answer": 2,
+  "explanation": "Slide 2 (Outline) lists four topics: genome and genomics; Human genome project; genomic variation and biomedicine; impact of genomics on clinical practice. 'How to sequence a human genome?' is the NEXT lecture's topic (Slide 29)."
+ },
+ {
+  "type": "mcq",
+  "q": "According to the base-pair rule shown on Slide 4, adenine (A) pairs with which base?",
+  "options": [
+   "Thymine (T)",
+   "Cytosine (C)",
+   "Adenine (A)",
+   "Guanine (G)"
+  ],
+  "answer": 0,
+  "explanation": "Slide 4 (Base-Pair Rule): Adenine pairs with Thymine (A–T) and Guanine pairs with Cytosine (G–C).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "One DNA strand reads A-G-C-T. Using the base-pair rule on Slide 4, what is the sequence of the complementary strand at the same positions?",
+  "options": [
+   "A-G-C-T",
+   "G-A-T-C",
+   "T-C-G-A",
+   "C-T-A-G"
+  ],
+  "answer": 2,
+  "explanation": "Slide 4: A pairs with T and G pairs with C, so A-G-C-T is paired with T-C-G-A."
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is NOT one of the four DNA bases shown on Slide 4?",
+  "options": [
+   "Guanine",
+   "Uracil",
+   "Adenine",
+   "Cytosine"
+  ],
+  "answer": 1,
+  "explanation": "Slide 4 shows only Adenine, Thymine, Guanine and Cytosine. Uracil is not on the slide."
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 5, what is a 'genome'?",
+  "options": [
+   "An organism's complete set of DNA",
+   "The scientific study of all genetic information",
+   "One of the 23 chromosome pairs in a human cell",
+   "A single section of DNA that codes for one protein"
+  ],
+  "answer": 0,
+  "explanation": "Slide 5: Genome = an organism's complete set of DNA (the human genome is ~3 billion DNA base pairs).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "How does Slide 5 distinguish 'genomics' from 'genes'?",
+  "options": [
+   "Genomics studies the proteins; genes are the 23 chromosome pairs",
+   "Genomics is one DNA section; genes are the organism's whole DNA set",
+   "Both terms simply mean an organism's complete set of DNA",
+   "Genomics studies the whole genome; genes are sections of DNA"
+  ],
+  "answer": 3,
+  "explanation": "Slide 5: Genomics = the study of an organism's complete set of genetic information (i.e., genome). Genes = some sections of our DNA.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "About how many DNA base pairs make up the human genome (Slide 5)?",
+  "options": [
+   "~3 million",
+   "~30 million",
+   "~300 million",
+   "~3 billion"
+  ],
+  "answer": 3,
+  "explanation": "Slide 5: the human genome is ~3 billion DNA base pairs.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "About how many protein-coding genes are in the human genome, according to Slide 5?",
+  "options": [
+   "~2,000 to 2,500",
+   "~20,000 to 25,000",
+   "~200,000 to 250,000",
+   "~2 to 2.5 million"
+  ],
+  "answer": 1,
+  "explanation": "Slide 5: about 20,000 to 25,000 protein-coding genes in the human genome.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "How many pairs of chromosomes do humans have (Slide 6)?",
+  "options": [
+   "22 pairs",
+   "23 pairs",
+   "24 pairs",
+   "46 pairs"
+  ],
+  "answer": 1,
+  "explanation": "Slide 6 title: 'Human have 23 pairs of chromosomes'. The karyotype shows chromosomes 1–22 plus X and Y.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the chromosome close-up on Slide 6 (NHGRI fact sheet), what labels mark the two ends and the constricted middle of a chromosome?",
+  "options": [
+   "Centromeres at the two ends; a telomere in the middle",
+   "Histones at the two ends; a base pair in the middle",
+   "Genes at the two ends; a histone core in the middle",
+   "Telomeres at the ends; centromere in the middle"
+  ],
+  "answer": 3,
+  "explanation": "Slide 6: the chromosome inset labels Telomere (top), Centromere (middle) and Telomere (bottom). The same figure shows DNA wrapped around histones."
+ },
+ {
+  "type": "mcq",
+  "q": "According to the 'Your Genome' infographic (Slide 7), how much of your genome comes from each parent?",
+  "options": [
+   "About 1/4 from each parent, 1/2 from grandparents",
+   "All of it from the mother",
+   "Mostly from the father",
+   "About 1/2 from each parent"
+  ],
+  "answer": 3,
+  "explanation": "Slide 7: your genome holds instructions passed down from your mother and father, shown as 1/2 Father and 1/2 Mother. These instructions (height, eye color, disease) make you unique."
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 8 ('Your Genome & You'), why do we now sequence and analyze genomic information?",
+  "options": [
+   "To assign people to insurance risk classes",
+   "To inform healthcare: diagnose, treat and even prevent disease",
+   "To replace the physical examination entirely in routine primary care",
+   "To predict a person's exact lifespan at birth"
+  ],
+  "answer": 1,
+  "explanation": "Slide 8: 'We can now sequence and analyze genomic information to inform healthcare, helping to better diagnose, treat and even prevent disease.' The infographic adds that your life (diet, exercise, smoking, stress) and your environment also matter."
+ },
+ {
+  "type": "mcq",
+  "q": "When was the Human Genome Project (HGP) launched and completed (Slide 9)?",
+  "options": [
+   "Launched October 1990, completed April 2003",
+   "Launched April 1989, completed October 2001",
+   "Launched October 1993, completed April 2003",
+   "Launched March 1990, completed March 2022"
+  ],
+  "answer": 0,
+  "explanation": "Slide 9: the HGP was launched in October 1990 and completed in April 2003.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What did the Human Genome Project cost, according to Slide 9?",
+  "options": [
+   "$300 million",
+   "$1 billion",
+   "$3 billion",
+   "$30 billion"
+  ],
+  "answer": 2,
+  "explanation": "Slide 9: the HGP cost $3 billion.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "The reference genome produced by the Human Genome Project accounted for what share of the human genome (Slide 9)?",
+  "options": [
+   "92%",
+   "93%",
+   "99.9%",
+   "100%"
+  ],
+  "answer": 0,
+  "explanation": "Slide 9: the first sequence of the human genome (the reference genome) accounted for 92% of the human genome. A complete, gapless genome came only in March 2022.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 9, how was the DNA sequenced by the Human Genome Project sourced?",
+  "options": [
+   "100% from a single anonymous volunteer donor",
+   "50% from 11 donors and 50% from one donor",
+   "93% from 11 donors and 7% from one donor",
+   "92% from one donor and 8% from 11 other donors"
+  ],
+  "answer": 2,
+  "explanation": "Slide 9: 93% from 11 donors, and 7% from one donor."
+ },
+ {
+  "type": "mcq",
+  "q": "When was the first complete, gapless human genome reported, according to Slide 9?",
+  "options": [
+   "April 2003",
+   "October 2010",
+   "March 2018",
+   "March 2022"
+  ],
+  "answer": 3,
+  "explanation": "Slide 9: March 2022, the first complete, gapless human genome. (The 2003 HGP reference covered 92%.)",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Slide 10 sums up the impact of the Human Genome Project. Which statement matches the slide?",
+  "options": [
+   "It ended the need for clinical trials of new medicines",
+   "It removed the need for a human reference genome",
+   "It proved that most diseases are caused by a single gene",
+   "It gave fundamental information about the human blueprint"
+  ],
+  "answer": 3,
+  "explanation": "Slide 10: the HGP 'provided fundamental information about the human blueprint' and 'accelerated the study of human biology and improved the practice of medicine.'"
+ },
+ {
+  "type": "mcq",
+  "q": "On the HGP timeline (Slide 10), which human chromosome was the first to be completely sequenced, in 1999?",
+  "options": [
+   "Chromosome 22",
+   "Chromosome 1",
+   "Chromosome 21",
+   "The X chromosome"
+  ],
+  "answer": 0,
+  "explanation": "Slide 10 timeline, 1999: 'Sequence of first human chromosome (chromosome 22) completed'; full-scale human genome sequencing also began that year."
+ },
+ {
+  "type": "mcq",
+  "q": "According to the HGP timeline on Slide 10, when was the draft human genome sequence published, and when was the finished version completed?",
+  "options": [
+   "Draft 1999; finished 2001",
+   "Draft 2001; finished 2003",
+   "Draft 2003; finished 2022",
+   "Draft 1996; finished 2000"
+  ],
+  "answer": 1,
+  "explanation": "Slide 10 timeline: 2000 draft completed; 2001 draft human genome sequence published (Science, Nature); 2003 finished version completed, and the HGP ends with all goals achieved."
+ },
+ {
+  "type": "mcq",
+  "q": "On the HGP timeline (Slide 10), what did the 1996 'Bermuda principles' establish?",
+  "options": [
+   "A ban on genetic discrimination in the federal workplace",
+   "International standards for naming new genes",
+   "Ethical review rules for genome donors",
+   "Rapid and open release of sequence data"
+  ],
+  "answer": 3,
+  "explanation": "Slide 10 timeline, 1996: 'Bermuda principles for rapid and open data release established'. (The workplace discrimination ban was a 2000 executive order.)"
+ },
+ {
+  "type": "mcq",
+  "q": "How does Slide 12 define genomic variation?",
+  "options": [
+   "DNA damage caused by the environment, such as smoking",
+   "Differences in protein levels between body tissues",
+   "Changes in gene expression across a person's lifetime",
+   "DNA sequence differences among individuals/populations"
+  ],
+  "answer": 3,
+  "explanation": "Slide 12: Genomic variation = DNA sequence differences among individuals/populations. Some variants influence biological function (appearance, disease risk) and others have no biological effects.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "About what share of an individual's genome differs from the human reference sequence (Slide 12)?",
+  "options": [
+   "~0.01%",
+   "~1%",
+   "~10%",
+   "~25%"
+  ],
+  "answer": 1,
+  "explanation": "Slide 12 (highlighted in red): '~1% of an individual's genome will differ from the human reference sequence'.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the variation chart on Slide 12, which category accounts for about 30M (1%) of differences, compared with about 3M (0.1%) for sequence variation?",
+  "options": [
+   "Structural variation",
+   "Single nucleotide variation",
+   "Chromosome/genome variation",
+   "Epigenetic (methylation) variation"
+  ],
+  "answer": 0,
+  "explanation": "Slide 12: Structural variation ≈ 30M (1%); Sequence variation (single nucleotide changes) ≈ 3M (0.1%). Chromosome/genome variation is a separate, whole-chromosome level."
+ },
+ {
+  "type": "mcq",
+  "q": "In the Slide 12 chart, aneuploidy and ring chromosomes are listed under which level of variation?",
+  "options": [
+   "1 kb to submicroscopic (structural variation)",
+   "Whole chromosomal to genome",
+   "2 bp to 1 kb (structural variation)",
+   "Single nucleotide (sequence variation)"
+  ],
+  "answer": 1,
+  "explanation": "Slide 12: 'Whole chromosomal to genome' (Chromosome/Genome Variation) lists interchromosomal translocations, ring chromosomes, isochromosomes, marker chromosomes, aneuploidy and aneusomy."
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 13, a single nucleotide variant (SNV) is:",
+  "options": [
+   "An insertion of several nucleotides into a sequence",
+   "A short segment repeated several times in a row",
+   "A chromosome segment moved to another chromosome",
+   "A substitution of one nucleotide for another"
+  ],
+  "answer": 3,
+  "explanation": "Slide 13: an SNV is a substitution of a single nucleotide for another. It can be rare in one population but common in another.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What frequency threshold separates a single nucleotide polymorphism (SNP) from other SNVs, per Slide 13?",
+  "options": [
+   "Present in at least 0.1% of the population",
+   "Present in at least 1% of the population",
+   "Present in at least 5% of the population",
+   "Present in at least 50% of the population"
+  ],
+  "answer": 1,
+  "explanation": "Slide 13: a SNP is a single-nucleotide change present in at least 1% of the population.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "A single-base change is found in 0.3% of one population. Using the definitions on Slide 13, how should it be classified there?",
+  "options": [
+   "A SNP, because it changes exactly one base",
+   "A copy number variation of that base",
+   "An indel, because it is rare in the population",
+   "An SNV but not a SNP"
+  ],
+  "answer": 3,
+  "explanation": "Slide 13: any single-nucleotide substitution is an SNV, but it counts as a SNP only when present in at least 1% of the population. 0.3% is below that threshold. (An SNV can be rare in one population but common in another.)"
+ },
+ {
+  "type": "mcq",
+  "q": "At the base-pair level, how similar are human genomes among people, according to Slide 13?",
+  "options": [
+   "About 90% identical (~300 million differences)",
+   "About 99% identical (~30 million differences)",
+   "More than 99.9% identical (~3 million differences)",
+   "More than 99.999% identical (~30,000 differences)"
+  ],
+  "answer": 2,
+  "explanation": "Slide 13: human genomes are more than 99.9% identical among people (~3 million genomic differences).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Reference: ACTTCCTAA. Patient: ACTT---AA. Based on Slide 14, what type of variation is this?",
+  "options": [
+   "Inversion",
+   "Insertion",
+   "Deletion",
+   "Single nucleotide substitution"
+  ],
+  "answer": 2,
+  "explanation": "Slide 14: deletions are shown as ACTTCCTAA vs ACTT-CTAA and ACTT---AA, where nucleotides are removed. Indels = one or more nucleotides being inserted or deleted."
+ },
+ {
+  "type": "mcq",
+  "q": "Reference: ACTTCCTAATCC---------TATCC. Variant: ACTTCCTAATCCTCCTCCTCCTATCC, with the extra copies labeled R1, R2, R3 (Slide 14). What does this example show?",
+  "options": [
+   "A chromosomal inversion",
+   "A tandem repeat/duplication",
+   "A chromosomal translocation",
+   "A single nucleotide polymorphism"
+  ],
+  "answer": 1,
+  "explanation": "Slide 14: 'Tandem repeats/duplications': a short unit (TCC) repeated back-to-back three times (R1, R2, R3)."
+ },
+ {
+  "type": "mcq",
+  "q": "In the 'Macroinsertion' figure on Slide 15, what happens?",
+  "options": [
+   "Chromosomes 4 and 20 fuse into one chromosome",
+   "A segment of chromosome 4 is copied next to itself",
+   "A segment of chromosome 4 is inserted into chromosome 20",
+   "Chromosome 4 loses a segment that is never re-attached anywhere"
+  ],
+  "answer": 2,
+  "explanation": "Slide 15: Macroinsertion: a segment of chromosome 4 (before) ends up inserted in chromosome 20 (after). The slide also shows a deletion (segment lost from chromosome 4) and a duplication (segment repeated on chromosome 4)."
+ },
+ {
+  "type": "mcq",
+  "q": "Which definition of a chromosomal translocation matches Slide 16?",
+  "options": [
+   "A chromosome breaks and the pieces re-attach to different chromosomes",
+   "A single base is substituted for another base",
+   "Extra copies of a DNA segment are added in tandem",
+   "A segment breaks off and reattaches to the same chromosome in reverse orientation"
+  ],
+  "answer": 0,
+  "explanation": "Slide 16: Translocation = a chromosome breaks and the (typically two) fragmented pieces re-attach to different chromosomes.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "A segment breaks off chromosome 4 and reattaches to chromosome 4 in reverse orientation. According to Slide 16, this is:",
+  "options": [
+   "A copy number variation",
+   "A translocation",
+   "An inversion",
+   "A macroinsertion"
+  ],
+  "answer": 2,
+  "explanation": "Slide 16: Inversion = a segment breaks off and reattaches within the same chromosome, but in reverse orientation. A translocation re-attaches pieces to DIFFERENT chromosomes."
+ },
+ {
+  "type": "mcq",
+  "q": "How does Slide 17 define copy number variation (CNV)?",
+  "options": [
+   "A reversal of a DNA segment within one chromosome",
+   "A one-nucleotide substitution present in at least 1% of people",
+   "The number of copies of a DNA segment varies among individuals",
+   "The exchange of segments between two different chromosomes"
+  ],
+  "answer": 2,
+  "explanation": "Slide 17: CNV = the number of copies of a specific segment of DNA varies among different individuals' genomes.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the Slide 17 figure, Individual 2 has 5 repeats of a segment on the maternal chromosome and 1 on the paternal chromosome, while Individual 1 has 3 and 3. What does this illustrate?",
+  "options": [
+   "Single nucleotide polymorphism",
+   "Copy number variation",
+   "Chromosomal inversion",
+   "Reciprocal translocation"
+  ],
+  "answer": 1,
+  "explanation": "Slide 17: the figure compares the number of repeats of a segment per chromosome (Ind. 1: 3/3; Ind. 2: 5/1; Ind. 3: 3/5) to illustrate copy number variation."
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 18, much of the variation observed among individuals is:",
+  "options": [
+   "Essentially selectively neutral",
+   "Strongly harmful and actively selected against",
+   "Caused mainly by environmental DNA damage",
+   "Mostly beneficial and spreading quickly"
+  ],
+  "answer": 0,
+  "explanation": "Slide 18: much of the variation among individuals must have little beneficial or detrimental effect and be essentially selectively neutral."
+ },
+ {
+  "type": "mcq",
+  "q": "Which reason does Slide 18 give for why most observed variation is selectively neutral?",
+  "options": [
+   "Mutations happen only in non-coding regions of DNA",
+   "DNA repair corrects all harmful mutations before birth",
+   "Neutral mutations arise far more often than any other kind of mutation",
+   "Harmful mutations are screened out; advantageous ones are rare"
+  ],
+  "answer": 3,
+  "explanation": "Slide 18: Why? Deleterious mutations are screened out, and advantageous mutations are rare."
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 19, what does pharmacogenomics study?",
+  "options": [
+   "How organs absorb, distribute and excrete a drug over time",
+   "How new drug molecules are designed and synthesized",
+   "How drug safety is monitored after market approval",
+   "Gene variations among people that affect drug response"
+  ],
+  "answer": 3,
+  "explanation": "Slide 19: 'Pharmacogenomics studies gene variations among individuals and groups of people that affect the responses to medication.' (Safety monitoring after approval is pharmacovigilance, Slide 26.)",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Three patients with different genetic polymorphisms take the same drug: one is cured, one gets no benefit, one has a severe side effect. Which field on Slide 19 studies this?",
+  "options": [
+   "Epigenomics",
+   "Pharmacogenomics",
+   "Pharmacokinetics",
+   "Pharmacovigilance"
+  ],
+  "answer": 1,
+  "explanation": "Slide 19: the figure shows one drug treatment leading to 'Effective cure', 'Non effectiveness' or 'Severe side effect' depending on genetic polymorphism. Pharmacogenomics studies these gene-based differences in medication response."
+ },
+ {
+  "type": "mcq",
+  "q": "What does the FDA guideline on Slide 21 recommend about genomic sample acquisition in clinical development?",
+  "options": [
+   "Strongly encouraged in all phases and studies",
+   "Only in Phase III confirmatory trials with large samples",
+   "Only after the drug has reached the market",
+   "Only in trials of rare genetic diseases"
+  ],
+  "answer": 0,
+  "explanation": "Slide 21: genomics can improve drug efficacy and accelerate precision healthcare. With advances in science, there is a need to maximize the value of collected samples and data, so genomic sample acquisition is strongly encouraged in all phases and studies of clinical development.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which of the following is NOT one of the five potentials of genomics-based clinical trials listed on Slide 22?",
+  "options": [
+   "Increased patient engagement",
+   "Patient stratification",
+   "Removing the need for drug labelling",
+   "Contributing to the future of personalized research"
+  ],
+  "answer": 2,
+  "explanation": "Slide 22 lists: account for sources of variability; patient stratification; building global research platforms; increased patient engagement; contributing to the future of personalized research.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Per Slide 23, the FDA says identifying genomic biomarkers underlying variability in drug response may be valuable for which purposes?",
+  "options": [
+   "Cutting sample size, skipping follow-up and waiving consent",
+   "Optimizing therapy, designing efficient studies, informing labelling",
+   "Replacing physicians, nurses and pharmacists in prescribing",
+   "Setting drug prices, extending patents and planning marketing"
+  ],
+  "answer": 1,
+  "explanation": "Slide 23 (FDA quote): genomic biomarkers 'may be valuable to optimize patient therapy, design more efficient studies and inform drug labelling'. Genetic differences in participants let scientists identify biomarkers associated with clinical outcome."
+ },
+ {
+  "type": "mcq",
+  "q": "A sponsor uses genomic profiles to split recruits into subgroups and enroll the best candidates. According to Slide 24, what benefit is expected?",
+  "options": [
+   "Faster trials; ineffective therapies dropped earlier",
+   "Longer trials that include many more patients overall",
+   "Complete prevention of all side effects in the trial",
+   "No further need for regulatory approval of the drug"
+  ],
+  "answer": 0,
+  "explanation": "Slide 24 (Patient Stratification): genomics distinguishes patients into subgroups to identify the best candidates. This speeds up trials and eliminates ineffective therapies earlier, getting products to market sooner and reducing costs."
+ },
+ {
+  "type": "mcq",
+  "q": "A rare-disease trial that uses genomic stratification struggles because finding eligible patients takes too long. Which approach does Slide 25 suggest?",
+  "options": [
+   "Build research platforms with partners to broaden reach",
+   "Drop the stratification and enroll every patient who applies",
+   "Recruit only from a single national referral hospital",
+   "Shorten the follow-up period for each enrolled patient"
+  ],
+  "answer": 0,
+  "explanation": "Slide 25 (Building global research platforms): stratification can lengthen patient identification, e.g., for rare diseases. Researchers can build research platforms with partnerships and collaborative initiatives to gain broader reach and increase awareness of trials."
+ },
+ {
+  "type": "mcq",
+  "q": "How is pharmacovigilance defined on Slide 26?",
+  "options": [
+   "Monitoring medicine safety and acting to reduce risks and increase benefits",
+   "Studying gene variants that change how patients respond to drugs",
+   "Splitting trial patients into genomic subgroups before enrollment",
+   "Sharing genomic trial data across international research platforms"
+  ],
+  "answer": 0,
+  "explanation": "Slide 26: pharmacovigilance = the process and science of monitoring the safety of medicines and taking action to reduce the risks and increase the benefits of medicines.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 26, what increases patient engagement when genomics is integrated into trials?",
+  "options": [
+   "Fewer study visits and less contact with the team",
+   "Shorter and simpler informed consent forms",
+   "Result interpretation and ongoing support for patients",
+   "Paying participants more for each study visit"
+  ],
+  "answer": 2,
+  "explanation": "Slide 26: result interpretation and ongoing support for patient groups increase engagement. This raises involvement and efficiency and creates chances to contact patients for future trials or pharmacovigilance."
+ },
+ {
+  "type": "mcq",
+  "q": "According to Slide 27, wider adoption of genomics in clinical trials can contribute to the future of personalized medicine research mainly through:",
+  "options": [
+   "Data sharing",
+   "Removing control groups",
+   "Lower drug prices",
+   "Fewer trial phases"
+  ],
+  "answer": 0,
+  "explanation": "Slide 27: as genomics in clinical trials becomes more widespread, it can contribute to the future of personalized medicine research with data sharing."
+ },
+ {
+  "type": "mcq",
+  "q": "What is the subject of the ICH E18 guidance (基因組採樣與基因組數據管理指引) cited on Slide 28?",
+  "options": [
+   "Good clinical practice for medical device trials",
+   "Pharmacovigilance reporting for already-marketed drugs",
+   "Genomic sampling and management of genomic data",
+   "Electronic health record interoperability standards"
+  ],
+  "answer": 2,
+  "explanation": "Slide 28: 'E18 Genomic Sampling and Management of Genomic Data Guidance for Industry' (FDA, March 2018). Taiwan's Chinese version, ICH E18：基因組採樣與基因組數據管理指引, is dated 111年12月."
+ },
+ {
+  "type": "mcq",
+  "q": "When was the FDA's E18 'Genomic Sampling and Management of Genomic Data' guidance for industry issued, according to Slide 28?",
+  "options": [
+   "April 2003",
+   "March 2018",
+   "March 2022",
+   "October 2024"
+  ],
+  "answer": 1,
+  "explanation": "Slide 28: FDA E18 guidance, MARCH 2018. (The Taiwan Chinese version is dated 111年12月.)"
+ }
+]

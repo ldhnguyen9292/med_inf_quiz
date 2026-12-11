@@ -13,8 +13,13 @@ LECTURES = [
     ("public_health", 6, "Public Health Informatics", "midterm"),
     ("cdss", 7, "Clinical Decision-Support Systems", "midterm"),
     ("telehealth", 8, "Telehealth & Wearables", "midterm"),
-    # Final (week 10-15): add data/<slug>.json, then declare it here
-    # ("infrastructure", 10, "Health Information Infrastructure", "final"),
+    # Final (week 10-15). W10 and W11 were swapped in class.
+    ("genome", 10, "Genomics & Biomedicine", "final"),
+    ("infrastructure", 11, "Health Information Infrastructure", "final"),
+    ("bioinformatics", 12, "Bioinformatics", "final"),
+    ("data_analysis", 13, "Biomedical Data Resources & Analysis", "final"),
+    ("sequencing", 14, "Bioinformation Technology I (Intro to Sequencing)", "final"),
+    # ("w15", 15, "Bioinformation Technology II", "final"),  # lecture 12/16
 ]
 
 def check(q, where):

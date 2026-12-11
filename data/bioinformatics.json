@@ -1,0 +1,772 @@
+[
+  {
+    "type": "mcq",
+    "q": "According to slide 4, the 'Informatics' half of the word bioinformatics refers to:",
+    "options": [
+      "Technologies for information management",
+      "Statistical methods for clinical trials",
+      "Laboratory instruments for DNA sequencing",
+      "Hospital systems for patient billing and admissions"
+    ],
+    "answer": 0,
+    "explanation": "Slide 4: Bioinformatics = 'Bio' (biological) + 'Informatics' (technologies for information management).",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "In the biomedical informatics spectrum (slide 5), bioinformatics corresponds to which level of study?",
+    "options": [
+      "Individual patients in clinical care settings",
+      "Tissues and organs",
+      "Molecular and cellular processes",
+      "Populations and society"
+    ],
+    "answer": 2,
+    "explanation": "Slide 5: Bioinformatics sits at the 'Molecular and Cellular Processes' end; imaging informatics = tissues and organs; clinical informatics = individuals; public health informatics = populations and society."
+  },
+  {
+    "type": "mcq",
+    "q": "Which term–definition pairing matches slide 6?",
+    "options": [
+      "Chromosome – the complete set of all the genes in an organism",
+      "Genome – DNA that is tightly wound into a compact structure",
+      "Gene – a small section of DNA that codes for a particular trait",
+      "Nucleus – the very material that makes up genes and chromosomes"
+    ],
+    "answer": 2,
+    "explanation": "Slide 6: a GENOME is a complete set of genes; a CHROMOSOME is tightly wound DNA; the NUCLEUS is where DNA is stored in eukaryotic cells; a GENE is a small section of DNA coding for a trait (e.g., freckles)."
+  },
+  {
+    "type": "mcq",
+    "q": "On slide 7, the step that converts an mRNA sequence (e.g., UCA GAG GUG...) into a peptide chain (Ser-Glu-Val...) is called:",
+    "options": [
+      "Hybridization",
+      "Replication",
+      "Translation",
+      "Transcription"
+    ],
+    "answer": 2,
+    "explanation": "Slide 7: DNA → (transcription) → mRNA → (translation) → peptide chain/protein."
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 8 names two main developments that created opportunities for information technology in biology. Which is one of them?",
+    "options": [
+      "Nationwide adoption of electronic health records in hospitals",
+      "A sharp fall in the cost of running randomized clinical trials",
+      "Growing computing power for information storage and analysis",
+      "Legislation requiring all genomic data to be shared openly"
+    ],
+    "answer": 2,
+    "explanation": "Slide 8: 1st = progress in understanding how biological molecules are built and function (Sanger methods/Human Genome Project, NGS); 2nd = parallel increase in the availability of computing power for information storage, retrieval, and analysis.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "According to slide 9 (data from 2022), roughly how many sequences does GenBank contain?",
+    "options": [
+      "More than 500 million",
+      "More than 35 million",
+      "More than 200,000",
+      "More than 2,000 million"
+    ],
+    "answer": 0,
+    "explanation": "Slide 9: GenBank >500 million sequences; PubMed >35 million citations; PDB >200,000 structures; GEO >5,000,000 arrayed samples (2022)."
+  },
+  {
+    "type": "mcq",
+    "q": "Which database–content pairing is correct according to slide 9?",
+    "options": [
+      "PDB – over 500 million nucleotide sequences",
+      "GEO – over 200,000 three-dimensional structures",
+      "GenBank – over 5,000,000 arrayed samples",
+      "PubMed – over 35 million literature citations"
+    ],
+    "answer": 3,
+    "explanation": "Slide 9: PubMed >35 million citations; GenBank >500 million sequences; PDB 3D data for >200,000 protein sequences; GEO >5,000,000 arrayed samples."
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 10 says the massive volume of new biological information continues to do several things. Which is NOT one of them?",
+    "options": [
+      "Threaten to overwhelm current data analysis capabilities",
+      "Reduce the computational burden of biological research",
+      "Create significant challenges for computational processing",
+      "Revolutionize our understanding of human biology"
+    ],
+    "answer": 1,
+    "explanation": "Slide 10: the data volume revolutionizes understanding of human biology, creates challenges for computational processing, and threatens to overwhelm data analysis capabilities — so bioinformatics is becoming critical for 21st-century medicine."
+  },
+  {
+    "type": "mcq",
+    "q": "On slide 11, biomarkers that give 'prognostic' information tell patients about:",
+    "options": [
+      "The pharmacological activity of a drug",
+      "Their future risk of developing cancer",
+      "The rapid identification of a disease",
+      "The probable outcome of a disease"
+    ],
+    "answer": 3,
+    "explanation": "Slide 11: biomarkers support diagnosis (identification), prognosis (probable outcome of a disease), risk prediction, targeted therapy (personalized medicine) and drug design/discovery."
+  },
+  {
+    "type": "mcq",
+    "q": "An oncologist chooses a targeted drug because a patient's tumour carries a specific biomarker. Slide 11 labels this benefit as:",
+    "options": [
+      "Disease risk prediction",
+      "Personalized medicine",
+      "Prognostic information",
+      "Rapid diagnosis"
+    ],
+    "answer": 1,
+    "explanation": "Slide 11: 'For selection of targeted therapies based on individual responses: personalized medicine.'"
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 13 associates ab initio gene identification with which approach?",
+    "options": [
+      "Generalized Hidden Markov Models (e.g., GeneScan)",
+      "Dynamic programming (Needleman & Wunsch)",
+      "K-means clustering of microarray expression profiles",
+      "Minimal RMSD superposition (MinRMS)"
+    ],
+    "answer": 0,
+    "explanation": "Slide 13 (Computations in bioinformatics): Ab initio gene identification — Generalized Hidden Markov Model — GeneScan, etc."
+  },
+  {
+    "type": "mcq",
+    "q": "According to slide 14, the GOAL of sequence alignment is to:",
+    "options": [
+      "Map metabolites onto a reference pathway diagram",
+      "Measure how strongly a gene is expressed in a tissue",
+      "Determine the evolutionary relationship between two sequences",
+      "Predict the three-dimensional coordinates of every protein atom"
+    ],
+    "answer": 2,
+    "explanation": "Slide 14 Goal: sequence comparison to determine evolutionary relationship between the similarity of 2 sequences, to classify protein families and find orthologues that help identify protein functions.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Slide 14 states the PROBLEM in sequence alignment is that solving correct biological alignments requires:",
+    "options": [
+      "Knowledge about molecule evolution that we typically lack",
+      "Computing power that is not yet available to most labs",
+      "Crystals of the protein, which are often very hard to grow",
+      "Labelled training data for every protein family"
+    ],
+    "answer": 0,
+    "explanation": "Slide 14 Problem: solving correct biological alignments requires knowledge about molecule evolution that we typically do not have. Solution: well-established algorithms for the mathematically optimal alignment."
+  },
+  {
+    "type": "mcq",
+    "q": "The well-established algorithms for optimal pairwise alignment (slide 14) require which inputs?",
+    "options": [
+      "Expression profiles and class labels",
+      "Sequences and a scoring system",
+      "3D structures and a reference genome",
+      "Pathway maps and drug labels"
+    ],
+    "answer": 1,
+    "explanation": "Slide 14 Solution: algorithms for finding the mathematically optimal alignment of two sequences; these require sequences and scoring system.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "In the 'Attack of the -logues' diagram (slide 15), species1:ftA and species2:ftA, which diverged through a speciation event, are:",
+    "options": [
+      "Orthologues",
+      "Pseudogenes",
+      "Out-paralogues",
+      "In-paralogues"
+    ],
+    "answer": 0,
+    "explanation": "Slide 15: genes separated by speciation (species1:ftA vs species2:ftA) are orthologues; copies created by duplication within a species (ftA vs ftA′) are in-paralogues."
+  },
+  {
+    "type": "mcq",
+    "q": "Which pairing of alignment type and algorithm is correct (slide 16)?",
+    "options": [
+      "Local – Smith & Waterman (1981)",
+      "Global – Altschul et al. (1990)",
+      "Global – Smith & Waterman (1981)",
+      "Local – Needleman & Wunsch (1970)"
+    ],
+    "answer": 0,
+    "explanation": "Slide 16: Dynamic programming → Global alignment (Needleman & Wunsch, 1970) and Local alignment (Smith & Waterman, 1981).",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Both the global and local pairwise alignment algorithms on slides 16 and 20 are based on:",
+    "options": [
+      "Hierarchical clustering",
+      "Supervised classification",
+      "Hidden Markov models",
+      "Dynamic programming"
+    ],
+    "answer": 3,
+    "explanation": "Slides 16 & 20: the algorithms for determining optimal sequence alignments are based on dynamic programming.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which statement about LOCAL alignment is correct according to slide 18?",
+    "options": [
+      "It suits only sequences of about equal length",
+      "It must contain all letters of both sequences",
+      "Any two sequences can be locally aligned",
+      "It always aligns sequences from end to end"
+    ],
+    "answer": 2,
+    "explanation": "Slide 18: local alignment aligns a substring of the query to a substring of the target; any 2 sequences can be locally aligned. Global alignment contains all letters, aligns end to end, and suits sequences of similar length.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "A researcher wants to find a conserved motif shared by two distantly related proteins. Per slide 19, the best choice is:",
+    "options": [
+      "Hierarchical clustering of the two proteins",
+      "Local alignment, e.g., BLAST",
+      "Gene expression microarray comparison",
+      "Global alignment, e.g., FastA"
+    ],
+    "answer": 1,
+    "explanation": "Slide 19: local alignment suits more divergent/distantly related sequences and finding conserved patterns, domains or motifs (e.g., BLAST, still popular)."
+  },
+  {
+    "type": "mcq",
+    "q": "According to slide 19, what is the lasting legacy of FastA, which is 'no more used'?",
+    "options": [
+      "The scoring matrix used inside every BLAST run",
+      "The flat-file record format used by GenBank",
+      "The dendrogram display used for hierarchical clustering",
+      "The FastA format, now ubiquitous in bioinformatics"
+    ],
+    "answer": 3,
+    "explanation": "Slide 19: FastA — no more used; its legacy is the FastA format, which is now ubiquitous in bioinformatics. BLAST is still popular."
+  },
+  {
+    "type": "mcq",
+    "q": "In the alignment scoring system (slide 20), a 'partial match' refers to amino acids that:",
+    "options": [
+      "Fall below the score threshold set by BLAST",
+      "Mark a place where one sequence had a deletion or insertion",
+      "Are not mutated and therefore align perfectly",
+      "Are mutated but keep overall biophysical properties"
+    ],
+    "answer": 3,
+    "explanation": "Slide 20: exact matches = not mutated, align perfectly; partial matches = mutated but preserved overall biophysical properties; gaps = deletion or insertion.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "What is the principle of the Smith-Waterman matrix (slide 21)?",
+    "options": [
+      "Repeatedly join the two closest sequences to build a guide tree",
+      "Scan a database for short words, then extend the hits",
+      "Superimpose two structures and minimize their RMSD",
+      "Build a similarity matrix, then find the highest-scoring path"
+    ],
+    "answer": 3,
+    "explanation": "Slide 21: Smith-Waterman — first described local alignment algorithm using dynamic programming; calculate a similarity matrix between 2 sequences, then find the optimal path that maximizes the similarity score.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "In the worked local-alignment example (slides 23–24: AAG vs GAAGGC, match = +2, gap penalty d = −5), what is the highest score in the matrix?",
+    "options": [
+      "6",
+      "10",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Slide 24: the traceback path goes 2 → 4 → 6 (A-A, A-A, G-G), giving the optimal local alignment -AAG-- / GAAGGC with maximum score 6."
+  },
+  {
+    "type": "mcq",
+    "q": "Which is NOT a property of BLAST listed on slide 25?",
+    "options": [
+      "It is a very fast algorithm",
+      "It can search extremely large databases",
+      "It is sufficiently sensitive and selective for most purposes",
+      "It needs careful parameter tuning for each search"
+    ],
+    "answer": 3,
+    "explanation": "Slide 25: BLAST is very fast, can search extremely large databases, is sufficiently sensitive and selective for most purposes, and robust — the default parameters can usually be used.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "BLAST (Basic Local Alignment Search Tool) was published by Altschul et al. in which year (slide 25)?",
+    "options": [
+      "1995",
+      "1990",
+      "1970",
+      "1981"
+    ],
+    "answer": 1,
+    "explanation": "Slide 25: Altschul et al., Basic local alignment search tool, J. Mol. Biol. 1990. (1970 = Needleman & Wunsch; 1981 = Smith & Waterman; 1995 = KEGG.)"
+  },
+  {
+    "type": "mcq",
+    "q": "In the BLAST algorithm (slide 26), what is the FINAL step?",
+    "options": [
+      "Evaluate the significance of each remaining match",
+      "Scan the database for matches of the words",
+      "Extend the matches and filter by a score threshold",
+      "Perform Smith-Waterman to get an alignment"
+    ],
+    "answer": 3,
+    "explanation": "Slide 26: 1) list all words; 2) augment with similar words; 3) scan database; 4) extend and filter by score threshold; 5) evaluate significance; 6) perform Smith-Waterman to get an alignment.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "You have a nucleotide query and want to search a PROTEIN database using its conceptual protein translations. Which BLAST program fits (slide 27)?",
+    "options": [
+      "blastn",
+      "blastp",
+      "blastx",
+      "tblastn"
+    ],
+    "answer": 2,
+    "explanation": "Slide 27: blastn = nucleotide vs nucleic acids; blastp = protein vs proteins; blastx = translated nucleotide query vs proteins; tblastn = protein query vs translated nucleotide database; tblastx = translated vs translated."
+  },
+  {
+    "type": "mcq",
+    "q": "Which statement about GenBank (slide 29) is correct?",
+    "options": [
+      "It was formed by Kanehisa Laboratories in 1995",
+      "It stores small molecules of fewer than 100 atoms",
+      "It is usually the first stop for a scientist",
+      "It is a curated database of pathway maps"
+    ],
+    "answer": 2,
+    "explanation": "Slide 29: GenBank by NCBI — one of the largest gene databases, formed since 1982, directly linked to the Human Genome Sequencing project, can be searched efficiently and is usually the first stop for a scientist."
+  },
+  {
+    "type": "mcq",
+    "q": "A researcher wants to look up known SNPs and mutations around a gene on the human genome, with comparative maps to other organisms. Which resource fits slide 31?",
+    "options": [
+      "KEGG pathway maps",
+      "UCSC Genome Browser",
+      "Gene Expression Omnibus",
+      "Cambridge Structural Database"
+    ],
+    "answer": 1,
+    "explanation": "Slide 31: UCSC Genome Browser — search specific sequences in the UCSC version of the human genome; annotations include known variations (mutations and SNPs), genes, comparative maps with other organisms."
+  },
+  {
+    "type": "mcq",
+    "q": "Why are 3D structure models described as 'incredibly valuable resources' (slide 33)?",
+    "options": [
+      "Structures are cheaper to obtain than DNA sequences",
+      "Structures remove the need for experimental validation",
+      "Structure often yields detailed insight into biological function",
+      "Structures can now be predicted reliably for every known protein"
+    ],
+    "answer": 2,
+    "explanation": "Slide 33: an understanding of structure often yields detailed insights about biological function; physical interactions between molecules determine what happens in a cell; physical properties of therapeutic agents are key to how they interact with targets."
+  },
+  {
+    "type": "mcq",
+    "q": "How does slide 34 compare sequence data with 3D structure data?",
+    "options": [
+      "Both data types are equally cheap and easy to obtain",
+      "Structures can now be experimentally solved for all macromolecules",
+      "Sequence data is now harder to store than structure data",
+      "Structure data is much more difficult and expensive to obtain"
+    ],
+    "answer": 3,
+    "explanation": "Slide 34: sequence information is becoming inexpensive and easy to store, whereas 3D structure information is much more difficult and expensive to obtain; not all 3D structures can be solved.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "What is the correct order of the X-ray crystallography workflow shown on slide 35?",
+    "options": [
+      "Crystal → diffraction pattern → electron density map → protein model",
+      "Solution sample → radio-frequency signal → NMR spectrum → protein model",
+      "Crystal → electron density map → diffraction pattern → protein model",
+      "Diffraction pattern → crystal → protein model → electron density map"
+    ],
+    "answer": 0,
+    "explanation": "Slide 35: X-ray crystallography — crystalline atoms diffract incident X-rays; the figure shows crystal → diffraction pattern → electron density map → protein model."
+  },
+  {
+    "type": "mcq",
+    "q": "Which structural-biology technique is also routinely used in medical imaging, as in MRI (slide 36)?",
+    "options": [
+      "Nuclear magnetic resonance (NMR)",
+      "DNA microarray",
+      "Single-crystal X-ray crystallography",
+      "Structural alignment"
+    ],
+    "answer": 0,
+    "explanation": "Slide 36: NMR — solution NMR determines structures of molecules; solid-state NMR characterizes organic, inorganic and hybrid materials; NMR is routinely used in magnetic resonance imaging (MRI)."
+  },
+  {
+    "type": "mcq",
+    "q": "Which is a DISADVANTAGE of NMR compared with X-ray crystallography (slide 37)?",
+    "options": [
+      "Limited maximum molecular weight (about 60 kD)",
+      "Crystals of the protein are needed",
+      "Artefacts can arise from the crystallization step",
+      "The structure is only a static average"
+    ],
+    "answer": 0,
+    "explanation": "Slide 37: NMR disadvantages — highly concentrated solution (≥1 mM), isotope substitution (13C, 15N), limited maximum weight (~60 kD). Crystals needed, crystallization artefacts and static average are X-ray disadvantages."
+  },
+  {
+    "type": "mcq",
+    "q": "A team wants to study the dynamic conformations of a small protein in solution without growing crystals. Per slide 37, which method suits this?",
+    "options": [
+      "MinRMS structural alignment",
+      "BLAST homology search",
+      "X-ray crystallography",
+      "NMR spectroscopy"
+    ],
+    "answer": 3,
+    "explanation": "Slide 37: NMR advantages — no crystals needed, conformation of protein in solution, dynamic aspects (conformation ensemble view). X-ray advantages — high resolution (up to 0.5 Å), no protein mass limit."
+  },
+  {
+    "type": "mcq",
+    "q": "According to slide 38, a reliable structural model can be built by analogy when two proteins share what level of sequence identity (and one structure is known)?",
+    "options": [
+      "Exactly 25–40%",
+      "More than 40%",
+      "More than 90% only",
+      "Less than 25%"
+    ],
+    "answer": 1,
+    "explanation": "Slide 38: >40% sequence identity with one known structure → reliable model by analogy; when similarity is <25%, performance is much less reliable.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which is NOT one of the three key questions for structural biology within bioinformatics (slides 39–41)?",
+    "options": [
+      "How can we extend limited structural data using sequences?",
+      "How can we sequence a whole genome more cheaply?",
+      "How should structures be grouped for classification?",
+      "How can we analyze structures to learn their function?"
+    ],
+    "answer": 1,
+    "explanation": "Slides 39–41: (1) analyze structures to learn associated function; (2) extend limited structural data using sequence databases of related proteins; (3) group structures for classification.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which resource classifies proteins based on shape and function (slide 41)?",
+    "options": [
+      "Comparative map tracks of the UCSC Genome Browser",
+      "KEGG BRITE hierarchies",
+      "SCOP (Structural Classification of Proteins)",
+      "GEO Profiles"
+    ],
+    "answer": 2,
+    "explanation": "Slide 41: one interesting resource is the Structural Classification of Proteins (SCOP), which classifies proteins based on shape and function; choices range from purely functional to purely structural criteria."
+  },
+  {
+    "type": "mcq",
+    "q": "Structural alignment (slide 42) is used mainly to:",
+    "options": [
+      "Judge whether two structures share common ancestry",
+      "Translate mRNA codons into amino acids",
+      "Assign drugs to disease pathway maps",
+      "Count how many sequencing reads map to each gene in a sample"
+    ],
+    "answer": 0,
+    "explanation": "Slide 42: structural alignment computationally analyzes similarities and differences between 2 structures, determines whether they share a common ancestry, and shows how their functions were refined during evolution."
+  },
+  {
+    "type": "mcq",
+    "q": "Which statement about MinRMS is correct (slide 43)?",
+    "options": [
+      "It yields a family of alignments with different residue match counts",
+      "It aligns two DNA sequences using a hidden Markov model",
+      "It clusters genes into k groups based on their expression profiles over time",
+      "It is a database of small molecules under 100 atoms"
+    ],
+    "answer": 0,
+    "explanation": "Slide 43: MinRMS finds minimal RMSD alignments of 2 protein structures; it generates a family of alignments, each with a different number of residue matches, useful for local regions of similarity in multi-domain proteins."
+  },
+  {
+    "type": "mcq",
+    "q": "In MinRMS (slide 44), what is used as the overall score for an alignment?",
+    "options": [
+      "The E-value of the best database hit",
+      "The number of exact amino acid matches",
+      "The height of the node where the dendrogram joins",
+      "The minimum average RMSD for all matched atoms"
+    ],
+    "answer": 3,
+    "explanation": "Slide 44: residues are aligned if their C-alpha carbons are less than a threshold apart; the minimum average RMSD for all matched atoms is the overall score. Steps: limits superpositions → determines potential matched superpositions → evaluates alignment."
+  },
+  {
+    "type": "mcq",
+    "q": "Compared with experimental methods, computational methods for assigning structure-based function (slide 45) are:",
+    "options": [
+      "Fully certain about precise functional details",
+      "More expensive, but publishable in a journal",
+      "More reliable, but more expensive to carry out in the laboratory",
+      "Cheaper, but not enough evidence to publish in a journal"
+    ],
+    "answer": 3,
+    "explanation": "Slide 45: Experimental — more reliable, more expensive, can be published. Computational — guess general function of 60–80% of genes, uncertain about precise details, cheaper, not enough evidence to be published.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Computational structural-similarity methods can guess the general function of what share of all genes (slide 45)?",
+    "options": [
+      "10–20%",
+      "60–80%",
+      "Over 95%",
+      "25–40%"
+    ],
+    "answer": 1,
+    "explanation": "Slide 45: computational methods (structural similarity metrics and assignment of function by similarity to known molecules) can guess general function of 60–80% of all genes."
+  },
+  {
+    "type": "mcq",
+    "q": "A chemist needs the 3D structure of a small drug-like compound of about 40 atoms. Which database fits (slide 47)?",
+    "options": [
+      "Protein Data Bank (PDB)",
+      "Cambridge Structural Database",
+      "GenBank",
+      "Gene Expression Omnibus (GEO) at NCBI"
+    ],
+    "answer": 1,
+    "explanation": "Slide 47: Cambridge Structural Database = small molecules, usually <100 atoms; PDB = macromolecules (lipid, protein, nucleic acid) and micro+macro combinations.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Gene expression is defined on slide 49 as the process by which:",
+    "options": [
+      "Genes are permanently removed from a cell's genome",
+      "DNA is copied so that a cell can divide into two daughter cells",
+      "Two protein structures are superimposed and scored",
+      "Gene information is converted into a functional protein or RNA"
+    ],
+    "answer": 3,
+    "explanation": "Slide 49: gene expression is the process by which the information stored within a gene is converted into a functional gene product such as protein or RNA.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "All your cells contain the same DNA, yet a muscle cell differs from a nerve cell. Slide 50 explains this by:",
+    "options": [
+      "Each cell type carrying its own different genome and set of DNA",
+      "Proteins being made without any mRNA step",
+      "Gene regulation – different genes are turned on in each cell",
+      "Mutations that occur only in muscle cells"
+    ],
+    "answer": 2,
+    "explanation": "Slide 50: only a fraction of genes are expressed (turned on) in each cell; the rest are repressed. The process of turning genes on and off is gene regulation.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which feature belongs to the cDNA microarray rather than the oligonucleotide microarray (slide 53)?",
+    "options": [
+      "One sample on one chip",
+      "Chemically synthesized probes of equal length and density",
+      "Two samples on one chip with competitive hybridization",
+      "Absolute data comparable across arrays"
+    ],
+    "answer": 2,
+    "explanation": "Slide 53: oligo array — chemical synthetic probes of equal length/density, one sample per chip, absolute and cross-comparable data. cDNA array — PCR-made probes of uneven length, two samples per chip (red/green), competitive hybridization, ratio data not easily comparable."
+  },
+  {
+    "type": "mcq",
+    "q": "What is the GOAL of applying machine learning to gene expression data (slide 55)?",
+    "options": [
+      "Find genes expressed similarly, as they are often functionally linked",
+      "Determine the 3D structure of each expressed protein from its sequence",
+      "Store raw microarray images for free public download",
+      "Identify which reads come from orthologues versus paralogues"
+    ],
+    "answer": 0,
+    "explanation": "Slide 55: Background — differential expression under conditions/time points is the focus. Goal — determine which genes are expressed similarly; genes with similar profiles are often functionally associated. Methods — supervised and unsupervised.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Using gene expression data to predict a patient's age as a continuous number is an example of (slide 56):",
+    "options": [
+      "Classification",
+      "Regression",
+      "Hierarchical clustering",
+      "K-means clustering"
+    ],
+    "answer": 1,
+    "explanation": "Slide 56: supervised methods require preconceived knowledge; classification predicts discrete values (male/female, disease/non-disease), regression predicts continuous values (price, salary, age).",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Unsupervised learning (slide 57) is best described as:",
+    "options": [
+      "Aligning two sequences with a gap penalty and scoring matrix",
+      "Finding hidden patterns in unlabeled data without human input",
+      "Predicting known disease labels from a labelled training data set",
+      "Fitting a line to predict continuous values such as salary"
+    ],
+    "answer": 1,
+    "explanation": "Slide 57: unsupervised learning analyzes and clusters unlabeled data sets, discovering hidden patterns without the need for human intervention; methods are hierarchical and K-means clustering."
+  },
+  {
+    "type": "mcq",
+    "q": "Hierarchical clustering of genes (slide 58) is described as:",
+    "options": [
+      "Agglomerative (bottom-up), joining close neighbours into a dendrogram",
+      "Divisive (top-down), repeatedly splitting all genes into k random groups",
+      "Supervised, using disease labels to train a classifier",
+      "Iterative, moving k centroids until they converge"
+    ],
+    "answer": 0,
+    "explanation": "Slide 58: hierarchical clustering builds a dendrogram based on expression profiles; agglomerative (bottom-up): connect closest profiles → build an average profile of the joined profiles → join close neighbours → repeat until the tree is built.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which is a drawback of K-means clustering listed on slide 59?",
+    "options": [
+      "It always produces a full dendrogram covering every gene",
+      "Different initial conditions can give different results",
+      "It needs labelled training data for each gene",
+      "It can only be applied to protein structures"
+    ],
+    "answer": 1,
+    "explanation": "Slide 59: K-means drawbacks — (1) we need to choose k; (2) different initial conditions can give different results. Result: k groups of genes that are regulated similarly.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "Which description of GEO matches slide 61?",
+    "options": [
+      "A curated database of 3D coordinates for biological macromolecules",
+      "A browser for the UCSC version of the human genome with SNP tracks",
+      "A Kanehisa Laboratories knowledge base of pathway maps, modules and drug labels",
+      "NCBI-supported public repository freely sharing high-throughput genomic data"
+    ],
+    "answer": 3,
+    "explanation": "Slide 61: GEO is an international public repository supported by NCBI that archives and freely distributes microarray, NGS and other high-throughput functional genomic data, with tools (GEO DataSets, GEO Profiles) to query and download.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "According to slide 64, why is analysis of biological pathways becoming important for human disease?",
+    "options": [
+      "Comparing healthy vs diseased pathways reveals a disorder's roots",
+      "Pathways allow 3D structures to be solved without crystals",
+      "Pathway maps replace the need for any sequence or expression data",
+      "Pathway analysis is the cheapest way to sequence a genome"
+    ],
+    "answer": 0,
+    "explanation": "Slide 64: Human diseases — compare pathways in a healthy person to the same pathways in a diseased person to discover the roots of the disorder; Health improvement — develop new and more effective drugs."
+  },
+  {
+    "type": "mcq",
+    "q": "Which statement about KEGG matches slide 65?",
+    "options": [
+      "Developed by Kanehisa Laboratories since 1995",
+      "Developed at Cambridge to store small molecules",
+      "Hosted at UC Santa Cruz as a genome browser",
+      "Supported by NCBI and formed since 1982"
+    ],
+    "answer": 0,
+    "explanation": "Slide 65: KEGG (Kyoto Encyclopedia of Genes and Genomes) has been developed by Kanehisa Laboratories since 1995; a reference knowledge base for integrating and interpreting large-scale molecular data sets.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "In KEGG (slide 66), pathway maps, pathway modules and reaction modules belong to which category?",
+    "options": [
+      "Chemical information",
+      "Systems information",
+      "Genomic information",
+      "Health information"
+    ],
+    "answer": 1,
+    "explanation": "Slide 66: Systems information = pathway maps, pathway modules, reaction modules; Genomic = organisms (807 eukaryotes, 7267 bacteria, 400 archaea, viruses); Health = disease-related network elements; Chemical = metabolites and other chemicals."
+  },
+  {
+    "type": "mcq",
+    "q": "In KEGG, the Chemical information category is collectively called ____, and the Health information category integrated with drug labels is called ____ (slide 67).",
+    "options": [
+      "KEGG COMPOUND; KEGG DISEASE",
+      "KEGG GENES; KEGG DRUG",
+      "KEGG LIGAND; KEGG MEDICUS",
+      "KEGG MEDICUS; KEGG LIGAND"
+    ],
+    "answer": 2,
+    "explanation": "Slide 67: the Chemical information category is collectively called KEGG LIGAND; the Health information category integrated with drug labels is called KEGG MEDICUS."
+  },
+  {
+    "type": "mcq",
+    "q": "In the summary table (slide 71), which data type is described as the 'ultimate integrated map'?",
+    "options": [
+      "Sequence (genomics)",
+      "Gene expression (transcriptomics)",
+      "Structure (proteomics)",
+      "Biological pathway"
+    ],
+    "answer": 3,
+    "explanation": "Slide 71: significance — sequence = 'the secret code'; structure = 'implies function'; gene expression = transcriptomics (differentiation); biological pathway = 'ultimate integrated map'.",
+    "star": true
+  },
+  {
+    "type": "mcq",
+    "q": "According to the summary table (slide 71), PyMol, VMD, DeepView and RasMol are visualization tools for which data type?",
+    "options": [
+      "Biological pathway",
+      "Structure (proteomics)",
+      "Gene expression (transcriptomics)",
+      "Sequence (genomics)"
+    ],
+    "answer": 1,
+    "explanation": "Slide 71: structure algorithms — visualization: PyMol, VMD, DeepView, RasMol; prediction: IntFOLD, RaptorX, minRMS."
+  },
+  {
+    "type": "mcq",
+    "q": "Which set of databases does slide 71 list for gene expression (transcriptomics) data?",
+    "options": [
+      "GenBank (or ENA), genome browser",
+      "PDB, Cambridge Structural Database",
+      "GEO, ArrayExpress, TCGA, dbGaP",
+      "KEGG, BioCarta, Reactome"
+    ],
+    "answer": 2,
+    "explanation": "Slide 71: databases — sequence: GenBank (or ENA), genome browser; structure: PDB, Cambridge structural database; gene expression: GEO, arrayExpress, TCGA, dbGaP; pathway: KEGG, BioCarta, Reactome."
+  },
+  {
+    "type": "mcq",
+    "q": "Which algorithms does slide 71 associate with biological pathway data?",
+    "options": [
+      "IntFOLD, RaptorX and minRMS prediction",
+      "Shortest pathway calculation, network analysis, graph theory",
+      "Global and local alignment algorithms such as BLAST and FastA",
+      "Hierarchical clustering and K-means"
+    ],
+    "answer": 1,
+    "explanation": "Slide 71: pathway algorithms — shortest pathway calculation, network analysis, graph theory. Alignment = sequence; clustering = expression; IntFOLD/RaptorX/minRMS = structure."
+  },
+  {
+    "type": "mcq",
+    "q": "Which is NOT one of the future challenges in bioinformatics listed on slide 73?",
+    "options": [
+      "Personalized genome sequences",
+      "Non-coding RNA",
+      "Sequencing the first human genome",
+      "Linkage between molecules, genes and proteins"
+    ],
+    "answer": 2,
+    "explanation": "Slide 73: challenges ahead — non-coding RNA, epigenetics, personalized genome sequences, linkage between molecules/genes/proteins (metabolism), computing power (AI). The completion of the first human genome sequence is 'only the beginning'.",
+    "star": true
+  }
+]
