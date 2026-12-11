@@ -104,7 +104,7 @@ test("unknown room code -> Vietnamese error", async () => {
     const c = client(await listen(h.server));
     await c.send({ t: "join", code: "ZZZZ", name: "X" });
     const e = await c.next(m => m.t === "error");
-    assert.strictEqual(e.msg, "Không tìm thấy phòng");
+    assert.strictEqual(e.msg, "Room not found");
     await c.close();
   } finally { h.server.close(); }
 });
@@ -117,7 +117,7 @@ test("Review Focus 3: a third phone gets 'room full' and the match is unaffected
     const c = client(url);
     await c.send({ t: "join", code: ja.code, name: "Chi" });
     const e = await c.next(m => m.t === "error");
-    assert.strictEqual(e.msg, "Phòng đã đủ 2 người");
+    assert.strictEqual(e.msg, "This room already has 2 players");
     await settle();
     assert.deepStrictEqual(a.inbox, []); assert.deepStrictEqual(b.inbox, []);
     await a.close(); await b.close(); await c.close();
@@ -173,7 +173,7 @@ test("resume with a bad token is refused", async () => {
     const { url, a, b, ja } = await twoPlayers(h);
     const c = client(url);
     await c.send({ t: "resume", code: ja.code, token: "nope" });
-    assert.strictEqual((await c.next(m => m.t === "error")).msg, "Không tìm thấy phòng");
+    assert.strictEqual((await c.next(m => m.t === "error")).msg, "Room not found");
     await a.close(); await b.close(); await c.close();
   } finally { h.server.close(); }
 });
@@ -234,7 +234,7 @@ test("review #2: a global room cap refuses new rooms", async () => {
     const a = client(url), b = client(url);
     await a.send({ t: "create", name: "An" }); await a.next(m => m.t === "joined");
     await b.send({ t: "create", name: "Binh" });
-    assert.strictEqual((await b.next(m => m.t === "error")).msg, "Máy chủ đang bận, thử lại sau");
+    assert.strictEqual((await b.next(m => m.t === "error")).msg, "Server is busy, please try again later");
     assert.strictEqual(h.rooms.size(), 1);
     await a.close(); await b.close();
   } finally { h.server.close(); }
@@ -324,7 +324,7 @@ test("review #5: an idle room closes and tells its players", async () => {
     await settle();
     h.fireNext(within(h, 30 * 60000));
     const m = await a.next(x => x.t === "closed");
-    assert.match(m.msg, /đóng/);
+    assert.match(m.msg, /closed/);
     assert.strictEqual(h.rooms.size(), 0);
     await a.close(); await b.close();
   } finally { h.server.close(); }

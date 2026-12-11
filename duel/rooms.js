@@ -8,11 +8,11 @@ const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 const SETS = new Set(["final", "midterm", "all"]);
 const EMPTY_ROOM_MS = 10 * 60 * 1000;
 const MSG = {
-  notFound: "Không tìm thấy phòng",
-  full: "Phòng đã đủ 2 người",
-  busy: "Máy chủ đang bận, thử lại sau",
-  bad: "Yêu cầu không hợp lệ",
-  idle: "Phòng đã đóng vì lâu không hoạt động",
+  notFound: "Room not found",
+  full: "This room already has 2 players",
+  busy: "Server is busy, please try again later",
+  bad: "Invalid request",
+  idle: "The room was closed after 30 minutes of inactivity",
 };
 
 function createRooms({ bank, now = Date.now, setTimer = setTimeout, clearTimer = clearTimeout,

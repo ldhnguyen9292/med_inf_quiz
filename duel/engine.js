@@ -2,7 +2,7 @@
 // Pure 1v1 duel rules. No sockets, no timers: the caller injects the clock and calls
 // tick() at nextAt(). All "who was first" decisions happen here, in arrival order.
 
-const ANSWER_MS = 10000;
+const ANSWER_MS = 15000;
 const PAUSE_MS = 4000;
 const COUNTDOWN_MS = 3000;
 const MAX_HP = 100;
@@ -42,7 +42,7 @@ class Duel {
 
   join(name) {
     if (this.players.length >= 2) throw new Error("full");
-    this.players.push({ name: String(name || "").slice(0, 20) || "Người chơi", char: null,
+    this.players.push({ name: String(name || "").slice(0, 20) || "Player", char: null,
       hp: MAX_HP, combo: 0, ready: false, connected: true });
     return this.players.length - 1;
   }

@@ -68,14 +68,14 @@
   };
 
   const CHARACTERS = {
-    doctor: { name: "Bác sĩ FHIR", skill: "FHIR Fireball", emoji: "🔥", color: "#ff7a1a",
-      desc: "Ném quả cầu lửa chuẩn HL7 FHIR" },
-    wizard: { name: "Pháp sư Gene", skill: "Double Helix Beam", emoji: "🧬", color: "#7b5cd6",
-      desc: "Bắn tia sáng xoắn kép DNA" },
-    robot: { name: "Robot RAG", skill: "RAG Tornado", emoji: "🌪️", color: "#2f9bff",
-      desc: "Lốc xoáy cuốn theo tài liệu" },
-    ninja: { name: "Ninja BLAST", skill: "BLAST Shuriken", emoji: "⚡", color: "#ffcc00",
-      desc: "Phi tiêu BLAST tìm đúng mục tiêu" },
+    doctor: { name: "Dr. FHIR", skill: "FHIR Fireball", emoji: "🔥", color: "#ff7a1a",
+      desc: "Hurls an HL7 FHIR-standard fireball" },
+    wizard: { name: "Gene Wizard", skill: "Double Helix Beam", emoji: "🧬", color: "#7b5cd6",
+      desc: "Fires a twisting DNA double-helix beam" },
+    robot: { name: "RAG Robot", skill: "RAG Tornado", emoji: "🌪️", color: "#2f9bff",
+      desc: "Spins up a tornado of retrieved documents" },
+    ninja: { name: "BLAST Ninja", skill: "BLAST Shuriken", emoji: "⚡", color: "#ffcc00",
+      desc: "Throws shurikens that always find the best hit" },
   };
   for (const id in CHARACTERS) {
     CHARACTERS[id].svg = () =>

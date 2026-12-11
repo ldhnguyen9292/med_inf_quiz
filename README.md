@@ -16,7 +16,7 @@ Shortcuts: `1–4` / `A–D` pick an option, `Enter` / `→` next question, `←
 
 ## ⚔️ Duel mode (Đấu 1v1)
 Two players battle on their phones: one creates a room and shows a QR code, the other scans it.
-Each question has 10 s; the first correct answer casts the character's skill at the opponent
+Each question has 15 s; the first correct answer casts the character's skill at the opponent
 (combo 1/2/3+ → 15/20/30 damage, more projectiles). 100 HP each; K.O. ends the match and both see
 a review of every question with the explanation. Questions come from `questions.js` (MCQ only).
 

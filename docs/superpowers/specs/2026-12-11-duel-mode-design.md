@@ -15,7 +15,7 @@ own characters, art and course-themed skills. Nothing copied from that site.
   Player 2 scans the QR (or types the code) → joins. Both enter a name and pick a character.
 - Questions: random MCQ from the existing bank (`questions.js`), no repeats within a match.
   Host picks the set: **Final (W10–14, default)**, Midterm, or All.
-- Each round: one question, **10 s**. Each player may answer once.
+- Each round: one question, **15 s** (raised from 10 s on 2026-12-11 after Nguyen found it too fast). Each player may answer once.
   - **First correct answer wins the round** → that player's character casts its skill at
     the opponent, opponent loses HP.
   - A wrong answer locks that player out for the round. If both are wrong, or time runs
@@ -44,7 +44,7 @@ own characters, art and course-themed skills. Nothing copied from that site.
   | robot | 🤖 Robot RAG | RAG Tornado | spinning tornado carrying little document pages |
   | ninja | 🥷 Ninja BLAST | BLAST Shuriken | spinning shurikens with ⚡ sparks |
   Both players may pick the same character (opponent's is mirrored/tinted).
-- UI language: Vietnamese labels; questions stay in English (as in the bank).
+- UI language: **English** (changed from Vietnamese on 2026-12-11 at Nguyen's request); questions are English too.
 - Works on phones (portrait) first; also fine on a laptop.
 
 ## Non-goals

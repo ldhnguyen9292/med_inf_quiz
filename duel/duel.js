@@ -83,7 +83,7 @@
         if (location.search) history.replaceState(null, "", location.pathname);
         break;
       case "error":
-        if (m.resume) resetToHome("Trận đã kết thúc hoặc phòng không còn. Tạo trận mới nhé!");
+        if (m.resume) resetToHome("That match has ended or the room no longer exists. Create a new one!");
         else if (!S.state) resetToHome(m.msg);
         else toast(m.msg);
         break;
@@ -94,11 +94,11 @@
           S.state.players[m.seat].connected = m.connected;
           if (m.left) (S.state.left = S.state.left || [false, false])[m.seat] = true;
         }
-        $("peerWarn").textContent = m.left ? "Đối thủ đã rời trận" : "Đối thủ mất kết nối…";
+        $("peerWarn").textContent = m.left ? "Opponent left the match" : "Opponent disconnected…";
         $("peerWarn").classList.toggle("hidden", m.connected);
         if (S.state && S.state.phase === "lobby") renderLobby();
         if (S.state && S.state.phase === "over") renderOver(S.state.winner, S.state.review);
-        if (!m.connected) toast(m.left ? "Đối thủ đã rời phòng." : "Đối thủ mất kết nối. Chờ 30 giây…");
+        if (!m.connected) toast(m.left ? "Your opponent left." : "Opponent disconnected. Waiting 30 s…");
         break;
       case "event": S.queue = S.queue.then(() => onEvent(m.ev)).catch(console.error); break;
     }
@@ -115,7 +115,7 @@
   }
   function getName() {
     const n = $("nameInput").value.trim();
-    if (!n) { $("homeErr").textContent = "Nhập tên trước nhé!"; $("nameInput").focus(); return null; }
+    if (!n) { $("homeErr").textContent = "Enter your name first!"; $("nameInput").focus(); return null; }
     localStorage.setItem("duel:name", n); $("homeErr").textContent = ""; return n;
   }
   $("setSeg").onclick = e => {
@@ -126,7 +126,7 @@
   $("createBtn").onclick = () => { const n = getName(); if (n) { setBusy(true); connect(() => send({ t: "create", name: n, set: S.set })); } };
   const joinWith = code => {
     const n = getName(); if (!n) return;
-    if (!/^[A-Z]{4}$/.test(code)) { $("homeErr").textContent = "Mã phòng gồm 4 chữ cái."; return; }
+    if (!/^[A-Z]{4}$/.test(code)) { $("homeErr").textContent = "Room codes are 4 letters."; return; }
     setBusy(true);
     connect(() => send({ t: "join", code, name: n }));
   };
@@ -149,18 +149,18 @@
     const who = (p, label) => p
       ? `<div class="who ${p.ready ? "ready" : ""}"><div class="mini">${p.char ? C[p.char].svg() : ""}</div>
           <div class="nm">${esc(p.name)}${label}</div>
-          <div class="st">${!p.connected ? "mất kết nối" : p.ready ? "✓ sẵn sàng" : p.char ? C[p.char].name : "đang chọn…"}</div></div>`
-      : `<div class="who"><div class="mini"></div><div class="nm">?</div><div class="st">Đang chờ đối thủ quét mã…</div></div>`;
-    $("vsRow").innerHTML = who(mine, " (bạn)") + `<div class="vs">VS</div>` + who(other, "");
+          <div class="st">${!p.connected ? "disconnected" : p.ready ? "✓ ready" : p.char ? C[p.char].name : "choosing…"}</div></div>`
+      : `<div class="who"><div class="mini"></div><div class="nm">?</div><div class="st">Waiting for an opponent to scan…</div></div>`;
+    $("vsRow").innerHTML = who(mine, " (you)") + `<div class="vs">VS</div>` + who(other, "");
     $("charGrid").innerHTML = Object.entries(C).map(([id, c]) => `
       <button class="char ${mine.char === id ? "sel" : ""}" data-id="${id}" ${mine.ready ? "disabled" : ""}>
         <div class="art">${c.svg()}</div>
         <div class="cname">${c.name}<span class="skill">${c.emoji} ${c.skill}</span></div>
       </button>`).join("");
     $("readyBtn").disabled = !mine.char || mine.ready || st.players.length < 2;
-    $("readyBtn").textContent = mine.ready ? "✓ Đã sẵn sàng" : "Sẵn sàng";
-    $("lobbyHint").textContent = st.players.length < 2 ? "Chọn nhân vật trong lúc chờ đối thủ."
-      : mine.ready ? "Chờ đối thủ bấm Sẵn sàng…" : mine.char ? `Skill: ${C[mine.char].skill} — ${C[mine.char].desc}` : "Chọn 1 nhân vật để bắt đầu.";
+    $("readyBtn").textContent = mine.ready ? "✓ Ready" : "Ready";
+    $("lobbyHint").textContent = st.players.length < 2 ? "Pick a character while you wait."
+      : mine.ready ? "Waiting for your opponent to get ready…" : mine.char ? `Skill: ${C[mine.char].skill} — ${C[mine.char].desc}` : "Pick a character to start.";
   }
   $("charGrid").onclick = e => { const b = e.target.closest(".char"); if (b && !b.disabled) send({ t: "char", id: b.dataset.id }); };
   $("readyBtn").onclick = () => send({ t: "ready" });
@@ -168,8 +168,8 @@
   $("shareBtn").onclick = async () => {
     const url = inviteUrl();
     try {
-      if (navigator.share) await navigator.share({ title: "Đấu 1v1 Medical Informatics", url });
-      else { await navigator.clipboard.writeText(url); toast("Đã copy link mời"); }
+      if (navigator.share) await navigator.share({ title: "Medical Informatics 1v1 Duel", url });
+      else { await navigator.clipboard.writeText(url); toast("Invite link copied"); }
     } catch {}
   };
 
@@ -193,7 +193,7 @@
     ["fLeft", "fRight"].forEach(id => $(id).className = "fighter " + (id === "fLeft" ? "left" : "right"));
     renderCharacter($("fLeft").querySelector(".body"), L.char);
     renderCharacter($("fRight").querySelector(".body"), R.char);
-    $("nameLeft").textContent = L.name + " (bạn)";
+    $("nameLeft").textContent = L.name + " (you)";
     $("nameRight").textContent = R.name;
     $("peerWarn").classList.toggle("hidden", R.connected !== false);
     updateHud();
@@ -217,7 +217,7 @@
     $("qcard").classList.add("hidden");
     const step = () => {
       const left = Math.ceil((endsAt - serverNow()) / 1000);
-      if (left <= 0) { ov.textContent = "Đấu!"; clearInterval(S.countdownTimer); setTimeout(() => ov.classList.add("hidden"), 500); return; }
+      if (left <= 0) { ov.textContent = "Fight!"; clearInterval(S.countdownTimer); setTimeout(() => ov.classList.add("hidden"), 500); return; }
       ov.textContent = left; ov.classList.remove("hidden");
     };
     step(); S.countdownTimer = setInterval(step, 200);
@@ -227,7 +227,7 @@
     clearInterval(S.countdownTimer); $("countdown").classList.add("hidden");
     $("qcard").classList.remove("hidden");
     S.round = { idx: r.idx, deadline: r.deadline, options: r.options, picked: r.myPick ?? null, done };
-    $("qNum").textContent = "Câu " + r.idx;
+    $("qNum").textContent = "Question " + r.idx;
     $("oppChip").classList.add("hidden");
     $("qText").textContent = r.q;
     $("opts").innerHTML = r.options.map((o, i) =>
@@ -298,7 +298,7 @@
         reveal(ev);
         st.players.forEach((p, i) => { p.combo = i === ev.winner ? ev.combo : 0; });
         if (ev.winner === null) {
-          banner(ev.picks.every(p => p === null) ? "⏰ Hết giờ!" : "Không ai trúng!");
+          banner(ev.picks.every(p => p === null) ? "⏰ Time's up!" : "Nobody scored!");
           updateHud();
           break;
         }
@@ -446,15 +446,15 @@
     const st = S.state; show("over");
     const w = st.players[winner], youWon = winner === me();
     $("winnerArt").innerHTML = w.char ? C[w.char].svg() : "";
-    $("winnerText").textContent = youWon ? "🏆 Bạn thắng!" : `🏆 ${w.name} thắng!`;
+    $("winnerText").textContent = youWon ? "🏆 You win!" : `🏆 ${w.name} wins!`;
     const wins = s => review.filter(r => r.winner === s).length;
     const forfeit = st.players[1 - winner].hp > 0;
-    $("scoreLine").textContent = (forfeit ? "Đối thủ rời trận. " : "") +
-      `${review.length} câu · Bạn trúng ${wins(me())} · ${st.players[opp()].name} trúng ${wins(opp())}`;
+    $("scoreLine").textContent = (forfeit ? (youWon ? "Your opponent left. " : "You left the match. ") : "") +
+      `${review.length} questions · You scored ${wins(me())} · ${st.players[opp()].name} scored ${wins(opp())}`;
     const rm = st.rematch || [false, false], gone = st.left && st.left[opp()];
     $("rematchBtn").disabled = rm[me()] || !!gone;
-    $("rematchBtn").textContent = gone ? "Đối thủ đã rời phòng" : rm[me()] ? "Đang chờ đối thủ…" : rm[opp()] ? "Đối thủ muốn đấu lại!" : "Đấu lại";
-    const myName = "Bạn", oppName = esc(st.players[opp()].name);
+    $("rematchBtn").textContent = gone ? "Opponent left" : rm[me()] ? "Waiting for opponent…" : rm[opp()] ? "Opponent wants a rematch!" : "Rematch";
+    const myName = "You", oppName = esc(st.players[opp()].name);
     $("review").innerHTML = review.map(r => `
       <li><div class="rq">${esc(r.q)}</div>
         ${r.options.map((o, i) => {

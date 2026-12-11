@@ -31,11 +31,11 @@ test("damage by combo", () => {
   assert.deepStrictEqual(damageFor(2), { damage: 20, shots: 2 });
   assert.deepStrictEqual(damageFor(3), { damage: 30, shots: 3 });
   assert.deepStrictEqual(damageFor(5), { damage: 30, shots: 3 });
-  assert.strictEqual(ANSWER_MS, 10000); assert.strictEqual(PAUSE_MS, 4000);
+  assert.strictEqual(ANSWER_MS, 15000); assert.strictEqual(PAUSE_MS, 4000);
   assert.strictEqual(COUNTDOWN_MS, 3000); assert.strictEqual(MAX_HP, 100);
 });
 
-test("both ready -> countdown, then a 10 s question", () => {
+test("both ready -> countdown, then a 15 s question", () => {
   const clock = { t: 0 };
   const d = new Duel({ questions: makeQuestions(5), now: () => clock.t });
   d.join("An"); d.join("Binh");
@@ -49,7 +49,7 @@ test("both ready -> countdown, then a 10 s question", () => {
   clock.t = 3000;
   const q = d.tick().find(e => e.type === "question");
   assert.strictEqual(q.idx, 1);
-  assert.strictEqual(q.deadline, 13000);
+  assert.strictEqual(q.deadline, 18000);
   assert.strictEqual(q.options.length, 4);
   assert.ok(!("correctIndex" in q));
 });
@@ -117,7 +117,7 @@ test("both wrong: round ends at once, nobody moves, combos reset", () => {
 
 test("timeout: nobody answers within 10 s", () => {
   const { d, clock } = setup();
-  clock.t += 10000;
+  clock.t += 15000;
   const r = d.tick().find(e => e.type === "round");
   assert.strictEqual(r.winner, null);
   assert.deepStrictEqual(r.picks, [null, null]);
@@ -135,7 +135,7 @@ test("Review Focus 1: two correct answers in one round -> only the first wins", 
 test("Review Focus 2: stale round, pause, or late answers are ignored", () => {
   const { d, clock } = setup();
   assert.deepStrictEqual(d.answer(0, 2, correctOf(d)), []); // wrong round idx
-  clock.t += 10000; // deadline passed, not yet ticked
+  clock.t += 15000; // deadline passed, not yet ticked
   assert.deepStrictEqual(d.answer(0, 1, correctOf(d)), []);
   d.tick(); // -> pause
   assert.strictEqual(d.phase, "pause");
