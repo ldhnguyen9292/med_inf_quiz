@@ -23,6 +23,9 @@ test("static server serves the quiz and blocks traversal", async () => {
     assert.strictEqual((await fetch(base + "/nope.html")).status, 404);
     assert.strictEqual((await fetch(base + "/server.js")).status, 404);
     assert.strictEqual((await fetch(base + "/.git/config")).status, 404);
+    // Review fix #1: a NUL byte must not crash the process.
+    assert.strictEqual((await fetch(base + "/a%00.html")).status, 404);
+    assert.strictEqual((await fetch(base + "/")).status, 200);
   } finally {
     server.close();
   }

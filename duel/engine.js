@@ -147,6 +147,13 @@ class Duel {
     return [{ type: "over", winner, review: this.review }];
   }
 
+  // Lobby only: free a seat so someone else can take it (the other player moves to seat 0).
+  removePlayer(seat) {
+    if (this.phase !== "lobby" || !this.players[seat]) return false;
+    this.players.splice(seat, 1);
+    return true;
+  }
+
   // The remaining player wins when the other one is gone for good.
   forfeit(seat) {
     if (this.phase === "lobby" || this.phase === "over") return [];

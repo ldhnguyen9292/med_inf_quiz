@@ -13,7 +13,7 @@ const bank = {
 };
 
 // Fake clock + manually fired timers.
-function harness() {
+function harness(opts = {}) {
   const clock = { t: 1000 };
   const timers = new Map(); let nextId = 1;
   const setTimer = (fn, ms) => { const id = nextId++; timers.set(id, { fn, at: clock.t + ms }); return id; };
@@ -25,7 +25,7 @@ function harness() {
     const [id, tm] = list[0];
     timers.delete(id); clock.t = Math.max(clock.t, tm.at); tm.fn();
   };
-  const rooms = createRooms({ bank, now: () => clock.t, setTimer, clearTimer, graceMs: 30000 });
+  const rooms = createRooms({ bank, now: () => clock.t, setTimer, clearTimer, graceMs: 30000, ...opts });
   const server = createServer({ root: path.join(__dirname, ".."), onSocket: ws => rooms.handle(ws) });
   return { clock, timers, fireNext, rooms, server };
 }
@@ -56,7 +56,7 @@ function client(url) {
         setTimeout(() => reject(new Error("timeout waiting")), 2000);
       });
     },
-    close: () => new Promise(r => { ws.on("close", r); ws.close(); }),
+    close: () => new Promise(r => { if (ws.readyState === WebSocket.CLOSED) return r(); ws.on("close", r); ws.close(); }),
   };
 }
 const isEv = type => m => m.t === "event" && m.ev.type === type;
@@ -211,5 +211,121 @@ test("ping -> pong with server time", async () => {
     const p = await c.next(m => m.t === "pong");
     assert.deepStrictEqual([p.c, p.s], [5, 1000]);
     await c.close();
+  } finally { h.server.close(); }
+});
+
+// ---------------- review fixes ----------------
+const within = (h, ms) => v => Math.abs(v.at - h.clock.t - ms) < 5;
+
+test("review #2: creating again on the same socket does not leave rooms behind", async () => {
+  const h = harness();
+  try {
+    const a = client(await listen(h.server));
+    for (let i = 0; i < 5; i++) { await a.send({ t: "create", name: "An" }); await a.next(m => m.t === "joined"); }
+    assert.strictEqual(h.rooms.size(), 1);
+    await a.close();
+  } finally { h.server.close(); }
+});
+
+test("review #2: a global room cap refuses new rooms", async () => {
+  const h = harness({ maxRooms: 1 });
+  try {
+    const url = await listen(h.server);
+    const a = client(url), b = client(url);
+    await a.send({ t: "create", name: "An" }); await a.next(m => m.t === "joined");
+    await b.send({ t: "create", name: "Binh" });
+    assert.strictEqual((await b.next(m => m.t === "error")).msg, "Máy chủ đang bận, thử lại sau");
+    assert.strictEqual(h.rooms.size(), 1);
+    await a.close(); await b.close();
+  } finally { h.server.close(); }
+});
+
+test("review #3: a silent socket is dropped by the heartbeat sweep", async () => {
+  const h = harness({ staleMs: 25000 });
+  try {
+    const { a, b } = await twoPlayers(h);
+    await startMatch(h, a, b);
+    h.clock.t += 26000;
+    await a.send({ t: "ping", c: 1 }); await a.next(m => m.t === "pong");
+    h.rooms.sweep();
+    const peer = await a.next(m => m.t === "peer");
+    assert.deepStrictEqual([peer.seat, peer.connected], [1, false]);
+    await a.close();
+  } finally { h.server.close(); }
+});
+
+test("review #4: leaving the lobby frees the seat for someone else", async () => {
+  const h = harness();
+  try {
+    const { url, a, b, ja } = await twoPlayers(h);
+    await b.send({ t: "leave" });
+    await a.next(m => m.t === "state" && m.players.length === 1);
+    const c = client(url);
+    await c.send({ t: "join", code: ja.code, name: "Chi" });
+    assert.strictEqual((await c.next(m => m.t === "joined")).seat, 1);
+    await a.close(); await b.close(); await c.close();
+  } finally { h.server.close(); }
+});
+
+test("review #4: a lobby player gone past the grace period frees the seat", async () => {
+  const h = harness();
+  try {
+    const { url, a, b, ja } = await twoPlayers(h);
+    await b.close();
+    await a.next(m => m.t === "peer" && !m.connected);
+    h.fireNext(within(h, 30000));
+    await a.next(m => m.t === "state" && m.players.length === 1);
+    const c = client(url);
+    await c.send({ t: "join", code: ja.code, name: "Chi" });
+    await c.next(m => m.t === "joined");
+    await a.close(); await c.close();
+  } finally { h.server.close(); }
+});
+
+test("review #4: host leaving the lobby hands seat 0 to the guest", async () => {
+  const h = harness();
+  try {
+    const { a, b } = await twoPlayers(h);
+    await a.send({ t: "leave" });
+    const s = await b.next(m => m.t === "state" && m.players.length === 1);
+    assert.strictEqual(s.you, 0);
+    await b.send({ t: "char", id: "robot" });
+    const s2 = await b.next(m => m.t === "state" && m.players[0].char === "robot");
+    assert.strictEqual(s2.players[0].name, "Binh");
+    await a.close(); await b.close();
+  } finally { h.server.close(); }
+});
+
+test("review #4: opponent leaving the result screen is announced and blocks rematch", async () => {
+  const h = harness();
+  try {
+    const { a, b, ja } = await twoPlayers(h);
+    await startMatch(h, a, b);
+    const duel = h.rooms.peek(ja.code);
+    while (duel.phase !== "over") {
+      await a.send({ t: "answer", idx: duel.round.idx, option: duel.round.correctIndex });
+      await a.next(isEv("round")); await settle(); h.fireNext(); await settle();
+    }
+    await a.next(isEv("over"));
+    await b.send({ t: "leave" });
+    const peer = await a.next(m => m.t === "peer");
+    assert.deepStrictEqual([peer.seat, peer.left], [1, true]);
+    await a.send({ t: "rematch" });
+    await settle();
+    assert.strictEqual(duel.phase, "over");
+    await a.close(); await b.close();
+  } finally { h.server.close(); }
+});
+
+test("review #5: an idle room closes and tells its players", async () => {
+  const h = harness({ idleMs: 30 * 60000 });
+  try {
+    const { a, b } = await twoPlayers(h);
+    await settle();
+    h.fireNext(within(h, 30 * 60000));
+    const m = await a.next(x => x.t === "closed");
+    assert.match(m.msg, /đóng/);
+    assert.strictEqual(h.rooms.size(), 0);
+    await a.close(); await b.close();
   } finally { h.server.close(); }
 });

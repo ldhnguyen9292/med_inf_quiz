@@ -17,6 +17,7 @@ const BLOCKED_FILES = new Set(["server.js", "duel/bank.js", "duel/engine.js", "d
 function resolveStatic(root, urlPath) {
   let rel;
   try { rel = decodeURIComponent(urlPath.split("?")[0]); } catch { return null; }
+  if (rel.includes("\0")) return null;
   if (rel.endsWith("/")) rel += "index.html";
   rel = path.posix.normalize(rel).replace(/^\/+/, "");
   const parts = rel.split("/");
@@ -32,12 +33,15 @@ function createServer({ root = __dirname, onSocket }) {
   const server = http.createServer((req, res) => {
     const file = req.method === "GET" || req.method === "HEAD" ? resolveStatic(root, req.url) : null;
     if (!file) { res.writeHead(404, { "content-type": "text/plain" }); return res.end("Not found"); }
-    fs.stat(file, (err, st) => {
-      if (err || !st.isFile()) { res.writeHead(404, { "content-type": "text/plain" }); return res.end("Not found"); }
-      res.writeHead(200, { "content-type": MIME[path.extname(file)], "cache-control": "no-cache" });
-      if (req.method === "HEAD") return res.end();
-      fs.createReadStream(file).pipe(res);
-    });
+    const notFound = () => { res.writeHead(404, { "content-type": "text/plain" }); res.end("Not found"); };
+    try {
+      fs.stat(file, (err, st) => {
+        if (err || !st.isFile()) return notFound();
+        res.writeHead(200, { "content-type": MIME[path.extname(file)], "cache-control": "no-cache" });
+        if (req.method === "HEAD") return res.end();
+        fs.createReadStream(file).on("error", () => res.destroy()).pipe(res);
+      });
+    } catch { notFound(); }
   });
   if (onSocket) {
     const { WebSocketServer } = require("ws");
@@ -59,5 +63,6 @@ if (require.main === module) {
   const { createRooms } = require("./duel/rooms");
   const rooms = createRooms({ bank: loadBank() });
   const server = createServer({ root: __dirname, onSocket: ws => rooms.handle(ws) });
+  setInterval(rooms.sweep, 5000); // heartbeat: drop sockets silent for 25 s
   server.listen(port, () => console.log(`Med Informatics Quiz on http://localhost:${port}`));
 }

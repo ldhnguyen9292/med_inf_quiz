@@ -11,7 +11,7 @@
   const S = {
     ws: null, leaving: false, offset: 0, bestRtt: Infinity, pingTimer: null,
     session: JSON.parse(sessionStorage.getItem("duel:session") || "null"),
-    state: null, round: null, raf: 0, queue: Promise.resolve(), set: "final", countdownTimer: 0,
+    state: null, round: null, raf: 0, queue: Promise.resolve(), set: "final", countdownTimer: 0, lastPong: 0,
   };
   const me = () => (S.state ? S.state.you : 0);
   const opp = () => 1 - me();
@@ -28,14 +28,17 @@
   function send(o) { if (S.ws && S.ws.readyState === 1) S.ws.send(JSON.stringify(o)); }
   function connect(first) {
     S.leaving = false;
+    if (S.ws) { const old = S.ws; S.ws = null; old.onclose = null; try { old.close(); } catch {} }
     const ws = new WebSocket(wsUrl());
     S.ws = ws;
     ws.onopen = () => {
+      if (S.ws !== ws) return;
       $("conn").classList.add("hidden");
-      ping(); clearInterval(S.pingTimer); S.pingTimer = setInterval(ping, 8000);
+      S.lastPong = Date.now();
+      ping(); clearInterval(S.pingTimer); S.pingTimer = setInterval(heartbeat, 5000);
       first && first();
     };
-    ws.onmessage = e => { let m; try { m = JSON.parse(e.data); } catch { return; } onMessage(m); };
+    ws.onmessage = e => { if (S.ws !== ws) return; let m; try { m = JSON.parse(e.data); } catch { return; } onMessage(m); };
     ws.onclose = () => {
       clearInterval(S.pingTimer);
       if (S.ws !== ws || S.leaving) return;
@@ -46,17 +49,31 @@
     };
   }
   function ping() { send({ t: "ping", c: Date.now() }); }
-  function leave() {
+  // A socket that stopped answering (phone slept, network switched) is closed so onclose reconnects.
+  function heartbeat() {
+    if (S.ws && S.ws.readyState === 1 && Date.now() - S.lastPong > 20000) S.ws.close();
+    else ping();
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible" || !S.session) return;
+    if (!S.ws || S.ws.readyState !== 1 || Date.now() - S.lastPong > 12000) connect(() => send({ t: "resume", ...S.session }));
+    else ping();
+  });
+  function setBusy(busy) { ["createBtn", "joinBtn", "joinInviteBtn"].forEach(id => { $(id).disabled = busy; }); }
+  function resetToHome(msg) {
     S.leaving = true; S.session = null; S.state = null;
     sessionStorage.removeItem("duel:session");
-    if (S.ws) S.ws.close();
-    stopTimer(); show("home"); setupHome();
+    if (S.ws) { try { S.ws.close(); } catch {} }
+    clearInterval(S.countdownTimer); stopTimer(); setBusy(false);
+    show("home"); setupHome(); $("homeErr").textContent = msg || "";
   }
+  function leave() { send({ t: "leave" }); resetToHome(); }
 
   function onMessage(m) {
     switch (m.t) {
       case "pong": {
         const t = Date.now(), rtt = t - m.c;
+        S.lastPong = t;
         if (rtt <= S.bestRtt * 1.5) { S.bestRtt = Math.min(S.bestRtt, rtt); S.offset = m.s - (m.c + t) / 2; }
         break;
       }
@@ -66,15 +83,22 @@
         if (location.search) history.replaceState(null, "", location.pathname);
         break;
       case "error":
-        if (!S.state) { S.session = null; sessionStorage.removeItem("duel:session"); show("home"); $("homeErr").textContent = m.msg; }
+        if (m.resume) resetToHome("Trận đã kết thúc hoặc phòng không còn. Tạo trận mới nhé!");
+        else if (!S.state) resetToHome(m.msg);
         else toast(m.msg);
         break;
-      case "state": S.state = m; renderState(); break;
+      case "closed": resetToHome(m.msg); break;
+      case "state": S.state = m; setBusy(false); renderState(); break;
       case "peer":
-        if (S.state) S.state.players[m.seat].connected = m.connected;
+        if (S.state && S.state.players[m.seat]) {
+          S.state.players[m.seat].connected = m.connected;
+          if (m.left) (S.state.left = S.state.left || [false, false])[m.seat] = true;
+        }
+        $("peerWarn").textContent = m.left ? "Đối thủ đã rời trận" : "Đối thủ mất kết nối…";
         $("peerWarn").classList.toggle("hidden", m.connected);
         if (S.state && S.state.phase === "lobby") renderLobby();
-        if (!m.connected) toast("Đối thủ mất kết nối. Chờ 30 giây…");
+        if (S.state && S.state.phase === "over") renderOver(S.state.winner, S.state.review);
+        if (!m.connected) toast(m.left ? "Đối thủ đã rời phòng." : "Đối thủ mất kết nối. Chờ 30 giây…");
         break;
       case "event": S.queue = S.queue.then(() => onEvent(m.ev)).catch(console.error); break;
     }
@@ -99,10 +123,11 @@
     S.set = b.dataset.set;
     [...$("setSeg").children].forEach(x => x.classList.toggle("active", x === b));
   };
-  $("createBtn").onclick = () => { const n = getName(); if (n) connect(() => send({ t: "create", name: n, set: S.set })); };
+  $("createBtn").onclick = () => { const n = getName(); if (n) { setBusy(true); connect(() => send({ t: "create", name: n, set: S.set })); } };
   const joinWith = code => {
     const n = getName(); if (!n) return;
     if (!/^[A-Z]{4}$/.test(code)) { $("homeErr").textContent = "Mã phòng gồm 4 chữ cái."; return; }
+    setBusy(true);
     connect(() => send({ t: "join", code, name: n }));
   };
   $("joinBtn").onclick = () => joinWith($("codeInput").value.trim().toUpperCase());
@@ -426,9 +451,9 @@
     const forfeit = st.players[1 - winner].hp > 0;
     $("scoreLine").textContent = (forfeit ? "Đối thủ rời trận. " : "") +
       `${review.length} câu · Bạn trúng ${wins(me())} · ${st.players[opp()].name} trúng ${wins(opp())}`;
-    const rm = st.rematch || [false, false];
-    $("rematchBtn").disabled = rm[me()];
-    $("rematchBtn").textContent = rm[me()] ? "Đang chờ đối thủ…" : rm[opp()] ? "Đối thủ muốn đấu lại!" : "Đấu lại";
+    const rm = st.rematch || [false, false], gone = st.left && st.left[opp()];
+    $("rematchBtn").disabled = rm[me()] || !!gone;
+    $("rematchBtn").textContent = gone ? "Đối thủ đã rời phòng" : rm[me()] ? "Đang chờ đối thủ…" : rm[opp()] ? "Đối thủ muốn đấu lại!" : "Đấu lại";
     const myName = "Bạn", oppName = esc(st.players[opp()].name);
     $("review").innerHTML = review.map(r => `
       <li><div class="rq">${esc(r.q)}</div>
