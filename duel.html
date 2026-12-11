@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Đấu 1v1 · Med Informatics</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
+  <link rel="stylesheet" href="duel/duel.css">
+</head>
+<body>
+  <!-- HOME -->
+  <section id="home" class="screen">
+    <header class="hero">
+      <div class="hero-title">⚔️ Đấu 1v1</div>
+      <p>Đối kháng kiến thức Medical Informatics. Trả lời đúng trước là tung skill, đúng liên tiếp càng đau.</p>
+    </header>
+    <div class="panel">
+      <label class="lbl" for="nameInput">Tên của bạn</label>
+      <input id="nameInput" class="input" maxlength="20" placeholder="VD: Nguyen" autocomplete="nickname">
+
+      <div id="createBox">
+        <div class="lbl">Bộ câu hỏi</div>
+        <div class="seg" id="setSeg">
+          <button data-set="final" class="active">Final<small>W10–14</small></button>
+          <button data-set="midterm">Midterm<small>W2–8</small></button>
+          <button data-set="all">Tất cả</button>
+        </div>
+        <button class="btn primary big" id="createBtn">Tạo trận</button>
+        <div class="or">hoặc vào phòng bằng mã</div>
+        <div class="row">
+          <input id="codeInput" class="input code" maxlength="4" placeholder="ABCD" autocapitalize="characters">
+          <button class="btn" id="joinBtn">Vào</button>
+        </div>
+      </div>
+      <div id="joinBox" class="hidden">
+        <p class="lbl">Bạn được mời vào phòng <b id="joinCode"></b></p>
+        <button class="btn primary big" id="joinInviteBtn">Vào trận</button>
+      </div>
+      <p id="homeErr" class="err"></p>
+    </div>
+    <div class="panel rules">
+      <h3>Luật chơi</h3>
+      <ul>
+        <li>Mỗi câu có <b>10 giây</b>. Ai chọn đúng <b>trước</b> sẽ tung skill vào đối thủ.</li>
+        <li>Sai thì khoá lượt câu đó. Cả hai sai hoặc hết giờ: không ai bị gì.</li>
+        <li>Combo: đúng liên tiếp 1 → 15 máu, 2 → 20 máu, từ 3 → 30 máu và hiệu ứng mạnh hơn.</li>
+        <li>Mỗi bên 100 máu. Hết máu là K.O. Xem lại đáp án và giải thích ở cuối trận.</li>
+      </ul>
+      <a class="back" href="index.html">← Về trang luyện tập</a>
+    </div>
+  </section>
+
+  <!-- ROOM / LOBBY -->
+  <section id="room" class="screen hidden">
+    <div class="panel invite" id="inviteBox">
+      <div class="lbl">Cho đối thủ quét mã để vào phòng</div>
+      <div class="qr" id="qr"></div>
+      <div class="room-code">Mã phòng: <b id="roomCode"></b></div>
+      <button class="btn small" id="shareBtn">Gửi link mời</button>
+    </div>
+    <div class="panel">
+      <div class="vs-row" id="vsRow"></div>
+      <h3>Chọn nhân vật</h3>
+      <div class="chars" id="charGrid"></div>
+      <button class="btn primary big" id="readyBtn" disabled>Sẵn sàng</button>
+      <p class="muted center" id="lobbyHint"></p>
+      <button class="btn ghost small" id="leaveBtn">Rời phòng</button>
+    </div>
+  </section>
+
+  <!-- BATTLE -->
+  <section id="battle" class="screen hidden">
+    <div class="arena" id="arena">
+      <div class="sky"></div><div class="grass"></div>
+      <div class="fighter left" id="fLeft"><div class="body"></div><div class="shadow"></div></div>
+      <div class="fighter right" id="fRight"><div class="body"></div><div class="shadow"></div></div>
+      <div class="fx" id="fx"></div>
+      <div class="banner hidden" id="banner"></div>
+      <div class="overlay hidden" id="countdown"></div>
+      <div class="peer-warn hidden" id="peerWarn">Đối thủ mất kết nối…</div>
+      <div class="hud">
+        <div class="hp-box">
+          <div class="pname" id="nameLeft"></div>
+          <div class="hp"><div class="hp-fill" id="hpLeft"></div><span id="hpLeftTxt"></span></div>
+          <div class="combo hidden" id="comboLeft"></div>
+        </div>
+        <div class="clock" id="clock">10.0</div>
+        <div class="hp-box r">
+          <div class="pname" id="nameRight"></div>
+          <div class="hp"><div class="hp-fill" id="hpRight"></div><span id="hpRightTxt"></span></div>
+          <div class="combo hidden" id="comboRight"></div>
+        </div>
+      </div>
+    </div>
+    <div class="qcard" id="qcard">
+      <div class="qmeta"><span id="qNum">Câu 1</span><span class="opp-chip hidden" id="oppChip">Đối thủ đã chọn</span></div>
+      <div class="qtext" id="qText"></div>
+      <div class="opts" id="opts"></div>
+      <div class="tbar"><div id="tbarFill"></div></div>
+    </div>
+  </section>
+
+  <!-- OVER -->
+  <section id="over" class="screen hidden">
+    <div class="panel result">
+      <div class="ko">K.O.!</div>
+      <div class="winner-art" id="winnerArt"></div>
+      <h2 id="winnerText"></h2>
+      <p class="muted" id="scoreLine"></p>
+      <div class="row center">
+        <button class="btn primary" id="rematchBtn">Đấu lại</button>
+        <button class="btn" id="homeBtn">Về sảnh</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Xem lại câu hỏi</h3>
+      <ol class="review" id="review"></ol>
+    </div>
+  </section>
+
+  <div class="toast hidden" id="toast"></div>
+  <div class="conn hidden" id="conn">Đang kết nối lại…</div>
+
+  <script src="vendor/qrcode.js"></script>
+  <script src="duel/characters.js"></script>
+  <script src="duel/duel.js"></script>
+</body>
+</html>
