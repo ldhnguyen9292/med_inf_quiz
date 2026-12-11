@@ -55,6 +55,9 @@ module.exports = { createServer };
 
 if (require.main === module) {
   const port = Number(process.env.PORT) || 3000;
-  const server = createServer({ root: __dirname, onSocket: null });
+  const { loadBank } = require("./duel/bank");
+  const { createRooms } = require("./duel/rooms");
+  const rooms = createRooms({ bank: loadBank() });
+  const server = createServer({ root: __dirname, onSocket: ws => rooms.handle(ws) });
   server.listen(port, () => console.log(`Med Informatics Quiz on http://localhost:${port}`));
 }
