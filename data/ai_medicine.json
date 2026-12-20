@@ -9,12 +9,12 @@
    "Only wearable step counts and sleep data"
   ],
   "answer": 2,
-  "explanation": "Slide 3: 'Using AI to analyze genomic, transcriptomic, proteomic, imaging, and clinical data'; from pattern recognition to clinical decision support.",
+  "explanation": "W15 slide 3: 'Using AI to analyze genomic, transcriptomic, proteomic, imaging, and clinical data'; from pattern recognition to clinical decision support.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "In the slide 'Application of AI in Biomedical Signal Processing', which signals are acquired in step 1?",
+  "q": "In AI for biomedical signal processing, which signals are acquired in step 1?",
   "options": [
    "Whole-genome sequencing reads",
    "Mass spectrometry peptide spectra",
@@ -22,7 +22,7 @@
    "Discharge summaries and clinical notes"
   ],
   "answer": 2,
-  "explanation": "Slide 2: 1. Biomedical signal acquisition (ECG, EEG, biochemical sensors) -> 2. AI model processing (feature extraction, DL/ML) -> 3. Clinical application: diagnosis (arrhythmia detection), prediction & risk assessment, personalized medicine."
+  "explanation": "W15 slide 2: 1. Biomedical signal acquisition (ECG, EEG, biochemical sensors) -> 2. AI model processing (feature extraction, DL/ML) -> 3. Clinical application: diagnosis (arrhythmia detection), prediction & risk assessment, personalized medicine."
  },
  {
   "type": "mcq",
@@ -34,12 +34,12 @@
    "Training/validation -> data collection -> deployment -> preprocessing -> prospective evaluation"
   ],
   "answer": 0,
-  "explanation": "Slide 4: 1 Data collection & integration (EHR, imaging, wearables, genomics) -> 2 Preprocessing -> 3 Model training & validation on separate cohorts -> 4 Prospective evaluation & clinical trials -> 5 Deployment into radiology/pathology/EHR -> clinical practice.",
+  "explanation": "W15 slide 4: 1 Data collection & integration (EHR, imaging, wearables, genomics) -> 2 Preprocessing -> 3 Model training & validation on separate cohorts -> 4 Prospective evaluation & clinical trials -> 5 Deployment into radiology/pathology/EHR -> clinical practice.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "In the typical AI workflow (slide 4), which three steps make up 'Preprocessing'?",
+  "q": "In the typical AI workflow, which three steps make up 'Preprocessing'?",
   "options": [
    "Quality control, normalization and de-identification",
    "Clinical trials, regulatory approval and billing",
@@ -47,11 +47,11 @@
    "Model deployment, monitoring and retraining"
   ],
   "answer": 0,
-  "explanation": "Slide 4: step 2 Preprocessing = quality control, normalization, de-identification."
+  "explanation": "W15 slide 4: step 2 Preprocessing = quality control, normalization, de-identification."
  },
  {
   "type": "mcq",
-  "q": "Which is given on slide 6 as a reason why we need AI in medicine?",
+  "q": "Which is a reason why we need AI in medicine?",
   "options": [
    "Omics, imaging and EHR data are growing faster than human capacity",
    "Clinicians no longer need to make final decisions",
@@ -59,11 +59,11 @@
    "Medical data volumes have stayed constant since 2000"
   ],
   "answer": 0,
-  "explanation": "Slide 6: explosive growth of omics, imaging and EHR data outpacing human capacity; diseases are complex, driven by many small genetic and environmental effects; clinicians have limited time; AI detects subtle patterns."
+  "explanation": "W15 slide 6: explosive growth of omics, imaging and EHR data outpacing human capacity; diseases are complex, driven by many small genetic and environmental effects; clinicians have limited time; AI detects subtle patterns."
  },
  {
   "type": "mcq",
-  "q": "According to 'From Data to Decisions' (slide 7), what is the role of AI in clinical decisions?",
+  "q": "According to 'From Data to Decisions', what is the role of AI in clinical decisions?",
   "options": [
    "A replacement that makes the final decision itself",
    "An assistant that prioritizes, flags risk and suggests options",
@@ -71,12 +71,12 @@
    "A database that stores raw genome sequences"
   ],
   "answer": 1,
-  "explanation": "Slide 7: 'AI as an assistant: prioritize, flag risk, suggest options'; 'Final decisions remain with clinicians'.",
+  "explanation": "W15 slide 7: 'AI as an assistant: prioritize, flag risk, suggest options'; 'Final decisions remain with clinicians'.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "In the 'Biomedical Data Types Overview' table, copy-number variations (CNVs) belong to which data type?",
+  "q": "Among biomedical data types, copy-number variations (CNVs) belong to which type?",
   "options": [
    "Transcriptomic data",
    "Proteomic data",
@@ -84,11 +84,11 @@
    "Clinical data"
   ],
   "answer": 2,
-  "explanation": "Slide 8: Genomic data = DNA sequence, variants (SNVs, indels), CNVs, structural changes (translocations, inversions). Transcriptomic = bulk RNA-seq, scRNA-seq. Proteomic = mass spectrometry, protein arrays."
+  "explanation": "W15 slide 8: Genomic data = DNA sequence, variants (SNVs, indels), CNVs, structural changes (translocations, inversions). Transcriptomic = bulk RNA-seq, scRNA-seq. Proteomic = mass spectrometry, protein arrays."
  },
  {
   "type": "mcq",
-  "q": "In the 'AI, ML & DL: A Comparative Summary' table, which pairing of concept and scope is correct?",
+  "q": "Which pairing of concept and scope is correct for AI, ML and DL?",
   "options": [
    "AI = the goal; ML = the method; DL = the engine",
    "AI = the engine; ML = the goal; DL = the method",
@@ -96,7 +96,7 @@
    "AI = the goal; ML = the engine; DL = the method"
   ],
   "answer": 0,
-  "explanation": "Slide 9: AI = the goal (broad category of 'vehicles'); ML = the method (cars); DL = the engine (a Formula 1 race car). Examples: AI - chess bots, Siri; ML - spam filters, Netflix recommendations; DL - self-driving cars, ChatGPT, Midjourney.",
+  "explanation": "W15 slide 9: AI = the goal (broad category of 'vehicles'); ML = the method (cars); DL = the engine (a Formula 1 race car). Examples: AI - chess bots, Siri; ML - spam filters, Netflix recommendations; DL - self-driving cars, ChatGPT, Midjourney.",
   "star": true
  },
  {
@@ -109,7 +109,7 @@
    "Clustering (subtyping)"
   ],
   "answer": 2,
-  "explanation": "Slide 10: Supervised learning uses labeled data to predict outcomes: diagnosis, outcome prediction, treatment response.",
+  "explanation": "W15 slide 10: Supervised learning uses labeled data to predict outcomes: diagnosis, outcome prediction, treatment response.",
   "star": true
  },
  {
@@ -122,7 +122,7 @@
    "Logistic classification"
   ],
   "answer": 0,
-  "explanation": "Slide 10: Unsupervised learning finds hidden patterns in unlabeled data: clustering (subtyping), anomaly detection, data exploration.",
+  "explanation": "W15 slide 10: Unsupervised learning finds hidden patterns in unlabeled data: clustering (subtyping), anomaly detection, data exploration.",
   "star": true
  },
  {
@@ -135,7 +135,7 @@
    "Radiomics"
   ],
   "answer": 1,
-  "explanation": "Slide 10: Generative models create new, realistic data instances: simulate data, impute missing values, create risk trajectories."
+  "explanation": "W15 slide 10: Generative models create new, realistic data instances: simulate data, impute missing values, create risk trajectories."
  },
  {
   "type": "mcq",
@@ -147,12 +147,12 @@
    "Ancestry of the patient"
   ],
   "answer": 1,
-  "explanation": "Slide 11: Germline sequencing -> inherited disease risk and rare Mendelian disorders; Somatic sequencing -> cancer driver mutations and actionable targets; Polygenic risk scores -> common diseases (coronary disease, diabetes).",
+  "explanation": "W15 slide 11: Germline sequencing -> inherited disease risk and rare Mendelian disorders; Somatic sequencing -> cancer driver mutations and actionable targets; Polygenic risk scores -> common diseases (coronary disease, diabetes).",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "Which is listed as a challenge for using genomic data in diagnosis (slide 11)?",
+  "q": "Which is listed as a challenge for using genomic data in diagnosis?",
   "options": [
    "Sequencing is no longer available in hospitals",
    "Genomic data are too small to analyse",
@@ -160,7 +160,7 @@
    "Ancestry bias and variants of uncertain significance"
   ],
   "answer": 3,
-  "explanation": "Slide 11: Challenges = variant interpretation, ancestry bias, variants of uncertain significance (VUS).",
+  "explanation": "W15 slide 11: Challenges = variant interpretation, ancestry bias, variants of uncertain significance (VUS).",
   "star": true
  },
  {
@@ -173,7 +173,7 @@
    "Sequence context, conservation and functional annotations"
   ],
   "answer": 3,
-  "explanation": "Slide 13: ML models predict pathogenicity of SNVs and copy-number changes using sequence context, conservation and functional annotations; support clinical geneticists diagnosing rare diseases; automated reports suggesting confirmatory tests and literature."
+  "explanation": "W15 slide 13: ML models predict pathogenicity of SNVs and copy-number changes using sequence context, conservation and functional annotations; support clinical geneticists diagnosing rare diseases; automated reports suggesting confirmatory tests and literature."
  },
  {
   "type": "mcq",
@@ -185,11 +185,11 @@
    "Predicting methylation states from single-cell data (epigenomics)"
   ],
   "answer": 3,
-  "explanation": "Slide 12: Epigenomics - GRU, e.g. DeepCpG (methylation states, single-cell). Variant calling - MLP/ANN, e.g. GARFIELD-NGS. Pharmacogenomics - CNN, e.g. DeepBL. Gene expression & regulation - BLSTM, e.g. DeepCLIP. Disease variants - RNN, e.g. DeepMILO."
+  "explanation": "W15 slide 12: Epigenomics - GRU, e.g. DeepCpG (methylation states, single-cell). Variant calling - MLP/ANN, e.g. GARFIELD-NGS. Pharmacogenomics - CNN, e.g. DeepBL. Gene expression & regulation - BLSTM, e.g. DeepCLIP. Disease variants - RNN, e.g. DeepMILO."
  },
  {
   "type": "mcq",
-  "q": "In the table of deep-learning tools for disease variants, PrimateAI is used to:",
+  "q": "Among deep-learning tools for disease variants, PrimateAI is used to:",
   "options": [
    "Identify facial phenotypes of genetic disorders",
    "Predict miRNA precursors",
@@ -197,12 +197,12 @@
    "Classify the pathogenicity of missense mutations"
   ],
   "answer": 3,
-  "explanation": "Slide 14: PrimateAI (CNN, Illumina) - classify pathogenicity of missense mutations. DeepGestalt - facial phenotypes (Face2Gene). DeepMiRGene - miRNA precursors. DeepMILO - non-coding variants on 3D chromatin structure.",
+  "explanation": "W15 slide 14: PrimateAI (CNN, Illumina) - classify pathogenicity of missense mutations. DeepGestalt - facial phenotypes (Face2Gene). DeepMiRGene - miRNA precursors. DeepMILO - non-coding variants on 3D chromatin structure.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "Which tool in the slide-14 table identifies facial phenotypes of genetic disorders from images (via Face2Gene)?",
+  "q": "Which tool identifies facial phenotypes of genetic disorders from images (via Face2Gene)?",
   "options": [
    "DeepGestalt",
    "ExPecto",
@@ -210,7 +210,7 @@
    "Basset"
   ],
   "answer": 0,
-  "explanation": "Slide 14: DeepGestalt (CNN), input image -> txt, available through the Face2Gene application."
+  "explanation": "W15 slide 14: DeepGestalt (CNN), input image -> txt, available through the Face2Gene application."
  },
  {
   "type": "mcq",
@@ -222,7 +222,7 @@
    "Peptides, glycans and lipids"
   ],
   "answer": 2,
-  "explanation": "Slide 15 (Briefings in Bioinformatics 2024): AI deciphers functional roles of non-coding regions, identifying enhancers, promoters and other regulatory elements (table: promoter, enhancer, silencer tools, mostly CNN-based, input = DNA sequence)."
+  "explanation": "W15 slide 15 (Briefings in Bioinformatics 2024): AI deciphers functional roles of non-coding regions, identifying enhancers, promoters and other regulatory elements (table: promoter, enhancer, silencer tools, mostly CNN-based, input = DNA sequence)."
  },
  {
   "type": "mcq",
@@ -234,7 +234,7 @@
    "Detecting arrhythmia from ECG signals"
   ],
   "answer": 2,
-  "explanation": "Slide 16: classify tumour types/subtypes; infer tissue of origin from molecular signatures; expression signatures predict prognosis and therapy response; scRNA-seq + ML map tumour heterogeneity and microenvironment."
+  "explanation": "W15 slide 16: classify tumour types/subtypes; infer tissue of origin from molecular signatures; expression signatures predict prognosis and therapy response; scRNA-seq + ML map tumour heterogeneity and microenvironment."
  },
  {
   "type": "mcq",
@@ -246,12 +246,12 @@
    "Measuring tumour volume on CT"
   ],
   "answer": 0,
-  "explanation": "Slide 17: dimensionality reduction (PCA, autoencoders); clustering to discover new cell types or disease stages; DE + ML to find diagnostic gene signatures; trajectory models to infer disease progression or cell differentiation paths.",
+  "explanation": "W15 slide 17: dimensionality reduction (PCA, autoencoders); clustering to discover new cell types or disease stages; DE + ML to find diagnostic gene signatures; trajectory models to infer disease progression or cell differentiation paths.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "Why is proteomics important in disease, according to slide 18?",
+  "q": "Why is proteomics important in disease?",
   "options": [
    "Proteins never change after translation",
    "Proteins can only be measured by microscopy",
@@ -259,12 +259,12 @@
    "Proteins carry the inherited genetic code"
   ],
   "answer": 2,
-  "explanation": "Slide 18: proteins are closer to phenotype than DNA/RNA; mass spectrometry measures protein abundance at scale; post-translational modifications add another layer of regulation; common use = biomarker discovery.",
+  "explanation": "W15 slide 18: proteins are closer to phenotype than DNA/RNA; mass spectrometry measures protein abundance at scale; post-translational modifications add another layer of regulation; common use = biomarker discovery.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "Which is an AI task for proteomics data analysis (slide 19)?",
+  "q": "Which is an AI task for proteomics data analysis?",
   "options": [
    "Predicting mass spectra from amino acid sequences",
    "Predicting readmission from discharge notes",
@@ -272,7 +272,7 @@
    "Extracting radiomic texture features"
   ],
   "answer": 0,
-  "explanation": "Slide 19: DL for peak detection and peptide identification in MS data; predict mass spectra from amino acid sequences to improve identification rates; classify disease vs control; feature selection for biomarkers."
+  "explanation": "W15 slide 19: DL for peak detection and peptide identification in MS data; predict mass spectra from amino acid sequences to improve identification rates; classify disease vs control; feature selection for biomarkers."
  },
  {
   "type": "mcq",
@@ -284,12 +284,12 @@
    "RNA-seq counts -> cell clusters"
   ],
   "answer": 1,
-  "explanation": "Slide 20: AlphaFold - AI for protein structure prediction. Input: amino acid sequence; AI model: deep neural network (evolutionary info + structural constraints, refinement loop); output: 3D structure with pLDDT confidence score; applications: drug discovery, disease research, bioengineering.",
+  "explanation": "W15 slide 20: AlphaFold - AI for protein structure prediction. Input: amino acid sequence; AI model: deep neural network (evolutionary info + structural constraints, refinement loop); output: 3D structure with pLDDT confidence score; applications: drug discovery, disease research, bioengineering.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "What advantage of multi-omics models is stated on slide 21?",
+  "q": "What advantage of multi-omics models is stated?",
   "options": [
    "They need only one data type to work",
    "They remove the need for clinicians",
@@ -297,7 +297,7 @@
    "They avoid any data preprocessing step"
   ],
   "answer": 2,
-  "explanation": "Slide 21: genomics + transcriptomics + proteomics + metabolomics -> data integration & preprocessing -> unified AI model -> predictive insights & biomarker discovery; reveals pathways/networks; more robust than single-modality models.",
+  "explanation": "W15 slide 21: genomics + transcriptomics + proteomics + metabolomics -> data integration & preprocessing -> unified AI model -> predictive insights & biomarker discovery; reveals pathways/networks; more robust than single-modality models.",
   "star": true
  },
  {
@@ -310,7 +310,7 @@
    "Storing images in an EHR system"
   ],
   "answer": 1,
-  "explanation": "Slide 22: radiomics = engineered features (texture, shape, intensity); deep learning = CNNs extracting complex image patterns; quantitative imaging biomarkers for early detection.",
+  "explanation": "W15 slide 22: radiomics = engineered features (texture, shape, intensity); deep learning = CNNs extracting complex image patterns; quantitative imaging biomarkers for early detection.",
   "star": true
  },
  {
@@ -323,12 +323,12 @@
    "Store genome data inside DICOM files"
   ],
   "answer": 0,
-  "explanation": "Slide 23: correlate imaging features with molecular subtypes; non-invasive prediction of key mutations from MRI/CT; reduce need for repeated biopsies; dynamic monitoring of molecular status.",
+  "explanation": "W15 slide 23: correlate imaging features with molecular subtypes; non-invasive prediction of key mutations from MRI/CT; reduce need for repeated biopsies; dynamic monitoring of molecular status.",
   "star": true
  },
  {
   "type": "mcq",
-  "q": "Which is an example of UNSTRUCTURED clinical/EHR data on slide 24?",
+  "q": "Which is an example of UNSTRUCTURED clinical/EHR data?",
   "options": [
    "Laboratory test values",
    "Medication lists",
@@ -336,7 +336,7 @@
    "Clinical notes and discharge summaries"
   ],
   "answer": 3,
-  "explanation": "Slide 24: structured = diagnoses, labs, medications, vitals; unstructured = clinical notes, discharge summaries; predictive tasks = readmission, mortality, sepsis, adverse events."
+  "explanation": "W15 slide 24: structured = diagnoses, labs, medications, vitals; unstructured = clinical notes, discharge summaries; predictive tasks = readmission, mortality, sepsis, adverse events."
  },
  {
   "type": "mcq",
@@ -348,7 +348,7 @@
    "Plan prospective validation"
   ],
   "answer": 2,
-  "explanation": "Slide 25: define a clear clinical question -> collect and harmonize omics/imaging/clinical data -> split into development, validation, test cohorts; handle class imbalance -> train/evaluate, compare with existing risk scores -> plan prospective validation and clinical integration.",
+  "explanation": "W15 slide 25: define a clear clinical question -> collect and harmonize omics/imaging/clinical data -> split into development, validation, test cohorts; handle class imbalance -> train/evaluate, compare with existing risk scores -> plan prospective validation and clinical integration.",
   "star": true
  },
  {
@@ -361,7 +361,7 @@
    "Using existing CT or MRI scans to look for additional risk markers"
   ],
   "answer": 3,
-  "explanation": "Slide 26: identify high-risk individuals; AI-enhanced screening in mammography, colonoscopy and retinal imaging; opportunistic screening using existing CT/MRI; goal = detect disease earlier."
+  "explanation": "W15 slide 26: identify high-risk individuals; AI-enhanced screening in mammography, colonoscopy and retinal imaging; opportunistic screening using existing CT/MRI; goal = detect disease earlier."
  },
  {
   "type": "mcq",
@@ -373,7 +373,7 @@
    "ECG signals"
   ],
   "answer": 0,
-  "explanation": "Slide 27: longitudinal imaging measures tumour volume; liquid biopsy + AI detects minimal residual disease using cfDNA or cfRNA; proteomic signatures indicate relapse/toxicity; closed-loop systems adjust therapy.",
+  "explanation": "W15 slide 27: longitudinal imaging measures tumour volume; liquid biopsy + AI detects minimal residual disease using cfDNA or cfRNA; proteomic signatures indicate relapse/toxicity; closed-loop systems adjust therapy.",
   "star": true
  },
  {
@@ -386,7 +386,7 @@
    "Storage, printing, scanning and faxing"
   ],
   "answer": 2,
-  "explanation": "Slide 5 learning objectives: appreciate challenges - bias, interpretability, regulation, and safety."
+  "explanation": "W15 slide 5 learning objectives: appreciate challenges - bias, interpretability, regulation, and safety."
  },
  {
   "type": "mcq",
@@ -429,7 +429,7 @@
  },
  {
   "type": "mcq",
-  "q": "What does ClinVar store, as shown in class?",
+  "q": "What does ClinVar store?",
   "options": [
    "Protein 3D structures solved by X-ray",
    "Variants with clinical annotations, e.g. pathogenic or benign",
@@ -499,7 +499,7 @@
    "Assemble a new reference genome"
   ],
   "answer": 0,
-  "explanation": "Class (transcript): 'AlphaGenome is trying to predict the function of each individual variant' - e.g. among ~100 variants it helps rank which is most influential (may change TF binding, amino acid, or splice junction). (AlphaFold, slide 20, predicts protein structure.)",
+  "explanation": "Class (transcript): 'AlphaGenome is trying to predict the function of each individual variant' - e.g. among ~100 variants it helps rank which is most influential (may change TF binding, amino acid, or splice junction). (AlphaFold, W15 slide 20, predicts protein structure.)",
   "star": true
  },
  {

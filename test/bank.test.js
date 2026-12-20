@@ -14,9 +14,9 @@ test("loadBank keeps only valid MCQs", () => {
   }
 });
 
-test("pickSet final has the 346 final-exam questions", () => {
+test("pickSet final has the 318 final-exam questions", () => {
   const final = pickSet(loadBank(), "final");
-  assert.strictEqual(final.length, 346);
+  assert.strictEqual(final.length, 318);
   for (const q of final) assert.ok(FINAL.has(q.lecture), q.lecture);
 });
 
