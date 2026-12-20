@@ -59,7 +59,7 @@
    "2015"
   ],
   "answer": 3,
-  "explanation": "Slide 8 / Slide 15: The U.S. Precision Medicine Initiative was launched in 2015; All of Us is its core element.",
+  "explanation": "Slide 8 / Slide 15: The U.S. Precision Medicine Initiative was launched in 2015; All of Us is its core element. (In class the lecturer said 'from 2013', but the slide says 2015; 2013 is TriNetX's founding year.)",
   "star": true
  },
  {
@@ -84,7 +84,7 @@
    "Over 4,000,000 enrolled; target 10,000,000+"
   ],
   "answer": 1,
-  "explanation": "Slide 9: Over 810,000 participants enrolled; target 1,000,000+ participants (one million or more from across the U.S.)."
+  "explanation": "Slide 9: Over 810,000 participants enrolled; target 1,000,000+ participants (one million or more from across the U.S.). (In class the lecturer said ~900,000 adults are now enrolled; the slide figure is 810K+.)"
  },
  {
   "type": "mcq",
@@ -679,5 +679,65 @@
   "answer": 0,
   "explanation": "Slide 65 (Summary) / Slide 2 (Agenda): Precision Medicine Orientation (phenotypes, genotypes, behaviors, environments); Biomedical Data Resources: 1. All of Us, 2. TMUCRD, 3. TriNetX; PICOTS process.",
   "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In the lecture, what size limit did the lecturer give for exporting a TMUCRD cohort as 'Data to go' to your own computer?",
+  "options": [
+   "Any size, as long as the IRB approves it",
+   "At most 1% of the ~4 million TMUCRD patients (about 40,000)",
+   "At most 1,000 patients per project",
+   "Export is never allowed; only aggregate reports leave"
+  ],
+  "answer": 1,
+  "explanation": "Lecture transcript: if the cohort is no more than 1% of the total population (~4 million, so ~40,000) you can take the data out ('data to go') and run it on your own computer. He contrasted this with All of Us, which is like 'report to go': only results leave the TRE."
+ },
+ {
+  "type": "mcq",
+  "q": "Why did the lecturer say TMUCRD is needed for some studies even though the NHIRD covers almost all of Taiwan?",
+  "options": [
+   "NHIRD contains only patients from TMU hospitals",
+   "NHIRD contains no diagnosis codes",
+   "NHIRD records only insurance-paid items (ICD codes, drugs, costs), not lab values, echo or imaging reports",
+   "NHIRD is a genomic database without clinical data"
+  ],
+  "answer": 2,
+  "explanation": "Lecture transcript: the NHIRD records only what insurance paid (ICD diagnosis codes, drugs, costs). It has no lab values (e.g., eGFR for CKD staging), no LVEF, no CT/MRI reports and no self-pay items. TMUCRD has these (slide 29, 'Go Beyond Claims Data')."
+ },
+ {
+  "type": "mcq",
+  "q": "Which example did the lecturer use for PRECISION (not personalized) medicine?",
+  "options": [
+   "Lung cancer patients with an EGFR mutation get targeted therapy; others get chemotherapy",
+   "CAR-T cells made from one patient's own T cells and injected back into that patient",
+   "A whole-genome test given to every newborn",
+   "A drug designed for one patient's unique tumor"
+  ],
+  "answer": 0,
+  "explanation": "Lecture transcript: personalized medicine is made for one person (e.g., CAR-T, about US$0.5 million, very expensive). Precision medicine finds the group a patient belongs to, e.g., EGFR-mutant lung cancer → targeted drug, otherwise chemotherapy. This matches slide 4: subgroups with similar biology."
+ },
+ {
+  "type": "mcq",
+  "q": "A study asks whether a GLP-1 drug (e.g., semaglutide/Mounjaro) is better than metformin for diabetic patients. According to the lecturer, what is the correct comparator (C)?",
+  "options": [
+   "Healthy people who take no drug",
+   "Diabetic patients treated with metformin",
+   "The same patients before they were diagnosed",
+   "Patients who stopped all drugs"
+  ],
+  "answer": 1,
+  "explanation": "Lecture transcript (PICO part): the comparator must be a fair alternative. To show a GLP-1 drug is better than metformin, the control group is diabetic patients on metformin and the case group is those on the GLP-1 drug. He also warned that the timing (T) you choose (6 months, 1 year, 3 years) can change the result, and reviewers will ask you to report all of them."
+ },
+ {
+  "type": "mcq",
+  "q": "According to the lecture, which statement about analysing All of Us data in the Trusted Research Environment (TRE) is TRUE?",
+  "options": [
+   "Approved users can download individual-level records to a laptop",
+   "Analysis is free with no limit on computing power",
+   "Data stay in the TRE; exported tables are reviewed and must not show patient IDs or single values",
+   "Only SAS is available, and only on offline machines at TMU"
+  ],
+  "answer": 2,
+  "explanation": "Lecture transcript: you cannot download data from the TRE. You analyse it online (e.g., Jupyter) and only reports and results come out; a reviewer checks exported tables for patient information or single values. Computing costs money (new users get about US$200-300 of credit), and identity is checked by a video call with your passport or ID."
  }
 ]

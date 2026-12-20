@@ -109,7 +109,7 @@
    "2005"
   ],
   "answer": 0,
-  "explanation": "Slides 6 and 9: Sanger sequencing (chain termination) dates from 1977. Slide 7 prints 1975, but the method was published in 1977 (Sanger himself was born in 1918). Don't confuse with 1953 (DNA double helix) or 1990 (start of the Human Genome Project)."
+  "explanation": "Slides 6 and 9: Sanger sequencing (chain termination) dates from 1977. Slide 7 prints 1975, but the method was published in 1977. Don't confuse with 1953 (DNA double helix) or 1990 (start of the Human Genome Project). (The lecturer said '1975' then '1977'; use 1977.)"
  },
  {
   "type": "mcq",
@@ -207,7 +207,7 @@
    "~6-8 years then versus ~1-3 days today"
   ],
   "answer": 3,
-  "explanation": "Slide 15: Human Genome Project (1st sequence) ~6-8 years; Today ~1-3 days.",
+  "explanation": "Slide 15: Human Genome Project (1st sequence) ~6-8 years; Today ~1-3 days. Note: the HGP as a whole ran 13 years (1990–2003; the lecturer said '13 years'), but slide 15 gives ~6–8 years for the first sequence.",
   "star": true
  },
  {
@@ -567,7 +567,7 @@
    "Sanger ABI (10^-3 %)"
   ],
   "answer": 0,
-  "explanation": "Slide 40: error rate (%) - Sanger 10^-3; Illumina 0.1; PacBio RSII 0.1-1; Oxford Nanopore 2-13.",
+  "explanation": "Slide 40: error rate (%) - Sanger 10^-3; Illumina 0.1; PacBio RSII 0.1-1; Oxford Nanopore 2-13. The lecturer added that Nanopore accuracy has since improved thanks to AI base-calling on the company's servers.",
   "star": true
  },
  {
@@ -669,5 +669,68 @@
   ],
   "answer": 2,
   "explanation": "Slide 43: the SAM/BAM example lists each read with chromosome (chr10), position and alignment fields, after FASTQ and before coverage."
+ },
+ {
+  "type": "mcq",
+  "q": "According to the lecturer, why is 1st-generation Sanger sequencing still used today even though NGS exists?",
+  "options": [
+   "It produces the most reads per run",
+   "It is the cheapest per base",
+   "It is the most accurate, so it is used to verify mutations found by NGS",
+   "It is the only method that can read RNA"
+  ],
+  "answer": 2,
+  "explanation": "Class (W14): Sanger is still the most accurate (error 0.001% vs Illumina 0.1%, ~100×), so mutations found with Illumina are verified by Sanger (slide 40).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "How does NGS overcome its relatively high single-pass (single-base) error rate?",
+  "options": [
+   "By using longer fragments only",
+   "By sequencing the same position in many reads (high coverage) and taking the consensus/majority vote",
+   "By running Sanger on every read",
+   "By lowering the number of cycles to 50"
+  ],
+  "answer": 1,
+  "explanation": "Class (W14): read the same site many times; e.g. 8 reads C, 2 reads G → vote C. You need high coverage, ≥30X for a whole genome.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to the lecturer, the REAL limitation of short-read (2nd-generation) sequencing is:",
+  "options": [
+   "Its single-base error rate, which cannot be corrected",
+   "Its inability to read A and T",
+   "Detecting structural variations such as inversions and translocations",
+   "Its very high cost per base"
+  ],
+  "answer": 2,
+  "explanation": "Class (W14): the real problem is rearrangement (inversion, translocation: one part in gene A, one in gene B); short reads can't tell where they belong → use long-read sequencing.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which sequencing platform is the only one that does NOT use colour (fluorescence) to identify A/C/G/T?",
+  "options": [
+   "Sanger (modern fluorescent)",
+   "Illumina",
+   "PacBio SMRT",
+   "Oxford Nanopore"
+  ],
+  "answer": 3,
+  "explanation": "Class (W14): Sanger, Illumina and PacBio use colour; Nanopore reads the ionic-current pattern as DNA passes through the pore (slide 39)."
+ },
+ {
+  "type": "mcq",
+  "q": "When DNA must be broken into fragments for sequencing, which is preferable and why?",
+  "options": [
+   "More, shorter fragments, because they are easier to read",
+   "Fewer, longer fragments, because they are easier to put back together",
+   "More fragments, because they lower cost",
+   "Fragment number does not matter"
+  ],
+  "answer": 1,
+  "explanation": "Class (W14): with 10,000 pieces it is very hard to put them back; fewer, longer fragments are better → why long-read sequencing is better."
  }
 ]

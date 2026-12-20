@@ -55,7 +55,7 @@ window.QUESTION_BANK = {
    "week": 10,
    "title": "Genomics & Biomedicine",
    "exam": "final",
-   "count": 50
+   "count": 55
   },
   {
    "slug": "infrastructure",
@@ -69,21 +69,28 @@ window.QUESTION_BANK = {
    "week": 12,
    "title": "Bioinformatics",
    "exam": "final",
-   "count": 62
+   "count": 71
   },
   {
    "slug": "data_analysis",
    "week": 13,
    "title": "Biomedical Data Resources & Analysis",
    "exam": "final",
-   "count": 55
+   "count": 60
   },
   {
    "slug": "sequencing",
    "week": 14,
    "title": "Bioinformation Technology I (Intro to Sequencing)",
    "exam": "final",
-   "count": 54
+   "count": 59
+  },
+  {
+   "slug": "ai_medicine",
+   "week": 15,
+   "title": "Bioinformation Technology II (AI in Medicine)",
+   "exam": "final",
+   "count": 51
   }
  ],
  "questions": [
@@ -5542,7 +5549,7 @@ window.QUESTION_BANK = {
     "$30 billion"
    ],
    "answer": 2,
-   "explanation": "Slide 9: the HGP cost $3 billion.",
+   "explanation": "Slide 9: the HGP cost $3 billion. (Class: the transcript's '3,000,000 USD' is an audio error; the slide says $3 billion.)",
    "star": true,
    "id": "genome-014",
    "lecture": "genome"
@@ -6062,6 +6069,77 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Slide 28: FDA E18 guidance, MARCH 2018. (The Taiwan Chinese version is dated 111年12月.)",
    "id": "genome-050",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Why did the Human Genome Project sequence DNA pooled from several donors instead of a single individual?",
+   "options": [
+    "Mainly to avoid privacy issues of publishing one person's genome",
+    "Because one person's DNA is too short to sequence",
+    "To sequence only disease-causing genes",
+    "Because the law required 100 donors"
+   ],
+   "answer": 0,
+   "explanation": "Class (W10): publishing one identifiable person's genome raises privacy issues, so the HGP used a mix of donors (93% from 11 donors, 7% from one; Slide 9).",
+   "id": "genome-051",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Down syndrome, cited in the lecture as an example of large-scale genomic variation, is caused by:",
+   "options": [
+    "A single nucleotide polymorphism on chromosome 21",
+    "An inversion within chromosome 21",
+    "An extra copy of chromosome 21 (trisomy 21)",
+    "A deletion on the Y chromosome"
+   ],
+   "answer": 2,
+   "explanation": "Class (W10): variation goes up to whole chromosomes; Down syndrome = one extra chromosome 21 (aneuploidy, Slide 12).",
+   "id": "genome-052",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "Why was ~8% of the human genome missing from the 2003 HGP reference sequence?",
+   "options": [
+    "Those regions were deliberately kept private",
+    "They were highly repetitive regions and gaps that 2003 technology could not resolve",
+    "They contain no DNA",
+    "They exist only in the Y chromosome"
+   ],
+   "answer": 1,
+   "explanation": "Class (W10): the 2003 reference covered only 92% because of repeats and gaps; the first complete gapless genome came in March 2022 (Slide 9).",
+   "id": "genome-053",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "In the lecture's CNV example, Individual 1 carries 3 and 3 copies of a segment and Individual 2 carries 5 and 1. Which copy-number combinations could their child inherit?",
+   "options": [
+    "3/3 only",
+    "5/1 only",
+    "3/5 or 3/1",
+    "4/4 or 2/2"
+   ],
+   "answer": 2,
+   "explanation": "Class (W10, Slide 17): each parent passes one chromosome. Individual 1 always passes 3; Individual 2 passes 5 or 1 → child 3/5 or 3/1.",
+   "star": true,
+   "id": "genome-054",
+   "lecture": "genome"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the in-class discussion on BRCA1/BRCA2, a woman who carries a pathogenic BRCA1 variant:",
+   "options": [
+    "Will certainly develop breast cancer",
+    "Has a higher risk of breast cancer but may never develop it",
+    "Is protected against breast cancer",
+    "Carries only a somatic mutation"
+   ],
+   "answer": 1,
+   "explanation": "Class (W10, why harmful variants persist): BRCA1/2 carriers have a higher lifetime risk, but the variant does not guarantee cancer.",
+   "id": "genome-055",
    "lecture": "genome"
   },
   {
@@ -6707,7 +6785,7 @@ window.QUESTION_BANK = {
     "Accuracy 98.7% (585/593); sensitivity 96.6%, specificity 90.8%"
    ],
    "answer": 1,
-   "explanation": "Slide 27: classification accuracy (正確率) 82.6% (155/188); case finding sensitivity 90.8 (188/207), specificity 98.7 (585/593), overall accuracy 96.6 ((585+188)/800).",
+   "explanation": "Slide 27: I. ResNet-18 (CNN) classification: sensitivity 90.8% (188/207), specificity 98.7% (585/593), overall accuracy 96.6% (773/800); II. MONAI U-Net segmentation: 正確率 82.6% (155/188).",
    "star": true,
    "id": "infrastructure-045",
    "lecture": "infrastructure"
@@ -7031,21 +7109,6 @@ window.QUESTION_BANK = {
   },
   {
    "type": "mcq",
-   "q": "Which statement about LOCAL alignment is correct according to slide 18?",
-   "options": [
-    "It suits only sequences of about equal length",
-    "It must contain all letters of both sequences",
-    "Any two sequences can be locally aligned",
-    "It always aligns sequences from end to end"
-   ],
-   "answer": 2,
-   "explanation": "Slide 18: local alignment aligns a substring of the query to a substring of the target; any 2 sequences can be locally aligned. Global alignment contains all letters, aligns end to end, and suits sequences of similar length.",
-   "star": true,
-   "id": "bioinformatics-018",
-   "lecture": "bioinformatics"
-  },
-  {
-   "type": "mcq",
    "q": "A researcher wants to find a conserved motif shared by two distantly related proteins. Per slide 19, the best choice is:",
    "options": [
     "Hierarchical clustering of the two proteins",
@@ -7055,7 +7118,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 19: local alignment suits more divergent/distantly related sequences and finding conserved patterns, domains or motifs (e.g., BLAST, still popular).",
-   "id": "bioinformatics-019",
+   "id": "bioinformatics-018",
    "lecture": "bioinformatics"
   },
   {
@@ -7069,7 +7132,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 3,
    "explanation": "Slide 19: FastA — no more used; its legacy is the FastA format, which is now ubiquitous in bioinformatics. BLAST is still popular.",
-   "id": "bioinformatics-020",
+   "id": "bioinformatics-019",
    "lecture": "bioinformatics"
   },
   {
@@ -7084,7 +7147,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 20: exact matches = not mutated, align perfectly; partial matches = mutated but preserved overall biophysical properties; gaps = deletion or insertion.",
    "star": true,
-   "id": "bioinformatics-021",
+   "id": "bioinformatics-020",
    "lecture": "bioinformatics"
   },
   {
@@ -7099,7 +7162,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 21: Smith-Waterman — first described local alignment algorithm using dynamic programming; calculate a similarity matrix between 2 sequences, then find the optimal path that maximizes the similarity score.",
    "star": true,
-   "id": "bioinformatics-022",
+   "id": "bioinformatics-021",
    "lecture": "bioinformatics"
   },
   {
@@ -7113,7 +7176,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 24: the traceback path goes 2 → 4 → 6 (A-A, A-A, G-G), giving the optimal local alignment -AAG-- / GAAGGC with maximum score 6.",
-   "id": "bioinformatics-023",
+   "id": "bioinformatics-022",
    "lecture": "bioinformatics"
   },
   {
@@ -7128,7 +7191,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 25: BLAST is very fast, can search extremely large databases, is sufficiently sensitive and selective for most purposes, and robust — the default parameters can usually be used.",
    "star": true,
-   "id": "bioinformatics-024",
+   "id": "bioinformatics-023",
    "lecture": "bioinformatics"
   },
   {
@@ -7142,7 +7205,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 25: Altschul et al., Basic local alignment search tool, J. Mol. Biol. 1990. (1970 = Needleman & Wunsch; 1981 = Smith & Waterman; 1995 = KEGG.)",
-   "id": "bioinformatics-025",
+   "id": "bioinformatics-024",
    "lecture": "bioinformatics"
   },
   {
@@ -7157,7 +7220,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 26: 1) list all words; 2) augment with similar words; 3) scan database; 4) extend and filter by score threshold; 5) evaluate significance; 6) perform Smith-Waterman to get an alignment.",
    "star": true,
-   "id": "bioinformatics-026",
+   "id": "bioinformatics-025",
    "lecture": "bioinformatics"
   },
   {
@@ -7171,7 +7234,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 27: blastn = nucleotide vs nucleic acids; blastp = protein vs proteins; blastx = translated nucleotide query vs proteins; tblastn = protein query vs translated nucleotide database; tblastx = translated vs translated.",
-   "id": "bioinformatics-027",
+   "id": "bioinformatics-026",
    "lecture": "bioinformatics"
   },
   {
@@ -7185,7 +7248,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 29: GenBank by NCBI — one of the largest gene databases, formed since 1982, directly linked to the Human Genome Sequencing project, can be searched efficiently and is usually the first stop for a scientist.",
-   "id": "bioinformatics-028",
+   "id": "bioinformatics-027",
    "lecture": "bioinformatics"
   },
   {
@@ -7199,7 +7262,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 31: UCSC Genome Browser — search specific sequences in the UCSC version of the human genome; annotations include known variations (mutations and SNPs), genes, comparative maps with other organisms.",
-   "id": "bioinformatics-029",
+   "id": "bioinformatics-028",
    "lecture": "bioinformatics"
   },
   {
@@ -7213,7 +7276,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 33: an understanding of structure often yields detailed insights about biological function; physical interactions between molecules determine what happens in a cell; physical properties of therapeutic agents are key to how they interact with targets.",
-   "id": "bioinformatics-030",
+   "id": "bioinformatics-029",
    "lecture": "bioinformatics"
   },
   {
@@ -7228,7 +7291,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 34: sequence information is becoming inexpensive and easy to store, whereas 3D structure information is much more difficult and expensive to obtain; not all 3D structures can be solved.",
    "star": true,
-   "id": "bioinformatics-031",
+   "id": "bioinformatics-030",
    "lecture": "bioinformatics"
   },
   {
@@ -7242,7 +7305,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 35: X-ray crystallography — crystalline atoms diffract incident X-rays; the figure shows crystal → diffraction pattern → electron density map → protein model.",
-   "id": "bioinformatics-032",
+   "id": "bioinformatics-031",
    "lecture": "bioinformatics"
   },
   {
@@ -7256,7 +7319,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 36: NMR — solution NMR determines structures of molecules; solid-state NMR characterizes organic, inorganic and hybrid materials; NMR is routinely used in magnetic resonance imaging (MRI).",
-   "id": "bioinformatics-033",
+   "id": "bioinformatics-032",
    "lecture": "bioinformatics"
   },
   {
@@ -7270,7 +7333,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 37: NMR disadvantages — highly concentrated solution (≥1 mM), isotope substitution (13C, 15N), limited maximum weight (~60 kD). Crystals needed, crystallization artefacts and static average are X-ray disadvantages.",
-   "id": "bioinformatics-034",
+   "id": "bioinformatics-033",
    "lecture": "bioinformatics"
   },
   {
@@ -7284,7 +7347,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 3,
    "explanation": "Slide 37: NMR advantages — no crystals needed, conformation of protein in solution, dynamic aspects (conformation ensemble view). X-ray advantages — high resolution (up to 0.5 Å), no protein mass limit.",
-   "id": "bioinformatics-035",
+   "id": "bioinformatics-034",
    "lecture": "bioinformatics"
   },
   {
@@ -7299,7 +7362,7 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Slide 38: >40% sequence identity with one known structure → reliable model by analogy; when similarity is <25%, performance is much less reliable.",
    "star": true,
-   "id": "bioinformatics-036",
+   "id": "bioinformatics-035",
    "lecture": "bioinformatics"
   },
   {
@@ -7314,7 +7377,7 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Slides 39–41: (1) analyze structures to learn associated function; (2) extend limited structural data using sequence databases of related proteins; (3) group structures for classification.",
    "star": true,
-   "id": "bioinformatics-037",
+   "id": "bioinformatics-036",
    "lecture": "bioinformatics"
   },
   {
@@ -7328,7 +7391,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 41: one interesting resource is the Structural Classification of Proteins (SCOP), which classifies proteins based on shape and function; choices range from purely functional to purely structural criteria.",
-   "id": "bioinformatics-038",
+   "id": "bioinformatics-037",
    "lecture": "bioinformatics"
   },
   {
@@ -7342,7 +7405,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 42: structural alignment computationally analyzes similarities and differences between 2 structures, determines whether they share a common ancestry, and shows how their functions were refined during evolution.",
-   "id": "bioinformatics-039",
+   "id": "bioinformatics-038",
    "lecture": "bioinformatics"
   },
   {
@@ -7356,7 +7419,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 43: MinRMS finds minimal RMSD alignments of 2 protein structures; it generates a family of alignments, each with a different number of residue matches, useful for local regions of similarity in multi-domain proteins.",
-   "id": "bioinformatics-040",
+   "id": "bioinformatics-039",
    "lecture": "bioinformatics"
   },
   {
@@ -7370,7 +7433,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 3,
    "explanation": "Slide 44: residues are aligned if their C-alpha carbons are less than a threshold apart; the minimum average RMSD for all matched atoms is the overall score. Steps: limits superpositions → determines potential matched superpositions → evaluates alignment.",
-   "id": "bioinformatics-041",
+   "id": "bioinformatics-040",
    "lecture": "bioinformatics"
   },
   {
@@ -7385,7 +7448,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 45: Experimental — more reliable, more expensive, can be published. Computational — guess general function of 60–80% of genes, uncertain about precise details, cheaper, not enough evidence to be published.",
    "star": true,
-   "id": "bioinformatics-042",
+   "id": "bioinformatics-041",
    "lecture": "bioinformatics"
   },
   {
@@ -7399,7 +7462,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 45: computational methods (structural similarity metrics and assignment of function by similarity to known molecules) can guess general function of 60–80% of all genes.",
-   "id": "bioinformatics-043",
+   "id": "bioinformatics-042",
    "lecture": "bioinformatics"
   },
   {
@@ -7414,7 +7477,7 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Slide 47: Cambridge Structural Database = small molecules, usually <100 atoms; PDB = macromolecules (lipid, protein, nucleic acid) and micro+macro combinations.",
    "star": true,
-   "id": "bioinformatics-044",
+   "id": "bioinformatics-043",
    "lecture": "bioinformatics"
   },
   {
@@ -7429,7 +7492,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 49: gene expression is the process by which the information stored within a gene is converted into a functional gene product such as protein or RNA.",
    "star": true,
-   "id": "bioinformatics-045",
+   "id": "bioinformatics-044",
    "lecture": "bioinformatics"
   },
   {
@@ -7444,7 +7507,7 @@ window.QUESTION_BANK = {
    "answer": 2,
    "explanation": "Slide 50: only a fraction of genes are expressed (turned on) in each cell; the rest are repressed. The process of turning genes on and off is gene regulation.",
    "star": true,
-   "id": "bioinformatics-046",
+   "id": "bioinformatics-045",
    "lecture": "bioinformatics"
   },
   {
@@ -7458,7 +7521,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 53: oligo array — chemical synthetic probes of equal length/density, one sample per chip, absolute and cross-comparable data. cDNA array — PCR-made probes of uneven length, two samples per chip (red/green), competitive hybridization, ratio data not easily comparable.",
-   "id": "bioinformatics-047",
+   "id": "bioinformatics-046",
    "lecture": "bioinformatics"
   },
   {
@@ -7473,7 +7536,7 @@ window.QUESTION_BANK = {
    "answer": 0,
    "explanation": "Slide 55: Background — differential expression under conditions/time points is the focus. Goal — determine which genes are expressed similarly; genes with similar profiles are often functionally associated. Methods — supervised and unsupervised.",
    "star": true,
-   "id": "bioinformatics-048",
+   "id": "bioinformatics-047",
    "lecture": "bioinformatics"
   },
   {
@@ -7488,7 +7551,7 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Slide 56: supervised methods require preconceived knowledge; classification predicts discrete values (male/female, disease/non-disease), regression predicts continuous values (price, salary, age).",
    "star": true,
-   "id": "bioinformatics-049",
+   "id": "bioinformatics-048",
    "lecture": "bioinformatics"
   },
   {
@@ -7502,7 +7565,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 57: unsupervised learning analyzes and clusters unlabeled data sets, discovering hidden patterns without the need for human intervention; methods are hierarchical and K-means clustering.",
-   "id": "bioinformatics-050",
+   "id": "bioinformatics-049",
    "lecture": "bioinformatics"
   },
   {
@@ -7517,7 +7580,7 @@ window.QUESTION_BANK = {
    "answer": 0,
    "explanation": "Slide 58: hierarchical clustering builds a dendrogram based on expression profiles; agglomerative (bottom-up): connect closest profiles → build an average profile of the joined profiles → join close neighbours → repeat until the tree is built.",
    "star": true,
-   "id": "bioinformatics-051",
+   "id": "bioinformatics-050",
    "lecture": "bioinformatics"
   },
   {
@@ -7532,7 +7595,7 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Slide 59: K-means drawbacks — (1) we need to choose k; (2) different initial conditions can give different results. Result: k groups of genes that are regulated similarly.",
    "star": true,
-   "id": "bioinformatics-052",
+   "id": "bioinformatics-051",
    "lecture": "bioinformatics"
   },
   {
@@ -7547,7 +7610,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 61: GEO is an international public repository supported by NCBI that archives and freely distributes microarray, NGS and other high-throughput functional genomic data, with tools (GEO DataSets, GEO Profiles) to query and download.",
    "star": true,
-   "id": "bioinformatics-053",
+   "id": "bioinformatics-052",
    "lecture": "bioinformatics"
   },
   {
@@ -7561,7 +7624,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Slide 64: Human diseases — compare pathways in a healthy person to the same pathways in a diseased person to discover the roots of the disorder; Health improvement — develop new and more effective drugs.",
-   "id": "bioinformatics-054",
+   "id": "bioinformatics-053",
    "lecture": "bioinformatics"
   },
   {
@@ -7576,7 +7639,7 @@ window.QUESTION_BANK = {
    "answer": 0,
    "explanation": "Slide 65: KEGG (Kyoto Encyclopedia of Genes and Genomes) has been developed by Kanehisa Laboratories since 1995; a reference knowledge base for integrating and interpreting large-scale molecular data sets.",
    "star": true,
-   "id": "bioinformatics-055",
+   "id": "bioinformatics-054",
    "lecture": "bioinformatics"
   },
   {
@@ -7590,7 +7653,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 66: Systems information = pathway maps, pathway modules, reaction modules; Genomic = organisms (807 eukaryotes, 7267 bacteria, 400 archaea, viruses); Health = disease-related network elements; Chemical = metabolites and other chemicals.",
-   "id": "bioinformatics-056",
+   "id": "bioinformatics-055",
    "lecture": "bioinformatics"
   },
   {
@@ -7604,7 +7667,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 67: the Chemical information category is collectively called KEGG LIGAND; the Health information category integrated with drug labels is called KEGG MEDICUS.",
-   "id": "bioinformatics-057",
+   "id": "bioinformatics-056",
    "lecture": "bioinformatics"
   },
   {
@@ -7619,7 +7682,7 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Slide 71: significance — sequence = 'the secret code'; structure = 'implies function'; gene expression = transcriptomics (differentiation); biological pathway = 'ultimate integrated map'.",
    "star": true,
-   "id": "bioinformatics-058",
+   "id": "bioinformatics-057",
    "lecture": "bioinformatics"
   },
   {
@@ -7633,7 +7696,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 71: structure algorithms — visualization: PyMol, VMD, DeepView, RasMol; prediction: IntFOLD, RaptorX, minRMS.",
-   "id": "bioinformatics-059",
+   "id": "bioinformatics-058",
    "lecture": "bioinformatics"
   },
   {
@@ -7647,7 +7710,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Slide 71: databases — sequence: GenBank (or ENA), genome browser; structure: PDB, Cambridge structural database; gene expression: GEO, arrayExpress, TCGA, dbGaP; pathway: KEGG, BioCarta, Reactome.",
-   "id": "bioinformatics-060",
+   "id": "bioinformatics-059",
    "lecture": "bioinformatics"
   },
   {
@@ -7661,7 +7724,7 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Slide 71: pathway algorithms — shortest pathway calculation, network analysis, graph theory. Alignment = sequence; clustering = expression; IntFOLD/RaptorX/minRMS = structure.",
-   "id": "bioinformatics-061",
+   "id": "bioinformatics-060",
    "lecture": "bioinformatics"
   },
   {
@@ -7676,7 +7739,157 @@ window.QUESTION_BANK = {
    "answer": 2,
    "explanation": "Slide 73: challenges ahead — non-coding RNA, epigenetics, personalized genome sequences, linkage between molecules/genes/proteins (metabolism), computing power (AI). The completion of the first human genome sequence is 'only the beginning'.",
    "star": true,
+   "id": "bioinformatics-061",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is the CORRECT statement about local alignment sequences?",
+   "options": [
+    "It aligns the entire sequences",
+    "It is no longer used",
+    "It is only suitable for aligning two closely related sequences",
+    "It aligns only the domain with the highest level of similarity in each sequence."
+   ],
+   "answer": 3,
+   "explanation": "Lecturer's in-class quiz (W12). Local alignment (Smith–Waterman 1981, e.g. BLAST) aligns only the region/domain with the highest similarity; it works for divergent sequences and is still widely used. Aligning entire sequences = global alignment (Needleman–Wunsch).",
+   "star": true,
    "id": "bioinformatics-062",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Where should you look for data about biological pathways?",
+   "options": [
+    "PDB",
+    "GEO",
+    "UCSC Genome browser",
+    "KEGG"
+   ],
+   "answer": 3,
+   "explanation": "Lecturer's in-class quiz (W12). KEGG (also BioCarta, Reactome) = pathway databases. PDB = 3D structures, GEO = expression data, UCSC = genome browser.",
+   "star": true,
+   "id": "bioinformatics-063",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "What database in the NCBI can you find the “GenBank”?",
+   "options": [
+    "Gene",
+    "Pubmed",
+    "GEO dataset",
+    "Nucleotide"
+   ],
+   "answer": 3,
+   "explanation": "Lecturer's in-class quiz (W12). GenBank sequence records are searched through NCBI's Nucleotide database.",
+   "star": true,
+   "id": "bioinformatics-064",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which one of the statements is TRUE?",
+   "options": [
+    "All of the above.",
+    "Hierarchical agglomerative clustering is a tool that can be used for gene expression data analysis.",
+    "MinRMS is a tool for DNA or amino acid sequence alignment.",
+    "BLAST is a tool only for protein structure alignment."
+   ],
+   "answer": 1,
+   "explanation": "Lecturer's in-class quiz (W12). Hierarchical agglomerative clustering is used on gene expression data. MinRMS is a STRUCTURE alignment tool, and BLAST is a SEQUENCE alignment tool (DNA or protein), so 'All of the above' is false.",
+   "star": true,
+   "id": "bioinformatics-065",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following methods is an “Unsupervised” learning method?",
+   "options": [
+    "k-nearest-neighbor(KNN) for classification",
+    "Bayesian modeling",
+    "Logistic regression",
+    "Hierarchical and K-means clustering methods"
+   ],
+   "answer": 3,
+   "explanation": "Lecturer's in-class quiz (W12). Unsupervised = no labels, finds hidden patterns: hierarchical and K-means clustering. KNN, Bayesian modeling and logistic regression are supervised.",
+   "star": true,
+   "id": "bioinformatics-066",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Assuming that a sequence of one DNA is 5’-ATTGCAT-3’, what is the sequence of its complementary strand?",
+   "options": [
+    "5’-TACGTTA-3’",
+    "5’-ATGCAAT-3’",
+    "5’-ATTGCAT-3’",
+    "5’-TAACGTA-3’"
+   ],
+   "answer": 1,
+   "explanation": "Lecturer's in-class quiz (W12). Complement base by base (A↔T, G↔C) gives 3’-TAACGTA-5’; written 5’→3’ that is 5’-ATGCAAT-3’ (reverse complement).",
+   "star": true,
+   "id": "bioinformatics-067",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "If you want to know a protein's three-dimensional structure, which database might you look up?",
+   "options": [
+    "OMIM",
+    "PDB",
+    "Entrez",
+    "KEGG"
+   ],
+   "answer": 1,
+   "explanation": "Lecturer's in-class quiz (W12). PDB (Protein Data Bank) stores 3D structures of macromolecules (>200k structures).",
+   "star": true,
+   "id": "bioinformatics-068",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which algorithm below is irrelevant to sequence alignment?",
+   "options": [
+    "BLAST",
+    "TBLASTX",
+    "Global alignment",
+    "GEO2R"
+   ],
+   "answer": 3,
+   "explanation": "Lecturer's in-class quiz (W12). GEO2R is a GEO tool for differential gene-expression analysis, not alignment. BLAST, TBLASTX (translated vs translated) and global alignment are all alignment methods.",
+   "star": true,
+   "id": "bioinformatics-069",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which data elements are EXPRESSION data?",
+   "options": [
+    "Transcriptome profiling",
+    "DNA Sequence",
+    "Precision medicine",
+    "Protein structure"
+   ],
+   "answer": 0,
+   "explanation": "Lecturer's in-class quiz (W12). Gene expression data = transcriptomics / transcriptome profiling (microarray, RNA-seq).",
+   "star": true,
+   "id": "bioinformatics-070",
+   "lecture": "bioinformatics"
+  },
+  {
+   "type": "mcq",
+   "q": "Which data has the most significant data size produced from one biopsy sample, assuming in the same sequencing condition?",
+   "options": [
+    "Total RNA-sequencing data",
+    "Gene expression microarray data",
+    "Whole DNA genome data",
+    "Exome-sequencing data"
+   ],
+   "answer": 0,
+   "explanation": "Lecturer's in-class quiz (W12). Lecturer's answer key: total RNA-sequencing data.",
+   "star": true,
+   "id": "bioinformatics-071",
    "lecture": "bioinformatics"
   },
   {
@@ -7747,7 +7960,7 @@ window.QUESTION_BANK = {
     "2015"
    ],
    "answer": 3,
-   "explanation": "Slide 8 / Slide 15: The U.S. Precision Medicine Initiative was launched in 2015; All of Us is its core element.",
+   "explanation": "Slide 8 / Slide 15: The U.S. Precision Medicine Initiative was launched in 2015; All of Us is its core element. (In class the lecturer said 'from 2013', but the slide says 2015; 2013 is TriNetX's founding year.)",
    "star": true,
    "id": "data_analysis-005",
    "lecture": "data_analysis"
@@ -7776,7 +7989,7 @@ window.QUESTION_BANK = {
     "Over 4,000,000 enrolled; target 10,000,000+"
    ],
    "answer": 1,
-   "explanation": "Slide 9: Over 810,000 participants enrolled; target 1,000,000+ participants (one million or more from across the U.S.).",
+   "explanation": "Slide 9: Over 810,000 participants enrolled; target 1,000,000+ participants (one million or more from across the U.S.). (In class the lecturer said ~900,000 adults are now enrolled; the slide figure is 810K+.)",
    "id": "data_analysis-007",
    "lecture": "data_analysis"
   },
@@ -8472,6 +8685,76 @@ window.QUESTION_BANK = {
   },
   {
    "type": "mcq",
+   "q": "In the lecture, what size limit did the lecturer give for exporting a TMUCRD cohort as 'Data to go' to your own computer?",
+   "options": [
+    "Any size, as long as the IRB approves it",
+    "At most 1% of the ~4 million TMUCRD patients (about 40,000)",
+    "At most 1,000 patients per project",
+    "Export is never allowed; only aggregate reports leave"
+   ],
+   "answer": 1,
+   "explanation": "Lecture transcript: if the cohort is no more than 1% of the total population (~4 million, so ~40,000) you can take the data out ('data to go') and run it on your own computer. He contrasted this with All of Us, which is like 'report to go': only results leave the TRE.",
+   "id": "data_analysis-056",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Why did the lecturer say TMUCRD is needed for some studies even though the NHIRD covers almost all of Taiwan?",
+   "options": [
+    "NHIRD contains only patients from TMU hospitals",
+    "NHIRD contains no diagnosis codes",
+    "NHIRD records only insurance-paid items (ICD codes, drugs, costs), not lab values, echo or imaging reports",
+    "NHIRD is a genomic database without clinical data"
+   ],
+   "answer": 2,
+   "explanation": "Lecture transcript: the NHIRD records only what insurance paid (ICD diagnosis codes, drugs, costs). It has no lab values (e.g., eGFR for CKD staging), no LVEF, no CT/MRI reports and no self-pay items. TMUCRD has these (slide 29, 'Go Beyond Claims Data').",
+   "id": "data_analysis-057",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "Which example did the lecturer use for PRECISION (not personalized) medicine?",
+   "options": [
+    "Lung cancer patients with an EGFR mutation get targeted therapy; others get chemotherapy",
+    "CAR-T cells made from one patient's own T cells and injected back into that patient",
+    "A whole-genome test given to every newborn",
+    "A drug designed for one patient's unique tumor"
+   ],
+   "answer": 0,
+   "explanation": "Lecture transcript: personalized medicine is made for one person (e.g., CAR-T, about US$0.5 million, very expensive). Precision medicine finds the group a patient belongs to, e.g., EGFR-mutant lung cancer → targeted drug, otherwise chemotherapy. This matches slide 4: subgroups with similar biology.",
+   "id": "data_analysis-058",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "A study asks whether a GLP-1 drug (e.g., semaglutide/Mounjaro) is better than metformin for diabetic patients. According to the lecturer, what is the correct comparator (C)?",
+   "options": [
+    "Healthy people who take no drug",
+    "Diabetic patients treated with metformin",
+    "The same patients before they were diagnosed",
+    "Patients who stopped all drugs"
+   ],
+   "answer": 1,
+   "explanation": "Lecture transcript (PICO part): the comparator must be a fair alternative. To show a GLP-1 drug is better than metformin, the control group is diabetic patients on metformin and the case group is those on the GLP-1 drug. He also warned that the timing (T) you choose (6 months, 1 year, 3 years) can change the result, and reviewers will ask you to report all of them.",
+   "id": "data_analysis-059",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the lecture, which statement about analysing All of Us data in the Trusted Research Environment (TRE) is TRUE?",
+   "options": [
+    "Approved users can download individual-level records to a laptop",
+    "Analysis is free with no limit on computing power",
+    "Data stay in the TRE; exported tables are reviewed and must not show patient IDs or single values",
+    "Only SAS is available, and only on offline machines at TMU"
+   ],
+   "answer": 2,
+   "explanation": "Lecture transcript: you cannot download data from the TRE. You analyse it online (e.g., Jupyter) and only reports and results come out; a reviewer checks exported tables for patient information or single values. Computing costs money (new users get about US$200-300 of credit), and identity is checked by a video call with your passport or ID.",
+   "id": "data_analysis-060",
+   "lecture": "data_analysis"
+  },
+  {
+   "type": "mcq",
    "q": "According to the lecture, DNA sequencing (定序) is defined as:",
    "options": [
     "Measuring the total amount of DNA extracted from a tissue sample",
@@ -8596,7 +8879,7 @@ window.QUESTION_BANK = {
     "2005"
    ],
    "answer": 0,
-   "explanation": "Slides 6 and 9: Sanger sequencing (chain termination) dates from 1977. Slide 7 prints 1975, but the method was published in 1977 (Sanger himself was born in 1918). Don't confuse with 1953 (DNA double helix) or 1990 (start of the Human Genome Project).",
+   "explanation": "Slides 6 and 9: Sanger sequencing (chain termination) dates from 1977. Slide 7 prints 1975, but the method was published in 1977. Don't confuse with 1953 (DNA double helix) or 1990 (start of the Human Genome Project). (The lecturer said '1975' then '1977'; use 1977.)",
    "id": "sequencing-009",
    "lecture": "sequencing"
   },
@@ -8710,7 +8993,7 @@ window.QUESTION_BANK = {
     "~6-8 years then versus ~1-3 days today"
    ],
    "answer": 3,
-   "explanation": "Slide 15: Human Genome Project (1st sequence) ~6-8 years; Today ~1-3 days.",
+   "explanation": "Slide 15: Human Genome Project (1st sequence) ~6-8 years; Today ~1-3 days. Note: the HGP as a whole ran 13 years (1990–2003; the lecturer said '13 years'), but slide 15 gives ~6–8 years for the first sequence.",
    "star": true,
    "id": "sequencing-017",
    "lecture": "sequencing"
@@ -9128,7 +9411,7 @@ window.QUESTION_BANK = {
     "Sanger ABI (10^-3 %)"
    ],
    "answer": 0,
-   "explanation": "Slide 40: error rate (%) - Sanger 10^-3; Illumina 0.1; PacBio RSII 0.1-1; Oxford Nanopore 2-13.",
+   "explanation": "Slide 40: error rate (%) - Sanger 10^-3; Illumina 0.1; PacBio RSII 0.1-1; Oxford Nanopore 2-13. The lecturer added that Nanopore accuracy has since improved thanks to AI base-calling on the company's servers.",
    "star": true,
    "id": "sequencing-046",
    "lecture": "sequencing"
@@ -9248,6 +9531,820 @@ window.QUESTION_BANK = {
    "explanation": "Slide 43: the SAM/BAM example lists each read with chromosome (chr10), position and alignment fields, after FASTQ and before coverage.",
    "id": "sequencing-054",
    "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the lecturer, why is 1st-generation Sanger sequencing still used today even though NGS exists?",
+   "options": [
+    "It produces the most reads per run",
+    "It is the cheapest per base",
+    "It is the most accurate, so it is used to verify mutations found by NGS",
+    "It is the only method that can read RNA"
+   ],
+   "answer": 2,
+   "explanation": "Class (W14): Sanger is still the most accurate (error 0.001% vs Illumina 0.1%, ~100×), so mutations found with Illumina are verified by Sanger (slide 40).",
+   "star": true,
+   "id": "sequencing-055",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "How does NGS overcome its relatively high single-pass (single-base) error rate?",
+   "options": [
+    "By using longer fragments only",
+    "By sequencing the same position in many reads (high coverage) and taking the consensus/majority vote",
+    "By running Sanger on every read",
+    "By lowering the number of cycles to 50"
+   ],
+   "answer": 1,
+   "explanation": "Class (W14): read the same site many times; e.g. 8 reads C, 2 reads G → vote C. You need high coverage, ≥30X for a whole genome.",
+   "star": true,
+   "id": "sequencing-056",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the lecturer, the REAL limitation of short-read (2nd-generation) sequencing is:",
+   "options": [
+    "Its single-base error rate, which cannot be corrected",
+    "Its inability to read A and T",
+    "Detecting structural variations such as inversions and translocations",
+    "Its very high cost per base"
+   ],
+   "answer": 2,
+   "explanation": "Class (W14): the real problem is rearrangement (inversion, translocation: one part in gene A, one in gene B); short reads can't tell where they belong → use long-read sequencing.",
+   "star": true,
+   "id": "sequencing-057",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "Which sequencing platform is the only one that does NOT use colour (fluorescence) to identify A/C/G/T?",
+   "options": [
+    "Sanger (modern fluorescent)",
+    "Illumina",
+    "PacBio SMRT",
+    "Oxford Nanopore"
+   ],
+   "answer": 3,
+   "explanation": "Class (W14): Sanger, Illumina and PacBio use colour; Nanopore reads the ionic-current pattern as DNA passes through the pore (slide 39).",
+   "id": "sequencing-058",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "When DNA must be broken into fragments for sequencing, which is preferable and why?",
+   "options": [
+    "More, shorter fragments, because they are easier to read",
+    "Fewer, longer fragments, because they are easier to put back together",
+    "More fragments, because they lower cost",
+    "Fragment number does not matter"
+   ],
+   "answer": 1,
+   "explanation": "Class (W14): with 10,000 pieces it is very hard to put them back; fewer, longer fragments are better → why long-read sequencing is better.",
+   "id": "sequencing-059",
+   "lecture": "sequencing"
+  },
+  {
+   "type": "mcq",
+   "q": "The W15 lecture 'AI for Disease Diagnosis, Prevention & Treatment' focuses on using AI to analyse which set of data types?",
+   "options": [
+    "Only electronic health record billing codes",
+    "Only medical images such as X-ray and CT",
+    "Genomic, transcriptomic, proteomic, imaging and clinical data",
+    "Only wearable step counts and sleep data"
+   ],
+   "answer": 2,
+   "explanation": "Slide 3: 'Using AI to analyze genomic, transcriptomic, proteomic, imaging, and clinical data'; from pattern recognition to clinical decision support.",
+   "star": true,
+   "id": "ai_medicine-001",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In the slide 'Application of AI in Biomedical Signal Processing', which signals are acquired in step 1?",
+   "options": [
+    "Whole-genome sequencing reads",
+    "Mass spectrometry peptide spectra",
+    "ECG, EEG and biochemical sensor signals",
+    "Discharge summaries and clinical notes"
+   ],
+   "answer": 2,
+   "explanation": "Slide 2: 1. Biomedical signal acquisition (ECG, EEG, biochemical sensors) -> 2. AI model processing (feature extraction, DL/ML) -> 3. Clinical application: diagnosis (arrhythmia detection), prediction & risk assessment, personalized medicine.",
+   "id": "ai_medicine-002",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the correct order of the 'Typical AI Workflow in Medicine: From Raw Data to Deployed Model'?",
+   "options": [
+    "Data collection -> preprocessing -> training/validation -> prospective evaluation -> deployment",
+    "Deployment -> data collection -> preprocessing -> training/validation -> prospective evaluation",
+    "Preprocessing -> deployment -> data collection -> prospective evaluation -> training/validation",
+    "Training/validation -> data collection -> deployment -> preprocessing -> prospective evaluation"
+   ],
+   "answer": 0,
+   "explanation": "Slide 4: 1 Data collection & integration (EHR, imaging, wearables, genomics) -> 2 Preprocessing -> 3 Model training & validation on separate cohorts -> 4 Prospective evaluation & clinical trials -> 5 Deployment into radiology/pathology/EHR -> clinical practice.",
+   "star": true,
+   "id": "ai_medicine-003",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In the typical AI workflow (slide 4), which three steps make up 'Preprocessing'?",
+   "options": [
+    "Quality control, normalization and de-identification",
+    "Clinical trials, regulatory approval and billing",
+    "Feature attribution, ranking and reporting",
+    "Model deployment, monitoring and retraining"
+   ],
+   "answer": 0,
+   "explanation": "Slide 4: step 2 Preprocessing = quality control, normalization, de-identification.",
+   "id": "ai_medicine-004",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is given on slide 6 as a reason why we need AI in medicine?",
+   "options": [
+    "Omics, imaging and EHR data are growing faster than human capacity",
+    "Clinicians no longer need to make final decisions",
+    "Diseases are usually caused by a single gene",
+    "Medical data volumes have stayed constant since 2000"
+   ],
+   "answer": 0,
+   "explanation": "Slide 6: explosive growth of omics, imaging and EHR data outpacing human capacity; diseases are complex, driven by many small genetic and environmental effects; clinicians have limited time; AI detects subtle patterns.",
+   "id": "ai_medicine-005",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "According to 'From Data to Decisions' (slide 7), what is the role of AI in clinical decisions?",
+   "options": [
+    "A replacement that makes the final decision itself",
+    "An assistant that prioritizes, flags risk and suggests options",
+    "A billing tool used only after discharge",
+    "A database that stores raw genome sequences"
+   ],
+   "answer": 1,
+   "explanation": "Slide 7: 'AI as an assistant: prioritize, flag risk, suggest options'; 'Final decisions remain with clinicians'.",
+   "star": true,
+   "id": "ai_medicine-006",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In the 'Biomedical Data Types Overview' table, copy-number variations (CNVs) belong to which data type?",
+   "options": [
+    "Transcriptomic data",
+    "Proteomic data",
+    "Genomic data",
+    "Clinical data"
+   ],
+   "answer": 2,
+   "explanation": "Slide 8: Genomic data = DNA sequence, variants (SNVs, indels), CNVs, structural changes (translocations, inversions). Transcriptomic = bulk RNA-seq, scRNA-seq. Proteomic = mass spectrometry, protein arrays.",
+   "id": "ai_medicine-007",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In the 'AI, ML & DL: A Comparative Summary' table, which pairing of concept and scope is correct?",
+   "options": [
+    "AI = the goal; ML = the method; DL = the engine",
+    "AI = the engine; ML = the goal; DL = the method",
+    "AI = the method; ML = the engine; DL = the goal",
+    "AI = the goal; ML = the engine; DL = the method"
+   ],
+   "answer": 0,
+   "explanation": "Slide 9: AI = the goal (broad category of 'vehicles'); ML = the method (cars); DL = the engine (a Formula 1 race car). Examples: AI - chess bots, Siri; ML - spam filters, Netflix recommendations; DL - self-driving cars, ChatGPT, Midjourney.",
+   "star": true,
+   "id": "ai_medicine-008",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which learning type 'uses labeled data to predict outcomes' such as diagnosis and treatment response?",
+   "options": [
+    "Unsupervised learning",
+    "Generative models",
+    "Supervised learning",
+    "Clustering (subtyping)"
+   ],
+   "answer": 2,
+   "explanation": "Slide 10: Supervised learning uses labeled data to predict outcomes: diagnosis, outcome prediction, treatment response.",
+   "star": true,
+   "id": "ai_medicine-009",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which learning type 'finds hidden patterns in unlabeled data', e.g. clustering (subtyping) and anomaly detection?",
+   "options": [
+    "Unsupervised learning",
+    "Supervised learning",
+    "Generative models",
+    "Logistic classification"
+   ],
+   "answer": 0,
+   "explanation": "Slide 10: Unsupervised learning finds hidden patterns in unlabeled data: clustering (subtyping), anomaly detection, data exploration.",
+   "star": true,
+   "id": "ai_medicine-010",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Simulating data, imputing missing values and creating risk trajectories are uses of:",
+   "options": [
+    "Supervised learning",
+    "Generative models",
+    "Unsupervised learning",
+    "Radiomics"
+   ],
+   "answer": 1,
+   "explanation": "Slide 10: Generative models create new, realistic data instances: simulate data, impute missing values, create risk trajectories.",
+   "id": "ai_medicine-011",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "On 'Genomic Data in Disease Diagnosis', somatic sequencing is mainly used to find:",
+   "options": [
+    "Inherited risk for rare Mendelian disorders",
+    "Cancer driver mutations and actionable targets",
+    "Polygenic risk for coronary disease",
+    "Ancestry of the patient"
+   ],
+   "answer": 1,
+   "explanation": "Slide 11: Germline sequencing -> inherited disease risk and rare Mendelian disorders; Somatic sequencing -> cancer driver mutations and actionable targets; Polygenic risk scores -> common diseases (coronary disease, diabetes).",
+   "star": true,
+   "id": "ai_medicine-012",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is listed as a challenge for using genomic data in diagnosis (slide 11)?",
+   "options": [
+    "Sequencing is no longer available in hospitals",
+    "Genomic data are too small to analyse",
+    "All variants are already fully interpreted",
+    "Ancestry bias and variants of uncertain significance"
+   ],
+   "answer": 3,
+   "explanation": "Slide 11: Challenges = variant interpretation, ancestry bias, variants of uncertain significance (VUS).",
+   "star": true,
+   "id": "ai_medicine-013",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "ML models for genomic variant interpretation use which features to predict pathogenicity?",
+   "options": [
+    "Patient age, sex and blood pressure only",
+    "Image texture, shape and intensity",
+    "Hospital readmission and mortality rates",
+    "Sequence context, conservation and functional annotations"
+   ],
+   "answer": 3,
+   "explanation": "Slide 13: ML models predict pathogenicity of SNVs and copy-number changes using sequence context, conservation and functional annotations; support clinical geneticists diagnosing rare diseases; automated reports suggesting confirmatory tests and literature.",
+   "id": "ai_medicine-014",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "On 'Deep learning applications in human genomics using NGS data', DeepCpG (a GRU model) is used for:",
+   "options": [
+    "Classifying true and false variants from WES data",
+    "Predicting beta-lactamases for pharmacogenomics",
+    "Predicting protein-RNA binding from CLIP-seq",
+    "Predicting methylation states from single-cell data (epigenomics)"
+   ],
+   "answer": 3,
+   "explanation": "Slide 12: Epigenomics - GRU, e.g. DeepCpG (methylation states, single-cell). Variant calling - MLP/ANN, e.g. GARFIELD-NGS. Pharmacogenomics - CNN, e.g. DeepBL. Gene expression & regulation - BLSTM, e.g. DeepCLIP. Disease variants - RNN, e.g. DeepMILO.",
+   "id": "ai_medicine-015",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In the table of deep-learning tools for disease variants, PrimateAI is used to:",
+   "options": [
+    "Identify facial phenotypes of genetic disorders",
+    "Predict miRNA precursors",
+    "Predict 3D chromatin insulator loops",
+    "Classify the pathogenicity of missense mutations"
+   ],
+   "answer": 3,
+   "explanation": "Slide 14: PrimateAI (CNN, Illumina) - classify pathogenicity of missense mutations. DeepGestalt - facial phenotypes (Face2Gene). DeepMiRGene - miRNA precursors. DeepMILO - non-coding variants on 3D chromatin structure.",
+   "star": true,
+   "id": "ai_medicine-016",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which tool in the slide-14 table identifies facial phenotypes of genetic disorders from images (via Face2Gene)?",
+   "options": [
+    "DeepGestalt",
+    "ExPecto",
+    "DeepWAS",
+    "Basset"
+   ],
+   "answer": 0,
+   "explanation": "Slide 14: DeepGestalt (CNN), input image -> txt, available through the Face2Gene application.",
+   "id": "ai_medicine-017",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "'Non-Coding and Regulatory Genomics': AI is used to identify which elements in non-coding regions?",
+   "options": [
+    "Exons, start codons and stop codons",
+    "Ribosomes, mitochondria and nuclei",
+    "Enhancers, promoters and silencers",
+    "Peptides, glycans and lipids"
+   ],
+   "answer": 2,
+   "explanation": "Slide 15 (Briefings in Bioinformatics 2024): AI deciphers functional roles of non-coding regions, identifying enhancers, promoters and other regulatory elements (table: promoter, enhancer, silencer tools, mostly CNN-based, input = DNA sequence).",
+   "id": "ai_medicine-018",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which application is listed under 'AI in Cancer Genomics & Transcriptomics'?",
+   "options": [
+    "Measuring blood pressure from wearables",
+    "Predicting hospital readmission from notes",
+    "Inferring tissue of origin from molecular signatures",
+    "Detecting arrhythmia from ECG signals"
+   ],
+   "answer": 2,
+   "explanation": "Slide 16: classify tumour types/subtypes; infer tissue of origin from molecular signatures; expression signatures predict prognosis and therapy response; scRNA-seq + ML map tumour heterogeneity and microenvironment.",
+   "id": "ai_medicine-019",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "On 'AI on Transcriptomic Data', PCA and autoencoders are used for:",
+   "options": [
+    "Dimensionality reduction of high-dimensional RNA-seq data",
+    "Peptide identification in mass spectrometry",
+    "De-identification of patient records",
+    "Measuring tumour volume on CT"
+   ],
+   "answer": 0,
+   "explanation": "Slide 17: dimensionality reduction (PCA, autoencoders); clustering to discover new cell types or disease stages; DE + ML to find diagnostic gene signatures; trajectory models to infer disease progression or cell differentiation paths.",
+   "star": true,
+   "id": "ai_medicine-020",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Why is proteomics important in disease, according to slide 18?",
+   "options": [
+    "Proteins never change after translation",
+    "Proteins can only be measured by microscopy",
+    "Proteins are closer to phenotype than DNA or RNA",
+    "Proteins carry the inherited genetic code"
+   ],
+   "answer": 2,
+   "explanation": "Slide 18: proteins are closer to phenotype than DNA/RNA; mass spectrometry measures protein abundance at scale; post-translational modifications add another layer of regulation; common use = biomarker discovery.",
+   "star": true,
+   "id": "ai_medicine-021",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is an AI task for proteomics data analysis (slide 19)?",
+   "options": [
+    "Predicting mass spectra from amino acid sequences",
+    "Predicting readmission from discharge notes",
+    "Calculating polygenic risk scores",
+    "Extracting radiomic texture features"
+   ],
+   "answer": 0,
+   "explanation": "Slide 19: DL for peak detection and peptide identification in MS data; predict mass spectra from amino acid sequences to improve identification rates; classify disease vs control; feature selection for biomarkers.",
+   "id": "ai_medicine-022",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "AlphaFold takes which input and produces which output?",
+   "options": [
+    "DNA variant -> splicing impact score",
+    "Amino acid sequence -> predicted 3D protein structure",
+    "CT image -> tumour segmentation mask",
+    "RNA-seq counts -> cell clusters"
+   ],
+   "answer": 1,
+   "explanation": "Slide 20: AlphaFold - AI for protein structure prediction. Input: amino acid sequence; AI model: deep neural network (evolutionary info + structural constraints, refinement loop); output: 3D structure with pLDDT confidence score; applications: drug discovery, disease research, bioengineering.",
+   "star": true,
+   "id": "ai_medicine-023",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "What advantage of multi-omics models is stated on slide 21?",
+   "options": [
+    "They need only one data type to work",
+    "They remove the need for clinicians",
+    "More robust diagnostic signatures than single-modality models",
+    "They avoid any data preprocessing step"
+   ],
+   "answer": 2,
+   "explanation": "Slide 21: genomics + transcriptomics + proteomics + metabolomics -> data integration & preprocessing -> unified AI model -> predictive insights & biomarker discovery; reveals pathways/networks; more robust than single-modality models.",
+   "star": true,
+   "id": "ai_medicine-024",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In medical imaging, 'radiomics' refers to:",
+   "options": [
+    "Predicting mutations from blood cfDNA",
+    "Engineered image features such as texture, shape and intensity",
+    "Measuring protein abundance by mass spectrometry",
+    "Storing images in an EHR system"
+   ],
+   "answer": 1,
+   "explanation": "Slide 22: radiomics = engineered features (texture, shape, intensity); deep learning = CNNs extracting complex image patterns; quantitative imaging biomarkers for early detection.",
+   "star": true,
+   "id": "ai_medicine-025",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Radiogenomics uses AI to:",
+   "options": [
+    "Predict key mutations non-invasively from MRI or CT",
+    "Sequence tumour DNA directly from images",
+    "Replace all imaging with liquid biopsy",
+    "Store genome data inside DICOM files"
+   ],
+   "answer": 0,
+   "explanation": "Slide 23: correlate imaging features with molecular subtypes; non-invasive prediction of key mutations from MRI/CT; reduce need for repeated biopsies; dynamic monitoring of molecular status.",
+   "star": true,
+   "id": "ai_medicine-026",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is an example of UNSTRUCTURED clinical/EHR data on slide 24?",
+   "options": [
+    "Laboratory test values",
+    "Medication lists",
+    "Vital signs",
+    "Clinical notes and discharge summaries"
+   ],
+   "answer": 3,
+   "explanation": "Slide 24: structured = diagnoses, labs, medications, vitals; unstructured = clinical notes, discharge summaries; predictive tasks = readmission, mortality, sepsis, adverse events.",
+   "id": "ai_medicine-027",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In 'Example Workflow: Building a Multimodal Model', what is the FIRST step?",
+   "options": [
+    "Deploy the model into the EHR system",
+    "Train the model on all available data",
+    "Define a clear clinical question (e.g. early sepsis detection)",
+    "Plan prospective validation"
+   ],
+   "answer": 2,
+   "explanation": "Slide 25: define a clear clinical question -> collect and harmonize omics/imaging/clinical data -> split into development, validation, test cohorts; handle class imbalance -> train/evaluate, compare with existing risk scores -> plan prospective validation and clinical integration.",
+   "star": true,
+   "id": "ai_medicine-028",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "'Opportunistic screening' in AI-based prevention means:",
+   "options": [
+    "Screening only patients who request it",
+    "Ordering a new scan for every patient",
+    "Screening with questionnaires instead of images",
+    "Using existing CT or MRI scans to look for additional risk markers"
+   ],
+   "answer": 3,
+   "explanation": "Slide 26: identify high-risk individuals; AI-enhanced screening in mammography, colonoscopy and retinal imaging; opportunistic screening using existing CT/MRI; goal = detect disease earlier.",
+   "id": "ai_medicine-029",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In treatment monitoring, liquid biopsy plus AI is used to detect minimal residual disease using:",
+   "options": [
+    "cfDNA or cfRNA",
+    "Whole slide images",
+    "Discharge summaries",
+    "ECG signals"
+   ],
+   "answer": 0,
+   "explanation": "Slide 27: longitudinal imaging measures tumour volume; liquid biopsy + AI detects minimal residual disease using cfDNA or cfRNA; proteomic signatures indicate relapse/toxicity; closed-loop systems adjust therapy.",
+   "star": true,
+   "id": "ai_medicine-030",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which challenge areas does the lecture list as learning objectives for AI in medicine?",
+   "options": [
+    "Speed, colour, memory and screen size",
+    "Cost, branding, marketing and sales",
+    "Bias, interpretability, regulation and safety",
+    "Storage, printing, scanning and faxing"
+   ],
+   "answer": 2,
+   "explanation": "Slide 5 learning objectives: appreciate challenges - bias, interpretability, regulation, and safety.",
+   "id": "ai_medicine-031",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "What is a genetic variant?",
+   "options": [
+    "A temporary change in mRNA level after a meal",
+    "Any protein modification after translation",
+    "A sequencing error that disappears on re-run",
+    "A permanent change in DNA sequence compared with a reference genome"
+   ],
+   "answer": 3,
+   "explanation": "Class (transcript/notes): a variant is a difference from the reference sequence; student notes: 'a permanent change or difference in the DNA sequence compared to a reference genome'.",
+   "star": true,
+   "id": "ai_medicine-032",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In a variant written as A>G (e.g. in gnomAD), what do A and G mean?",
+   "options": [
+    "A = reference allele; G = alternate allele observed",
+    "A = alternate allele; G = reference allele",
+    "A = amino acid; G = gene name",
+    "A = adenine count; G = guanine count"
+   ],
+   "answer": 0,
+   "explanation": "Class (transcript): 'It means that this is an A to G change. A is the reference... G is the [variant] observed in the population.'",
+   "star": true,
+   "id": "ai_medicine-033",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which database did the lecturer use to look up ALL variants observed in a gene or region across populations (e.g. PCSK9)?",
+   "options": [
+    "GEO",
+    "gnomAD",
+    "PDB",
+    "KEGG"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): a student guessed GEO - 'Not really'; the lecturer showed gnomAD, searchable by gene, variant or region, listing every variant and its allele frequency.",
+   "star": true,
+   "id": "ai_medicine-034",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "What does ClinVar store, as shown in class?",
+   "options": [
+    "Protein 3D structures solved by X-ray",
+    "Variants with clinical annotations, e.g. pathogenic or benign",
+    "Gene expression microarray datasets",
+    "Biological pathway maps"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): ClinVar = clinical variation; stores variants with clinical interpretation (condition; pathogenic, likely pathogenic, benign); includes SNVs and copy-number variations. gnomAD contains many more variants than ClinVar.",
+   "star": true,
+   "id": "ai_medicine-035",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In HGVS notation c.-73A>G, what does '-73' indicate?",
+   "options": [
+    "Absolute position 73 on chromosome 1",
+    "The 73rd amino acid of the protein",
+    "73 nucleotides upstream (5') of the ATG start codon, in the 5' UTR",
+    "73 nucleotides after the stop codon"
+   ],
+   "answer": 2,
+   "explanation": "Class (transcript): the variant ID gives the absolute genomic position, while HGVS c. gives a relative position on the transcript. c.1 = A of ATG; negative numbers = before ATG (5' UTR); c.*N = after the stop codon (3' UTR). This answers the '??' in the notes.",
+   "star": true,
+   "id": "ai_medicine-036",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In gnomAD, how does the variant ID (e.g. 9-55039774-A-G) differ from the HGVS c. notation?",
+   "options": [
+    "The ID is relative to a transcript; c. is absolute",
+    "The ID is an absolute genomic position; c. is relative to a transcript",
+    "Both give the protein amino-acid position",
+    "The ID gives allele frequency; c. gives the gene name"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): 'This is the absolute position. This is a relative position' - the variant ID = chromosome-position-ref-alt on the reference genome; HGVS c. is relative to the coding sequence of a transcript.",
+   "id": "ai_medicine-037",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In HGVS nomenclature, which prefix describes a change at the PROTEIN level?",
+   "options": [
+    "c.",
+    "p.",
+    "g.",
+    "r."
+   ],
+   "answer": 1,
+   "explanation": "HGVS (shown in gnomAD in class): g. = genomic reference, c. = coding DNA (transcript) reference, p. = protein, r. = RNA. Example p.Glu7Val in HBB.",
+   "id": "ai_medicine-038",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "The AlphaGenome demo used HBB at chr11:5,225,463-5,227,071 on which reference genome build?",
+   "options": [
+    "GRCh37 (hg19) only",
+    "CHM13 mouse build",
+    "PDB build 2",
+    "GRCh38 (hg38)"
+   ],
+   "answer": 3,
+   "explanation": "AlphaGenome demo: coordinates were on GRCh38 (= UCSC hg38). The human reference build is maintained by the Genome Reference Consortium (GRC) - answers 'who defines the reference genome?' in the notes.",
+   "id": "ai_medicine-039",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the main purpose of AlphaGenome (Google DeepMind) as taught in class?",
+   "options": [
+    "Predict the functional impact of each DNA variant to rank them",
+    "Predict a protein's 3D structure from amino acids",
+    "Store clinical annotations of variants",
+    "Assemble a new reference genome"
+   ],
+   "answer": 0,
+   "explanation": "Class (transcript): 'AlphaGenome is trying to predict the function of each individual variant' - e.g. among ~100 variants it helps rank which is most influential (may change TF binding, amino acid, or splice junction). (AlphaFold, slide 20, predicts protein structure.)",
+   "star": true,
+   "id": "ai_medicine-040",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "How do you interpret the AlphaGenome AVI (variant impact) score?",
+   "options": [
+    "Lower score = greater predicted impact",
+    "Score = allele frequency in Europeans",
+    "Score = number of exons in the gene",
+    "Higher score = greater predicted impact of the variant"
+   ],
+   "answer": 3,
+   "explanation": "Class (transcript): 'the higher the score, the more impact it might cause'; the total score is the sum of different categories (protein impact, splicing, etc.).",
+   "star": true,
+   "id": "ai_medicine-041",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "An AlphaGenome score of 32.2 was reported as 'top 0.06%'. What does this Phred-style scale mean?",
+   "options": [
+    "Score = percentage; 32.2 means top 32.2%",
+    "Score = -10 log10(fraction); 30 = top 0.1%, 20 = top 1%",
+    "Score = number of affected tissues",
+    "Score = probability the variant is benign"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): a raw score 'means nothing to you', but 'among all variants... it's on the top 0.06%' -> important. Phred: 10 = top 10%, 20 = top 1%, 30 = top 0.1%; 32.2 -> 10^-3.22 = 0.06%.",
+   "star": true,
+   "id": "ai_medicine-042",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In AlphaGenome, the feature attribution showed splicing contributing ~64% of a variant's score. This means:",
+   "options": [
+    "The variant changes 64% of the protein",
+    "64% of people carry this variant",
+    "The variant is benign in 64% of tissues",
+    "The variant's predicted impact is mainly on splicing"
+   ],
+   "answer": 3,
+   "explanation": "Class (transcript): 'splicing contributes 64% of the score. It means that this variant impacts the splicing function' (splice site usage, splice junctions, splice sites).",
+   "star": true,
+   "id": "ai_medicine-043",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "What did the lecturer say about exonic versus intronic variants in AlphaGenome?",
+   "options": [
+    "Only exonic variants can have any impact",
+    "Exonic variants more often affect protein, but intronic ones can still score high",
+    "Intronic variants always score zero",
+    "Exonic and intronic variants are never shown"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): in exons there is more chance to change the amino acid (missense), but 'even if it's in an intron, it can still cause [a high] impact'. Notes: exons more impact; some introns have high AVI.",
+   "star": true,
+   "id": "ai_medicine-044",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In AlphaGenome's Locus view, what can you see?",
+   "options": [
+    "Only the protein 3D structure",
+    "A list of PubMed papers on the gene",
+    "Patient-level clinical records",
+    "A window around the variant showing impact scores of nearby variants"
+   ],
+   "answer": 3,
+   "explanation": "Class (transcript): the locus is a window (e.g. 500 bp upstream/downstream) around the variant, letting you compare nearby variants' impact, coloured by category.",
+   "id": "ai_medicine-045",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "If you know the gene but not a specific variant, how did the lecturer suggest using AlphaGenome?",
+   "options": [
+    "AlphaGenome cannot be used without a variant",
+    "Search PDB instead of AlphaGenome",
+    "Search the gene/region to see predicted impacts of its variants",
+    "Upload a CT image of the patient"
+   ],
+   "answer": 2,
+   "explanation": "Class (transcript): 'If you don't [have] the variant, you just know the gene, then you want to know... is there any variant of this gene [with high predicted impact]... this is how you go to find it' (PCSK9 example).",
+   "id": "ai_medicine-046",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Approximately how many prediction tracks (features) does AlphaGenome use, per the lecture?",
+   "options": [
+    "About 5-6",
+    "About 50-60",
+    "About 5,000-6,000",
+    "About 5-6 million"
+   ],
+   "answer": 2,
+   "explanation": "Class (transcript): 'AlphaGenome... happened to have like 5000 or 6000 features... for each feature we call it a track' (splicing, protein coding, etc.).",
+   "id": "ai_medicine-047",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "The same AlphaGenome variant can show different impact across tissues. What did the class example conclude?",
+   "options": [
+    "Impact is identical in every tissue",
+    "Tissue data are not available in AlphaGenome",
+    "Only blood tissue is ever shown",
+    "Top tissues were nervous system, suggesting neurological relevance"
+   ],
+   "answer": 3,
+   "explanation": "Class (transcript): 'the same impact will be different in different tissues'; for the example the top 3 tissues were brain/nervous system -> 'related to the neurological disease'.",
+   "id": "ai_medicine-048",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "In the group exercise (APOE variants), why did the lecturer suggest using rsIDs?",
+   "options": [
+    "rsIDs give the protein 3D structure",
+    "rsIDs are easier to use than long position numbers",
+    "rsIDs exist only in AlphaGenome",
+    "rsIDs show the clinical diagnosis"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): 'It's easier to use the rsID because the position number will be quite [long]... it doesn't mean anything'; the database also showed allele frequency differing by population (e.g. higher in African than East Asian/European).",
+   "id": "ai_medicine-049",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "For the group exercise, what 'control' comparison did the lecturer suggest?",
+   "options": [
+    "A different alternate allele at the same position (e.g. T>C vs T>A)",
+    "The same variant in a different patient's CT",
+    "A variant from a mouse genome",
+    "A random gene from another chromosome"
+   ],
+   "answer": 0,
+   "explanation": "Class (transcript): 'the reference is T, the alternative allele is C... you can choose the same position with a different allele' to test whether another allele has a stronger impact.",
+   "id": "ai_medicine-050",
+   "lecture": "ai_medicine"
+  },
+  {
+   "type": "mcq",
+   "q": "Which ways of accessing AlphaGenome were mentioned in class?",
+   "options": [
+    "Only by mailing DNA samples to DeepMind",
+    "Web browser (with registration), API, or via a Gemini agent",
+    "Only through the hospital EHR",
+    "Only via the PDB website"
+   ],
+   "answer": 1,
+   "explanation": "Class (transcript): access through the API or with Gemini; in class they registered and used the browser. The video showed an agent prioritising HBB variants and cross-referencing ClinVar 'without writing any code'.",
+   "id": "ai_medicine-051",
+   "lecture": "ai_medicine"
   }
  ]
 };

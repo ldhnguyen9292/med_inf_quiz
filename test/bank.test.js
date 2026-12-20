@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert");
 const { loadBank, pickSet } = require("../duel/bank");
 
-const FINAL = new Set(["genome", "infrastructure", "bioinformatics", "data_analysis", "sequencing"]);
+const FINAL = new Set(["genome", "infrastructure", "bioinformatics", "data_analysis", "sequencing", "ai_medicine"]);
 
 test("loadBank keeps only valid MCQs", () => {
   const bank = loadBank();
@@ -14,9 +14,9 @@ test("loadBank keeps only valid MCQs", () => {
   }
 });
 
-test("pickSet final has the 271 final-exam questions", () => {
+test("pickSet final has the 346 final-exam questions", () => {
   const final = pickSet(loadBank(), "final");
-  assert.strictEqual(final.length, 271);
+  assert.strictEqual(final.length, 346);
   for (const q of final) assert.ok(FINAL.has(q.lecture), q.lecture);
 });
 

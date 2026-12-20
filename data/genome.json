@@ -172,7 +172,7 @@
    "$30 billion"
   ],
   "answer": 2,
-  "explanation": "Slide 9: the HGP cost $3 billion.",
+  "explanation": "Slide 9: the HGP cost $3 billion. (Class: the transcript's '3,000,000 USD' is an audio error; the slide says $3 billion.)",
   "star": true
  },
  {
@@ -619,5 +619,66 @@
   ],
   "answer": 1,
   "explanation": "Slide 28: FDA E18 guidance, MARCH 2018. (The Taiwan Chinese version is dated 111年12月.)"
+ },
+ {
+  "type": "mcq",
+  "q": "Why did the Human Genome Project sequence DNA pooled from several donors instead of a single individual?",
+  "options": [
+   "Mainly to avoid privacy issues of publishing one person's genome",
+   "Because one person's DNA is too short to sequence",
+   "To sequence only disease-causing genes",
+   "Because the law required 100 donors"
+  ],
+  "answer": 0,
+  "explanation": "Class (W10): publishing one identifiable person's genome raises privacy issues, so the HGP used a mix of donors (93% from 11 donors, 7% from one; Slide 9)."
+ },
+ {
+  "type": "mcq",
+  "q": "Down syndrome, cited in the lecture as an example of large-scale genomic variation, is caused by:",
+  "options": [
+   "A single nucleotide polymorphism on chromosome 21",
+   "An inversion within chromosome 21",
+   "An extra copy of chromosome 21 (trisomy 21)",
+   "A deletion on the Y chromosome"
+  ],
+  "answer": 2,
+  "explanation": "Class (W10): variation goes up to whole chromosomes; Down syndrome = one extra chromosome 21 (aneuploidy, Slide 12)."
+ },
+ {
+  "type": "mcq",
+  "q": "Why was ~8% of the human genome missing from the 2003 HGP reference sequence?",
+  "options": [
+   "Those regions were deliberately kept private",
+   "They were highly repetitive regions and gaps that 2003 technology could not resolve",
+   "They contain no DNA",
+   "They exist only in the Y chromosome"
+  ],
+  "answer": 1,
+  "explanation": "Class (W10): the 2003 reference covered only 92% because of repeats and gaps; the first complete gapless genome came in March 2022 (Slide 9)."
+ },
+ {
+  "type": "mcq",
+  "q": "In the lecture's CNV example, Individual 1 carries 3 and 3 copies of a segment and Individual 2 carries 5 and 1. Which copy-number combinations could their child inherit?",
+  "options": [
+   "3/3 only",
+   "5/1 only",
+   "3/5 or 3/1",
+   "4/4 or 2/2"
+  ],
+  "answer": 2,
+  "explanation": "Class (W10, Slide 17): each parent passes one chromosome. Individual 1 always passes 3; Individual 2 passes 5 or 1 → child 3/5 or 3/1.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "According to the in-class discussion on BRCA1/BRCA2, a woman who carries a pathogenic BRCA1 variant:",
+  "options": [
+   "Will certainly develop breast cancer",
+   "Has a higher risk of breast cancer but may never develop it",
+   "Is protected against breast cancer",
+   "Carries only a somatic mutation"
+  ],
+  "answer": 1,
+  "explanation": "Class (W10, why harmful variants persist): BRCA1/2 carriers have a higher lifetime risk, but the variant does not guarantee cancer."
  }
 ]
