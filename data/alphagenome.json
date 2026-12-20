@@ -1,0 +1,252 @@
+[
+ {
+  "type": "mcq",
+  "q": "What is a genetic variant?",
+  "options": [
+   "A temporary change in mRNA level after a meal",
+   "Any protein modification after translation",
+   "A sequencing error that disappears on re-run",
+   "A permanent change in DNA sequence compared with a reference genome"
+  ],
+  "answer": 3,
+  "explanation": "Class (transcript/notes): a variant is a difference from the reference sequence; student notes: 'a permanent change or difference in the DNA sequence compared to a reference genome'.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In a variant written as A>G (e.g. in gnomAD), what do A and G mean?",
+  "options": [
+   "A = reference allele; G = alternate allele observed",
+   "A = alternate allele; G = reference allele",
+   "A = amino acid; G = gene name",
+   "A = adenine count; G = guanine count"
+  ],
+  "answer": 0,
+  "explanation": "Class (transcript): 'It means that this is an A to G change. A is the reference... G is the [variant] observed in the population.'",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "Which database did the lecturer use to look up ALL variants observed in a gene or region across populations (e.g. PCSK9)?",
+  "options": [
+   "GEO",
+   "gnomAD",
+   "PDB",
+   "KEGG"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): a student guessed GEO - 'Not really'; the lecturer showed gnomAD, searchable by gene, variant or region, listing every variant and its allele frequency.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What does ClinVar store?",
+  "options": [
+   "Protein 3D structures solved by X-ray",
+   "Variants with clinical annotations, e.g. pathogenic or benign",
+   "Gene expression microarray datasets",
+   "Biological pathway maps"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): ClinVar = clinical variation; stores variants with clinical interpretation (condition; pathogenic, likely pathogenic, benign); includes SNVs and copy-number variations. gnomAD contains many more variants than ClinVar.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In HGVS notation c.-73A>G, what does '-73' indicate?",
+  "options": [
+   "Absolute position 73 on chromosome 1",
+   "The 73rd amino acid of the protein",
+   "73 nucleotides upstream (5') of the ATG start codon, in the 5' UTR",
+   "73 nucleotides after the stop codon"
+  ],
+  "answer": 2,
+  "explanation": "Class (transcript): the variant ID gives the absolute genomic position, while HGVS c. gives a relative position on the transcript. c.1 = A of ATG; negative numbers = before ATG (5' UTR); c.*N = after the stop codon (3' UTR). This answers the '??' in the notes.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In gnomAD, how does the variant ID (e.g. 9-55039774-A-G) differ from the HGVS c. notation?",
+  "options": [
+   "The ID is relative to a transcript; c. is absolute",
+   "The ID is an absolute genomic position; c. is relative to a transcript",
+   "Both give the protein amino-acid position",
+   "The ID gives allele frequency; c. gives the gene name"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): 'This is the absolute position. This is a relative position' - the variant ID = chromosome-position-ref-alt on the reference genome; HGVS c. is relative to the coding sequence of a transcript."
+ },
+ {
+  "type": "mcq",
+  "q": "In HGVS nomenclature, which prefix describes a change at the PROTEIN level?",
+  "options": [
+   "c.",
+   "p.",
+   "g.",
+   "r."
+  ],
+  "answer": 1,
+  "explanation": "HGVS (shown in gnomAD in class): g. = genomic reference, c. = coding DNA (transcript) reference, p. = protein, r. = RNA. Example p.Glu7Val in HBB."
+ },
+ {
+  "type": "mcq",
+  "q": "The AlphaGenome demo used HBB at chr11:5,225,463-5,227,071 on which reference genome build?",
+  "options": [
+   "GRCh37 (hg19) only",
+   "CHM13 mouse build",
+   "PDB build 2",
+   "GRCh38 (hg38)"
+  ],
+  "answer": 3,
+  "explanation": "AlphaGenome demo: coordinates were on GRCh38 (= UCSC hg38). The human reference build is maintained by the Genome Reference Consortium (GRC) - answers 'who defines the reference genome?' in the notes."
+ },
+ {
+  "type": "mcq",
+  "q": "What is the main purpose of AlphaGenome (Google DeepMind) as taught in class?",
+  "options": [
+   "Predict the functional impact of each DNA variant to rank them",
+   "Predict a protein's 3D structure from amino acids",
+   "Store clinical annotations of variants",
+   "Assemble a new reference genome"
+  ],
+  "answer": 0,
+  "explanation": "Class (transcript): 'AlphaGenome is trying to predict the function of each individual variant' - e.g. among ~100 variants it helps rank which is most influential (may change TF binding, amino acid, or splice junction). (AlphaFold, W15 slide 20, predicts protein structure.)",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "How do you interpret the AlphaGenome AVI (variant impact) score?",
+  "options": [
+   "Lower score = greater predicted impact",
+   "Score = allele frequency in Europeans",
+   "Score = number of exons in the gene",
+   "Higher score = greater predicted impact of the variant"
+  ],
+  "answer": 3,
+  "explanation": "Class (transcript): 'the higher the score, the more impact it might cause'; the total score is the sum of different categories (protein impact, splicing, etc.).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "An AlphaGenome score of 32.2 was reported as 'top 0.06%'. What does this Phred-style scale mean?",
+  "options": [
+   "Score = percentage; 32.2 means top 32.2%",
+   "Score = -10 log10(fraction); 30 = top 0.1%, 20 = top 1%",
+   "Score = number of affected tissues",
+   "Score = probability the variant is benign"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): a raw score 'means nothing to you', but 'among all variants... it's on the top 0.06%' -> important. Phred: 10 = top 10%, 20 = top 1%, 30 = top 0.1%; 32.2 -> 10^-3.22 = 0.06%.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In AlphaGenome, the feature attribution showed splicing contributing ~64% of a variant's score. This means:",
+  "options": [
+   "The variant changes 64% of the protein",
+   "64% of people carry this variant",
+   "The variant is benign in 64% of tissues",
+   "The variant's predicted impact is mainly on splicing"
+  ],
+  "answer": 3,
+  "explanation": "Class (transcript): 'splicing contributes 64% of the score. It means that this variant impacts the splicing function' (splice site usage, splice junctions, splice sites).",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "What did the lecturer say about exonic versus intronic variants in AlphaGenome?",
+  "options": [
+   "Only exonic variants can have any impact",
+   "Exonic variants more often affect protein, but intronic ones can still score high",
+   "Intronic variants always score zero",
+   "Exonic and intronic variants are never shown"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): in exons there is more chance to change the amino acid (missense), but 'even if it's in an intron, it can still cause [a high] impact'. Notes: exons more impact; some introns have high AVI.",
+  "star": true
+ },
+ {
+  "type": "mcq",
+  "q": "In AlphaGenome's Locus view, what can you see?",
+  "options": [
+   "Only the protein 3D structure",
+   "A list of PubMed papers on the gene",
+   "Patient-level clinical records",
+   "A window around the variant showing impact scores of nearby variants"
+  ],
+  "answer": 3,
+  "explanation": "Class (transcript): the locus is a window (e.g. 500 bp upstream/downstream) around the variant, letting you compare nearby variants' impact, coloured by category."
+ },
+ {
+  "type": "mcq",
+  "q": "If you know the gene but not a specific variant, how did the lecturer suggest using AlphaGenome?",
+  "options": [
+   "AlphaGenome cannot be used without a variant",
+   "Search PDB instead of AlphaGenome",
+   "Search the gene/region to see predicted impacts of its variants",
+   "Upload a CT image of the patient"
+  ],
+  "answer": 2,
+  "explanation": "Class (transcript): 'If you don't [have] the variant, you just know the gene, then you want to know... is there any variant of this gene [with high predicted impact]... this is how you go to find it' (PCSK9 example)."
+ },
+ {
+  "type": "mcq",
+  "q": "Approximately how many prediction tracks (features) does AlphaGenome use, per the lecture?",
+  "options": [
+   "About 5-6",
+   "About 50-60",
+   "About 5,000-6,000",
+   "About 5-6 million"
+  ],
+  "answer": 2,
+  "explanation": "Class (transcript): 'AlphaGenome... happened to have like 5000 or 6000 features... for each feature we call it a track' (splicing, protein coding, etc.)."
+ },
+ {
+  "type": "mcq",
+  "q": "The same AlphaGenome variant can show different impact across tissues. What did the class example conclude?",
+  "options": [
+   "Impact is identical in every tissue",
+   "Tissue data are not available in AlphaGenome",
+   "Only blood tissue is ever shown",
+   "Top tissues were nervous system, suggesting neurological relevance"
+  ],
+  "answer": 3,
+  "explanation": "Class (transcript): 'the same impact will be different in different tissues'; for the example the top 3 tissues were brain/nervous system -> 'related to the neurological disease'."
+ },
+ {
+  "type": "mcq",
+  "q": "In the group exercise (APOE variants), why did the lecturer suggest using rsIDs?",
+  "options": [
+   "rsIDs give the protein 3D structure",
+   "rsIDs are easier to use than long position numbers",
+   "rsIDs exist only in AlphaGenome",
+   "rsIDs show the clinical diagnosis"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): 'It's easier to use the rsID because the position number will be quite [long]... it doesn't mean anything'; the database also showed allele frequency differing by population (e.g. higher in African than East Asian/European)."
+ },
+ {
+  "type": "mcq",
+  "q": "For the group exercise, what 'control' comparison did the lecturer suggest?",
+  "options": [
+   "A different alternate allele at the same position (e.g. T>C vs T>A)",
+   "The same variant in a different patient's CT",
+   "A variant from a mouse genome",
+   "A random gene from another chromosome"
+  ],
+  "answer": 0,
+  "explanation": "Class (transcript): 'the reference is T, the alternative allele is C... you can choose the same position with a different allele' to test whether another allele has a stronger impact."
+ },
+ {
+  "type": "mcq",
+  "q": "Which ways of accessing AlphaGenome were mentioned in class?",
+  "options": [
+   "Only by mailing DNA samples to DeepMind",
+   "Web browser (with registration), API, or via a Gemini agent",
+   "Only through the hospital EHR",
+   "Only via the PDB website"
+  ],
+  "answer": 1,
+  "explanation": "Class (transcript): access through the API or with Gemini; in class they registered and used the browser. The video showed an agent prioritising HBB variants and cross-referencing ClinVar 'without writing any code'."
+ }
+]

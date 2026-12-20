@@ -86,11 +86,11 @@ window.QUESTION_BANK = {
    "count": 54
   },
   {
-   "slug": "ai_medicine",
+   "slug": "alphagenome",
    "week": 15,
-   "title": "Bioinformation Technology II (AI in Medicine)",
+   "title": "AlphaGenome & genetic variants (W15 class demo)",
    "exam": "final",
-   "count": 51
+   "count": 20
   }
  ],
  "questions": [
@@ -9213,457 +9213,6 @@ window.QUESTION_BANK = {
   },
   {
    "type": "mcq",
-   "q": "The W15 lecture 'AI for Disease Diagnosis, Prevention & Treatment' focuses on using AI to analyse which set of data types?",
-   "options": [
-    "Only electronic health record billing codes",
-    "Only medical images such as X-ray and CT",
-    "Genomic, transcriptomic, proteomic, imaging and clinical data",
-    "Only wearable step counts and sleep data"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 3: 'Using AI to analyze genomic, transcriptomic, proteomic, imaging, and clinical data'; from pattern recognition to clinical decision support.",
-   "star": true,
-   "id": "ai_medicine-001",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "In AI for biomedical signal processing, which signals are acquired in step 1?",
-   "options": [
-    "Whole-genome sequencing reads",
-    "Mass spectrometry peptide spectra",
-    "ECG, EEG and biochemical sensor signals",
-    "Discharge summaries and clinical notes"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 2: 1. Biomedical signal acquisition (ECG, EEG, biochemical sensors) -> 2. AI model processing (feature extraction, DL/ML) -> 3. Clinical application: diagnosis (arrhythmia detection), prediction & risk assessment, personalized medicine.",
-   "id": "ai_medicine-002",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "What is the correct order of the 'Typical AI Workflow in Medicine: From Raw Data to Deployed Model'?",
-   "options": [
-    "Data collection -> preprocessing -> training/validation -> prospective evaluation -> deployment",
-    "Deployment -> data collection -> preprocessing -> training/validation -> prospective evaluation",
-    "Preprocessing -> deployment -> data collection -> prospective evaluation -> training/validation",
-    "Training/validation -> data collection -> deployment -> preprocessing -> prospective evaluation"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 4: 1 Data collection & integration (EHR, imaging, wearables, genomics) -> 2 Preprocessing -> 3 Model training & validation on separate cohorts -> 4 Prospective evaluation & clinical trials -> 5 Deployment into radiology/pathology/EHR -> clinical practice.",
-   "star": true,
-   "id": "ai_medicine-003",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "In the typical AI workflow, which three steps make up 'Preprocessing'?",
-   "options": [
-    "Quality control, normalization and de-identification",
-    "Clinical trials, regulatory approval and billing",
-    "Feature attribution, ranking and reporting",
-    "Model deployment, monitoring and retraining"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 4: step 2 Preprocessing = quality control, normalization, de-identification.",
-   "id": "ai_medicine-004",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which is a reason why we need AI in medicine?",
-   "options": [
-    "Omics, imaging and EHR data are growing faster than human capacity",
-    "Clinicians no longer need to make final decisions",
-    "Diseases are usually caused by a single gene",
-    "Medical data volumes have stayed constant since 2000"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 6: explosive growth of omics, imaging and EHR data outpacing human capacity; diseases are complex, driven by many small genetic and environmental effects; clinicians have limited time; AI detects subtle patterns.",
-   "id": "ai_medicine-005",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "According to 'From Data to Decisions', what is the role of AI in clinical decisions?",
-   "options": [
-    "A replacement that makes the final decision itself",
-    "An assistant that prioritizes, flags risk and suggests options",
-    "A billing tool used only after discharge",
-    "A database that stores raw genome sequences"
-   ],
-   "answer": 1,
-   "explanation": "W15 slide 7: 'AI as an assistant: prioritize, flag risk, suggest options'; 'Final decisions remain with clinicians'.",
-   "star": true,
-   "id": "ai_medicine-006",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Among biomedical data types, copy-number variations (CNVs) belong to which type?",
-   "options": [
-    "Transcriptomic data",
-    "Proteomic data",
-    "Genomic data",
-    "Clinical data"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 8: Genomic data = DNA sequence, variants (SNVs, indels), CNVs, structural changes (translocations, inversions). Transcriptomic = bulk RNA-seq, scRNA-seq. Proteomic = mass spectrometry, protein arrays.",
-   "id": "ai_medicine-007",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which pairing of concept and scope is correct for AI, ML and DL?",
-   "options": [
-    "AI = the goal; ML = the method; DL = the engine",
-    "AI = the engine; ML = the goal; DL = the method",
-    "AI = the method; ML = the engine; DL = the goal",
-    "AI = the goal; ML = the engine; DL = the method"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 9: AI = the goal (broad category of 'vehicles'); ML = the method (cars); DL = the engine (a Formula 1 race car). Examples: AI - chess bots, Siri; ML - spam filters, Netflix recommendations; DL - self-driving cars, ChatGPT, Midjourney.",
-   "star": true,
-   "id": "ai_medicine-008",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which learning type 'uses labeled data to predict outcomes' such as diagnosis and treatment response?",
-   "options": [
-    "Unsupervised learning",
-    "Generative models",
-    "Supervised learning",
-    "Clustering (subtyping)"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 10: Supervised learning uses labeled data to predict outcomes: diagnosis, outcome prediction, treatment response.",
-   "star": true,
-   "id": "ai_medicine-009",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which learning type 'finds hidden patterns in unlabeled data', e.g. clustering (subtyping) and anomaly detection?",
-   "options": [
-    "Unsupervised learning",
-    "Supervised learning",
-    "Generative models",
-    "Logistic classification"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 10: Unsupervised learning finds hidden patterns in unlabeled data: clustering (subtyping), anomaly detection, data exploration.",
-   "star": true,
-   "id": "ai_medicine-010",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Simulating data, imputing missing values and creating risk trajectories are uses of:",
-   "options": [
-    "Supervised learning",
-    "Generative models",
-    "Unsupervised learning",
-    "Radiomics"
-   ],
-   "answer": 1,
-   "explanation": "W15 slide 10: Generative models create new, realistic data instances: simulate data, impute missing values, create risk trajectories.",
-   "id": "ai_medicine-011",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "On 'Genomic Data in Disease Diagnosis', somatic sequencing is mainly used to find:",
-   "options": [
-    "Inherited risk for rare Mendelian disorders",
-    "Cancer driver mutations and actionable targets",
-    "Polygenic risk for coronary disease",
-    "Ancestry of the patient"
-   ],
-   "answer": 1,
-   "explanation": "W15 slide 11: Germline sequencing -> inherited disease risk and rare Mendelian disorders; Somatic sequencing -> cancer driver mutations and actionable targets; Polygenic risk scores -> common diseases (coronary disease, diabetes).",
-   "star": true,
-   "id": "ai_medicine-012",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which is listed as a challenge for using genomic data in diagnosis?",
-   "options": [
-    "Sequencing is no longer available in hospitals",
-    "Genomic data are too small to analyse",
-    "All variants are already fully interpreted",
-    "Ancestry bias and variants of uncertain significance"
-   ],
-   "answer": 3,
-   "explanation": "W15 slide 11: Challenges = variant interpretation, ancestry bias, variants of uncertain significance (VUS).",
-   "star": true,
-   "id": "ai_medicine-013",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "ML models for genomic variant interpretation use which features to predict pathogenicity?",
-   "options": [
-    "Patient age, sex and blood pressure only",
-    "Image texture, shape and intensity",
-    "Hospital readmission and mortality rates",
-    "Sequence context, conservation and functional annotations"
-   ],
-   "answer": 3,
-   "explanation": "W15 slide 13: ML models predict pathogenicity of SNVs and copy-number changes using sequence context, conservation and functional annotations; support clinical geneticists diagnosing rare diseases; automated reports suggesting confirmatory tests and literature.",
-   "id": "ai_medicine-014",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "On 'Deep learning applications in human genomics using NGS data', DeepCpG (a GRU model) is used for:",
-   "options": [
-    "Classifying true and false variants from WES data",
-    "Predicting beta-lactamases for pharmacogenomics",
-    "Predicting protein-RNA binding from CLIP-seq",
-    "Predicting methylation states from single-cell data (epigenomics)"
-   ],
-   "answer": 3,
-   "explanation": "W15 slide 12: Epigenomics - GRU, e.g. DeepCpG (methylation states, single-cell). Variant calling - MLP/ANN, e.g. GARFIELD-NGS. Pharmacogenomics - CNN, e.g. DeepBL. Gene expression & regulation - BLSTM, e.g. DeepCLIP. Disease variants - RNN, e.g. DeepMILO.",
-   "id": "ai_medicine-015",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Among deep-learning tools for disease variants, PrimateAI is used to:",
-   "options": [
-    "Identify facial phenotypes of genetic disorders",
-    "Predict miRNA precursors",
-    "Predict 3D chromatin insulator loops",
-    "Classify the pathogenicity of missense mutations"
-   ],
-   "answer": 3,
-   "explanation": "W15 slide 14: PrimateAI (CNN, Illumina) - classify pathogenicity of missense mutations. DeepGestalt - facial phenotypes (Face2Gene). DeepMiRGene - miRNA precursors. DeepMILO - non-coding variants on 3D chromatin structure.",
-   "star": true,
-   "id": "ai_medicine-016",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which tool identifies facial phenotypes of genetic disorders from images (via Face2Gene)?",
-   "options": [
-    "DeepGestalt",
-    "ExPecto",
-    "DeepWAS",
-    "Basset"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 14: DeepGestalt (CNN), input image -> txt, available through the Face2Gene application.",
-   "id": "ai_medicine-017",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "'Non-Coding and Regulatory Genomics': AI is used to identify which elements in non-coding regions?",
-   "options": [
-    "Exons, start codons and stop codons",
-    "Ribosomes, mitochondria and nuclei",
-    "Enhancers, promoters and silencers",
-    "Peptides, glycans and lipids"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 15 (Briefings in Bioinformatics 2024): AI deciphers functional roles of non-coding regions, identifying enhancers, promoters and other regulatory elements (table: promoter, enhancer, silencer tools, mostly CNN-based, input = DNA sequence).",
-   "id": "ai_medicine-018",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which application is listed under 'AI in Cancer Genomics & Transcriptomics'?",
-   "options": [
-    "Measuring blood pressure from wearables",
-    "Predicting hospital readmission from notes",
-    "Inferring tissue of origin from molecular signatures",
-    "Detecting arrhythmia from ECG signals"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 16: classify tumour types/subtypes; infer tissue of origin from molecular signatures; expression signatures predict prognosis and therapy response; scRNA-seq + ML map tumour heterogeneity and microenvironment.",
-   "id": "ai_medicine-019",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "On 'AI on Transcriptomic Data', PCA and autoencoders are used for:",
-   "options": [
-    "Dimensionality reduction of high-dimensional RNA-seq data",
-    "Peptide identification in mass spectrometry",
-    "De-identification of patient records",
-    "Measuring tumour volume on CT"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 17: dimensionality reduction (PCA, autoencoders); clustering to discover new cell types or disease stages; DE + ML to find diagnostic gene signatures; trajectory models to infer disease progression or cell differentiation paths.",
-   "star": true,
-   "id": "ai_medicine-020",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Why is proteomics important in disease?",
-   "options": [
-    "Proteins never change after translation",
-    "Proteins can only be measured by microscopy",
-    "Proteins are closer to phenotype than DNA or RNA",
-    "Proteins carry the inherited genetic code"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 18: proteins are closer to phenotype than DNA/RNA; mass spectrometry measures protein abundance at scale; post-translational modifications add another layer of regulation; common use = biomarker discovery.",
-   "star": true,
-   "id": "ai_medicine-021",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which is an AI task for proteomics data analysis?",
-   "options": [
-    "Predicting mass spectra from amino acid sequences",
-    "Predicting readmission from discharge notes",
-    "Calculating polygenic risk scores",
-    "Extracting radiomic texture features"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 19: DL for peak detection and peptide identification in MS data; predict mass spectra from amino acid sequences to improve identification rates; classify disease vs control; feature selection for biomarkers.",
-   "id": "ai_medicine-022",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "AlphaFold takes which input and produces which output?",
-   "options": [
-    "DNA variant -> splicing impact score",
-    "Amino acid sequence -> predicted 3D protein structure",
-    "CT image -> tumour segmentation mask",
-    "RNA-seq counts -> cell clusters"
-   ],
-   "answer": 1,
-   "explanation": "W15 slide 20: AlphaFold - AI for protein structure prediction. Input: amino acid sequence; AI model: deep neural network (evolutionary info + structural constraints, refinement loop); output: 3D structure with pLDDT confidence score; applications: drug discovery, disease research, bioengineering.",
-   "star": true,
-   "id": "ai_medicine-023",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "What advantage of multi-omics models is stated?",
-   "options": [
-    "They need only one data type to work",
-    "They remove the need for clinicians",
-    "More robust diagnostic signatures than single-modality models",
-    "They avoid any data preprocessing step"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 21: genomics + transcriptomics + proteomics + metabolomics -> data integration & preprocessing -> unified AI model -> predictive insights & biomarker discovery; reveals pathways/networks; more robust than single-modality models.",
-   "star": true,
-   "id": "ai_medicine-024",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "In medical imaging, 'radiomics' refers to:",
-   "options": [
-    "Predicting mutations from blood cfDNA",
-    "Engineered image features such as texture, shape and intensity",
-    "Measuring protein abundance by mass spectrometry",
-    "Storing images in an EHR system"
-   ],
-   "answer": 1,
-   "explanation": "W15 slide 22: radiomics = engineered features (texture, shape, intensity); deep learning = CNNs extracting complex image patterns; quantitative imaging biomarkers for early detection.",
-   "star": true,
-   "id": "ai_medicine-025",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Radiogenomics uses AI to:",
-   "options": [
-    "Predict key mutations non-invasively from MRI or CT",
-    "Sequence tumour DNA directly from images",
-    "Replace all imaging with liquid biopsy",
-    "Store genome data inside DICOM files"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 23: correlate imaging features with molecular subtypes; non-invasive prediction of key mutations from MRI/CT; reduce need for repeated biopsies; dynamic monitoring of molecular status.",
-   "star": true,
-   "id": "ai_medicine-026",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which is an example of UNSTRUCTURED clinical/EHR data?",
-   "options": [
-    "Laboratory test values",
-    "Medication lists",
-    "Vital signs",
-    "Clinical notes and discharge summaries"
-   ],
-   "answer": 3,
-   "explanation": "W15 slide 24: structured = diagnoses, labs, medications, vitals; unstructured = clinical notes, discharge summaries; predictive tasks = readmission, mortality, sepsis, adverse events.",
-   "id": "ai_medicine-027",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "In 'Example Workflow: Building a Multimodal Model', what is the FIRST step?",
-   "options": [
-    "Deploy the model into the EHR system",
-    "Train the model on all available data",
-    "Define a clear clinical question (e.g. early sepsis detection)",
-    "Plan prospective validation"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 25: define a clear clinical question -> collect and harmonize omics/imaging/clinical data -> split into development, validation, test cohorts; handle class imbalance -> train/evaluate, compare with existing risk scores -> plan prospective validation and clinical integration.",
-   "star": true,
-   "id": "ai_medicine-028",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "'Opportunistic screening' in AI-based prevention means:",
-   "options": [
-    "Screening only patients who request it",
-    "Ordering a new scan for every patient",
-    "Screening with questionnaires instead of images",
-    "Using existing CT or MRI scans to look for additional risk markers"
-   ],
-   "answer": 3,
-   "explanation": "W15 slide 26: identify high-risk individuals; AI-enhanced screening in mammography, colonoscopy and retinal imaging; opportunistic screening using existing CT/MRI; goal = detect disease earlier.",
-   "id": "ai_medicine-029",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "In treatment monitoring, liquid biopsy plus AI is used to detect minimal residual disease using:",
-   "options": [
-    "cfDNA or cfRNA",
-    "Whole slide images",
-    "Discharge summaries",
-    "ECG signals"
-   ],
-   "answer": 0,
-   "explanation": "W15 slide 27: longitudinal imaging measures tumour volume; liquid biopsy + AI detects minimal residual disease using cfDNA or cfRNA; proteomic signatures indicate relapse/toxicity; closed-loop systems adjust therapy.",
-   "star": true,
-   "id": "ai_medicine-030",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
-   "q": "Which challenge areas does the lecture list as learning objectives for AI in medicine?",
-   "options": [
-    "Speed, colour, memory and screen size",
-    "Cost, branding, marketing and sales",
-    "Bias, interpretability, regulation and safety",
-    "Storage, printing, scanning and faxing"
-   ],
-   "answer": 2,
-   "explanation": "W15 slide 5 learning objectives: appreciate challenges - bias, interpretability, regulation, and safety.",
-   "id": "ai_medicine-031",
-   "lecture": "ai_medicine"
-  },
-  {
-   "type": "mcq",
    "q": "What is a genetic variant?",
    "options": [
     "A temporary change in mRNA level after a meal",
@@ -9674,8 +9223,8 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Class (transcript/notes): a variant is a difference from the reference sequence; student notes: 'a permanent change or difference in the DNA sequence compared to a reference genome'.",
    "star": true,
-   "id": "ai_medicine-032",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-001",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9689,8 +9238,8 @@ window.QUESTION_BANK = {
    "answer": 0,
    "explanation": "Class (transcript): 'It means that this is an A to G change. A is the reference... G is the [variant] observed in the population.'",
    "star": true,
-   "id": "ai_medicine-033",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-002",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9704,8 +9253,8 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Class (transcript): a student guessed GEO - 'Not really'; the lecturer showed gnomAD, searchable by gene, variant or region, listing every variant and its allele frequency.",
    "star": true,
-   "id": "ai_medicine-034",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-003",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9719,8 +9268,8 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Class (transcript): ClinVar = clinical variation; stores variants with clinical interpretation (condition; pathogenic, likely pathogenic, benign); includes SNVs and copy-number variations. gnomAD contains many more variants than ClinVar.",
    "star": true,
-   "id": "ai_medicine-035",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-004",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9734,8 +9283,8 @@ window.QUESTION_BANK = {
    "answer": 2,
    "explanation": "Class (transcript): the variant ID gives the absolute genomic position, while HGVS c. gives a relative position on the transcript. c.1 = A of ATG; negative numbers = before ATG (5' UTR); c.*N = after the stop codon (3' UTR). This answers the '??' in the notes.",
    "star": true,
-   "id": "ai_medicine-036",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-005",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9748,8 +9297,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Class (transcript): 'This is the absolute position. This is a relative position' - the variant ID = chromosome-position-ref-alt on the reference genome; HGVS c. is relative to the coding sequence of a transcript.",
-   "id": "ai_medicine-037",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-006",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9762,8 +9311,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "HGVS (shown in gnomAD in class): g. = genomic reference, c. = coding DNA (transcript) reference, p. = protein, r. = RNA. Example p.Glu7Val in HBB.",
-   "id": "ai_medicine-038",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-007",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9776,8 +9325,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 3,
    "explanation": "AlphaGenome demo: coordinates were on GRCh38 (= UCSC hg38). The human reference build is maintained by the Genome Reference Consortium (GRC) - answers 'who defines the reference genome?' in the notes.",
-   "id": "ai_medicine-039",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-008",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9791,8 +9340,8 @@ window.QUESTION_BANK = {
    "answer": 0,
    "explanation": "Class (transcript): 'AlphaGenome is trying to predict the function of each individual variant' - e.g. among ~100 variants it helps rank which is most influential (may change TF binding, amino acid, or splice junction). (AlphaFold, W15 slide 20, predicts protein structure.)",
    "star": true,
-   "id": "ai_medicine-040",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-009",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9806,8 +9355,8 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Class (transcript): 'the higher the score, the more impact it might cause'; the total score is the sum of different categories (protein impact, splicing, etc.).",
    "star": true,
-   "id": "ai_medicine-041",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-010",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9821,8 +9370,8 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Class (transcript): a raw score 'means nothing to you', but 'among all variants... it's on the top 0.06%' -> important. Phred: 10 = top 10%, 20 = top 1%, 30 = top 0.1%; 32.2 -> 10^-3.22 = 0.06%.",
    "star": true,
-   "id": "ai_medicine-042",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-011",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9836,8 +9385,8 @@ window.QUESTION_BANK = {
    "answer": 3,
    "explanation": "Class (transcript): 'splicing contributes 64% of the score. It means that this variant impacts the splicing function' (splice site usage, splice junctions, splice sites).",
    "star": true,
-   "id": "ai_medicine-043",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-012",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9851,8 +9400,8 @@ window.QUESTION_BANK = {
    "answer": 1,
    "explanation": "Class (transcript): in exons there is more chance to change the amino acid (missense), but 'even if it's in an intron, it can still cause [a high] impact'. Notes: exons more impact; some introns have high AVI.",
    "star": true,
-   "id": "ai_medicine-044",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-013",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9865,8 +9414,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 3,
    "explanation": "Class (transcript): the locus is a window (e.g. 500 bp upstream/downstream) around the variant, letting you compare nearby variants' impact, coloured by category.",
-   "id": "ai_medicine-045",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-014",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9879,8 +9428,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Class (transcript): 'If you don't [have] the variant, you just know the gene, then you want to know... is there any variant of this gene [with high predicted impact]... this is how you go to find it' (PCSK9 example).",
-   "id": "ai_medicine-046",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-015",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9893,8 +9442,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 2,
    "explanation": "Class (transcript): 'AlphaGenome... happened to have like 5000 or 6000 features... for each feature we call it a track' (splicing, protein coding, etc.).",
-   "id": "ai_medicine-047",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-016",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9907,8 +9456,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 3,
    "explanation": "Class (transcript): 'the same impact will be different in different tissues'; for the example the top 3 tissues were brain/nervous system -> 'related to the neurological disease'.",
-   "id": "ai_medicine-048",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-017",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9921,8 +9470,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Class (transcript): 'It's easier to use the rsID because the position number will be quite [long]... it doesn't mean anything'; the database also showed allele frequency differing by population (e.g. higher in African than East Asian/European).",
-   "id": "ai_medicine-049",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-018",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9935,8 +9484,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 0,
    "explanation": "Class (transcript): 'the reference is T, the alternative allele is C... you can choose the same position with a different allele' to test whether another allele has a stronger impact.",
-   "id": "ai_medicine-050",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-019",
+   "lecture": "alphagenome"
   },
   {
    "type": "mcq",
@@ -9949,8 +9498,8 @@ window.QUESTION_BANK = {
    ],
    "answer": 1,
    "explanation": "Class (transcript): access through the API or with Gemini; in class they registered and used the browser. The video showed an agent prioritising HBB variants and cross-referencing ClinVar 'without writing any code'.",
-   "id": "ai_medicine-051",
-   "lecture": "ai_medicine"
+   "id": "alphagenome-020",
+   "lecture": "alphagenome"
   }
  ]
 };

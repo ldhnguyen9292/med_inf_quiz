@@ -19,7 +19,7 @@ LECTURES = [
     ("bioinformatics", 12, "Bioinformatics", "final"),
     ("data_analysis", 13, "Biomedical Data Resources & Analysis", "final"),
     ("sequencing", 14, "Bioinformation Technology I (Intro to Sequencing)", "final"),
-    ("ai_medicine", 15, "Bioinformation Technology II (AI in Medicine)", "final"),
+    ("alphagenome", 15, "AlphaGenome & genetic variants (W15 class demo)", "final"),
 ]
 
 def check(q, where):
